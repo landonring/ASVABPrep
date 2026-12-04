@@ -5,6 +5,8 @@ import Foundation
 struct Question: Codable, Identifiable, Hashable {
     let id: String
     let lesson: String
+    /// 1 is the easiest band and 4 the hardest. Drills serve bands 2, 3 and 4;
+    /// the adaptive full test uses all four.
     let difficulty: Int
     let check: Bool?
     let prompt: String

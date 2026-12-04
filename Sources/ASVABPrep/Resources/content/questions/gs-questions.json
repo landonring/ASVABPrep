@@ -94,7 +94,7 @@
     {
       "id": "gs-007",
       "lesson": "gs-1",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "Which process produces two daughter cells with the same chromosome number as the parent cell?",
       "options": [
@@ -169,7 +169,7 @@
     {
       "id": "gs-012",
       "lesson": "gs-1",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "In the two-part scientific name Homo sapiens, which two classification levels are named?",
       "options": [
@@ -199,7 +199,7 @@
     {
       "id": "gs-014",
       "lesson": "gs-1",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "About how much of the energy at one level of a food chain passes on to the next level?",
       "options": [
@@ -229,7 +229,7 @@
     {
       "id": "gs-016",
       "lesson": "gs-2",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "At which type of plate boundary do two plates move apart and new crust form?",
       "options": [
@@ -259,7 +259,7 @@
     {
       "id": "gs-018",
       "lesson": "gs-2",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "Limestone that is changed by heat and pressure becomes which rock?",
       "options": [
@@ -274,7 +274,7 @@
     {
       "id": "gs-019",
       "lesson": "gs-2",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "Which process changes water vapor into liquid droplets?",
       "options": [
@@ -379,7 +379,7 @@
     {
       "id": "gs-026",
       "lesson": "gs-2",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "Which scale is used to measure the magnitude of an earthquake?",
       "options": [
@@ -394,7 +394,7 @@
     {
       "id": "gs-027",
       "lesson": "gs-2",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "How does erosion differ from weathering?",
       "options": [
@@ -469,7 +469,7 @@
     {
       "id": "gs-032",
       "lesson": "gs-3",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "A solution with a pH of 3 is best described as what?",
       "options": [
@@ -484,7 +484,7 @@
     {
       "id": "gs-033",
       "lesson": "gs-3",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "In a closed chemical reaction, the total mass of the products compared with the reactants is what?",
       "options": [
@@ -499,7 +499,7 @@
     {
       "id": "gs-034",
       "lesson": "gs-3",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "A 10 kg cart accelerates at 2 m/s². What net force acts on it?",
       "options": [
@@ -529,7 +529,7 @@
     {
       "id": "gs-036",
       "lesson": "gs-3",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "The unit of electrical resistance is the what?",
       "options": [
@@ -544,7 +544,7 @@
     {
       "id": "gs-037",
       "lesson": "gs-3",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "In a series circuit, what happens to the other bulbs if one bulb is removed?",
       "options": [
@@ -574,7 +574,7 @@
     {
       "id": "gs-039",
       "lesson": "gs-3",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "Light bending as it passes from air into water is called what?",
       "options": [
@@ -780,6 +780,36 @@
       ],
       "answer": 3,
       "explanation": "Ohm's law rearranges to I = V ÷ R, so 12 ÷ 4 = 3 amperes. Multiplying 12 by 4 is the common error."
+    },
+    {
+      "id": "gs-042",
+      "lesson": "gs-3",
+      "difficulty": 4,
+      "check": false,
+      "prompt": "A block has a mass of 540 g and a density of 2.7 g/cm3. What is its volume?",
+      "options": [
+        "20 cm3",
+        "200 cm3",
+        "540 cm3",
+        "1,458 cm3"
+      ],
+      "answer": 1,
+      "explanation": "Density is mass divided by volume, so volume is mass divided by density: 540 / 2.7 = 200 cm3. Multiplying mass by density gives 1,458 cm3, which is the trap."
+    },
+    {
+      "id": "gs-043",
+      "lesson": "gs-3",
+      "difficulty": 4,
+      "check": false,
+      "prompt": "Why does the sky look blue during the day?",
+      "options": [
+        "The atmosphere absorbs red light and re-emits blue light",
+        "Sunlight is naturally blue at the top of the atmosphere",
+        "Air molecules scatter shorter wavelengths of sunlight more strongly",
+        "The oceans reflect blue light up onto the sky"
+      ],
+      "answer": 2,
+      "explanation": "Rayleigh scattering is strongest at short wavelengths, so blue light is redirected across the sky far more than red. At sunset the light travels through more air and the blue is scattered out of the direct path, leaving reds and oranges."
     }
   ]
 }

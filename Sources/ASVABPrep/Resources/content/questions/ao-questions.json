@@ -27,7 +27,7 @@
     {
       "id": "ao-002",
       "lesson": "ao-2",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "Which figure is made by joining the two pieces exactly as shown?",
       "answer": 1,
@@ -96,7 +96,7 @@
     {
       "id": "ao-005",
       "lesson": "ao-2",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "Which figure is made by joining the two pieces exactly as shown?",
       "answer": 0,
@@ -827,6 +827,208 @@
         ],
         "layout": "sideBySide",
         "join": "corner"
+      }
+    },
+    {
+      "id": "ao-025",
+      "lesson": "ao-3",
+      "difficulty": 4,
+      "check": false,
+      "prompt": "Which figure is made by joining the two pieces exactly as shown?",
+      "answer": 0,
+      "explanation": "The wedge is turned on its side and the L is mirrored before the two meet. Check each piece against the stem, not just the overall silhouette.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "wedge",
+            "size": 0.52,
+            "rotation": 90
+          },
+          {
+            "shape": "lShape",
+            "size": 0.44,
+            "mirrored": true
+          }
+        ],
+        "layout": "offset",
+        "join": "edge"
+      }
+    },
+    {
+      "id": "ao-026",
+      "lesson": "ao-2",
+      "difficulty": 4,
+      "check": false,
+      "prompt": "Which figure is made by joining the two pieces exactly as shown?",
+      "answer": 1,
+      "explanation": "The arc sits on its flat edge under the rhombus, which is turned 45 degrees. A rotated arc or a mirrored rhombus is the usual trap here.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "arc",
+            "size": 0.52,
+            "rotation": 180
+          },
+          {
+            "shape": "rhombus",
+            "size": 0.44,
+            "rotation": 45
+          }
+        ],
+        "layout": "stacked",
+        "join": "edge"
+      }
+    },
+    {
+      "id": "ao-027",
+      "lesson": "ao-3",
+      "difficulty": 4,
+      "check": false,
+      "prompt": "Which figure is made by joining the two pieces exactly as shown?",
+      "answer": 2,
+      "explanation": "The triangle points the opposite way from its default and the notch opens downward. Two separate flips are needed, which rules out the single-change distractors.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "triangle",
+            "size": 0.52,
+            "mirrored": true
+          },
+          {
+            "shape": "notchedSquare",
+            "size": 0.44,
+            "rotation": 90
+          }
+        ],
+        "layout": "sideBySide",
+        "join": "edge"
+      }
+    },
+    {
+      "id": "ao-028",
+      "lesson": "ao-2",
+      "difficulty": 4,
+      "check": false,
+      "prompt": "Which figure is made by joining the two pieces exactly as shown?",
+      "answer": 3,
+      "explanation": "The L is upside down and the wedge is mirrored, so the long leg and the slope both change direction. Compare the corner of the L first.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "lShape",
+            "size": 0.52,
+            "rotation": 180
+          },
+          {
+            "shape": "wedge",
+            "size": 0.44,
+            "mirrored": true
+          }
+        ],
+        "layout": "offset",
+        "join": "edge"
+      }
+    },
+    {
+      "id": "ao-029",
+      "lesson": "ao-3",
+      "difficulty": 4,
+      "check": false,
+      "prompt": "Which figure is made by joining the two pieces exactly as shown?",
+      "answer": 0,
+      "explanation": "The rhombus becomes a square standing on a corner, and the half circle bulges to the left. A mirrored half circle alone would flip the bulge.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "rhombus",
+            "size": 0.52,
+            "rotation": 45
+          },
+          {
+            "shape": "halfCircle",
+            "size": 0.44,
+            "mirrored": true
+          }
+        ],
+        "layout": "sideBySide",
+        "join": "edge"
+      }
+    },
+    {
+      "id": "ao-030",
+      "lesson": "ao-2",
+      "difficulty": 4,
+      "check": false,
+      "prompt": "Which figure is made by joining the two pieces exactly as shown?",
+      "answer": 1,
+      "explanation": "The notch moves to the left edge and the triangle points down into the square. Watch the notch: it is the easiest feature to check.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "notchedSquare",
+            "size": 0.52,
+            "mirrored": true
+          },
+          {
+            "shape": "triangle",
+            "size": 0.44,
+            "rotation": 180
+          }
+        ],
+        "layout": "stacked",
+        "join": "edge"
+      }
+    },
+    {
+      "id": "ao-031",
+      "lesson": "ao-3",
+      "difficulty": 4,
+      "check": false,
+      "prompt": "Which figure is made by joining the two pieces exactly as shown?",
+      "answer": 2,
+      "explanation": "The wedge's slope faces the other way and the arc opens to the side rather than upward. Rotate the pair in your head before choosing.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "wedge",
+            "size": 0.52,
+            "mirrored": true,
+            "rotation": 270
+          },
+          {
+            "shape": "arc",
+            "size": 0.44,
+            "rotation": 90
+          }
+        ],
+        "layout": "offset",
+        "join": "edge"
+      }
+    },
+    {
+      "id": "ao-032",
+      "lesson": "ao-2",
+      "difficulty": 4,
+      "check": false,
+      "prompt": "Which figure is made by joining the two pieces exactly as shown?",
+      "answer": 3,
+      "explanation": "The triangle points right and the L opens down and left. Two rotations and a mirror are in play, so rule out any option that changes only one.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "triangle",
+            "size": 0.52,
+            "rotation": 90
+          },
+          {
+            "shape": "lShape",
+            "size": 0.44,
+            "mirrored": true,
+            "rotation": 180
+          }
+        ],
+        "layout": "sideBySide",
+        "join": "edge"
       }
     }
   ]

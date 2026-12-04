@@ -34,7 +34,7 @@
     {
       "id": "ai-003",
       "lesson": "ai-1",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "The camshaft in a four-stroke engine turns at what speed relative to the crankshaft?",
       "options": [
@@ -79,7 +79,7 @@
     {
       "id": "ai-006",
       "lesson": "ai-1",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "A diesel engine ignites its fuel mainly by...",
       "options": [
@@ -94,7 +94,7 @@
     {
       "id": "ai-007",
       "lesson": "ai-1",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "The stoichiometric air-fuel ratio for gasoline is closest to...",
       "options": [
@@ -109,7 +109,7 @@
     {
       "id": "ai-008",
       "lesson": "ai-1",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "Compared with a carburetor, fuel injection meters fuel...",
       "options": [
@@ -139,7 +139,7 @@
     {
       "id": "ai-010",
       "lesson": "ai-1",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "White, sweet-smelling exhaust smoke suggests...",
       "options": [
@@ -229,7 +229,7 @@
     {
       "id": "ai-016",
       "lesson": "ai-2",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "Rack-and-pinion steering turns the steering wheel's rotation into...",
       "options": [
@@ -274,7 +274,7 @@
     {
       "id": "ai-019",
       "lesson": "ai-2",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "A tire worn on both outer edges most likely has...",
       "options": [
@@ -289,7 +289,7 @@
     {
       "id": "ai-020",
       "lesson": "ai-2",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "Brake fade during hard use is mainly caused by...",
       "options": [
@@ -334,7 +334,7 @@
     {
       "id": "ai-023",
       "lesson": "ai-3",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "A fully charged, resting 12-volt battery reads about...",
       "options": [
@@ -349,7 +349,7 @@
     {
       "id": "ai-024",
       "lesson": "ai-3",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "If the battery warning light stays on while driving, the likely cause is...",
       "options": [
@@ -379,7 +379,7 @@
     {
       "id": "ai-026",
       "lesson": "ai-3",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "A flashing check-engine light usually means...",
       "options": [
@@ -394,7 +394,7 @@
     {
       "id": "ai-027",
       "lesson": "ai-3",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "Besides lubricating, engine oil also cleans, cools and...",
       "options": [
@@ -439,7 +439,7 @@
     {
       "id": "ai-030",
       "lesson": "ai-3",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "Tire rotation is done mainly to...",
       "options": [
@@ -630,6 +630,51 @@
       ],
       "answer": 3,
       "explanation": "A loose or glazed belt slips on its pulleys and squeals, especially under load at startup. Check tension and condition."
+    },
+    {
+      "id": "ai-031",
+      "lesson": "ai-1",
+      "difficulty": 4,
+      "check": false,
+      "prompt": "In a four-stroke engine, valve overlap means that...",
+      "options": [
+        "Both valves stay closed through the power stroke",
+        "The intake and exhaust valves are both slightly open near top dead center",
+        "The spark plug fires twice in one cycle",
+        "The piston reaches top dead center without a spark"
+      ],
+      "answer": 1,
+      "explanation": "Near the end of the exhaust stroke the intake valve begins to open before the exhaust valve closes. The incoming charge helps scavenge the last burned gas, and the overlap is measured in degrees of crankshaft rotation."
+    },
+    {
+      "id": "ai-032",
+      "lesson": "ai-2",
+      "difficulty": 4,
+      "check": false,
+      "prompt": "A car pulls to the right when the brakes are applied. The most likely cause is...",
+      "options": [
+        "The right front caliper is not applying",
+        "The left front caliper is not applying",
+        "Both rear shoes are adjusted too tight",
+        "The brake fluid level is above the full mark"
+      ],
+      "answer": 1,
+      "explanation": "The car pulls toward the side that brakes harder. If the left caliper or hose is restricted, the right side does most of the stopping and the car steers right."
+    },
+    {
+      "id": "ai-033",
+      "lesson": "ai-3",
+      "difficulty": 4,
+      "check": false,
+      "prompt": "On a tire marked 225/45R17, the 45 is...",
+      "options": [
+        "The tread width in millimeters",
+        "The sidewall height as a percentage of the section width",
+        "The wheel diameter in inches",
+        "The maximum load index"
+      ],
+      "answer": 1,
+      "explanation": "225 is the section width in millimeters, 45 is the aspect ratio: sidewall height is 45 percent of 225 mm, about 101 mm. R means radial and 17 is the wheel diameter in inches."
     }
   ]
 }

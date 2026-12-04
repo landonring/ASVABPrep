@@ -34,7 +34,7 @@
     {
       "id": "si-003",
       "lesson": "si-1",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "Which wrench grips all sides of a hex nut?",
       "options": [
@@ -49,7 +49,7 @@
     {
       "id": "si-004",
       "lesson": "si-1",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "Compared with a 6-point socket, a 12-point socket is more likely to...",
       "options": [
@@ -79,7 +79,7 @@
     {
       "id": "si-006",
       "lesson": "si-1",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "A hacksaw blade with more teeth per inch is best for...",
       "options": [
@@ -109,7 +109,7 @@
     {
       "id": "si-008",
       "lesson": "si-1",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "A feeler gauge is used to measure...",
       "options": [
@@ -184,7 +184,7 @@
     {
       "id": "si-013",
       "lesson": "si-2",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "A circular saw blade with more teeth generally...",
       "options": [
@@ -214,7 +214,7 @@
     {
       "id": "si-015",
       "lesson": "si-2",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "A grinding wheel should always be used with...",
       "options": [
@@ -244,7 +244,7 @@
     {
       "id": "si-017",
       "lesson": "si-2",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "A sheet metal screw is recognized by its...",
       "options": [
@@ -274,7 +274,7 @@
     {
       "id": "si-019",
       "lesson": "si-2",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "A lock washer works by...",
       "options": [
@@ -289,7 +289,7 @@
     {
       "id": "si-020",
       "lesson": "si-2",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "A toggle bolt is used to fasten to...",
       "options": [
@@ -334,7 +334,7 @@
     {
       "id": "si-023",
       "lesson": "si-3",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "MDF is made from...",
       "options": [
@@ -364,7 +364,7 @@
     {
       "id": "si-025",
       "lesson": "si-3",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "Welding galvanized steel requires...",
       "options": [
@@ -630,6 +630,51 @@
       ],
       "answer": 3,
       "explanation": "A zinc coating sacrifices itself to corrosion, which is why galvanized sheet resists rust outdoors and in damp shops."
+    },
+    {
+      "id": "si-031",
+      "lesson": "si-3",
+      "difficulty": 4,
+      "check": false,
+      "prompt": "A double cut file removes metal faster than a single cut file because it has...",
+      "options": [
+        "One row of coarse teeth",
+        "Teeth hardened only on the pull stroke",
+        "Two sets of teeth crossing each other",
+        "A smoother finish by design"
+      ],
+      "answer": 2,
+      "explanation": "Double cut files have two intersecting sets of teeth, so each stroke cuts in two directions and clears chips faster. Single cut files leave a smoother finish and are used for sharpening and draw filing."
+    },
+    {
+      "id": "si-032",
+      "lesson": "si-2",
+      "difficulty": 4,
+      "check": false,
+      "prompt": "A number 10-32 screw differs from a number 10-24 screw in that it...",
+      "options": [
+        "Has a larger diameter",
+        "Has a longer shank",
+        "Has a finer head",
+        "Has more threads per inch"
+      ],
+      "answer": 3,
+      "explanation": "Both are size 10, so the diameter is the same. The second number is threads per inch: 32 is finer than 24, so the 10-32 needs a different tap and nut and holds better in thin metal."
+    },
+    {
+      "id": "si-033",
+      "lesson": "si-1",
+      "difficulty": 4,
+      "check": false,
+      "prompt": "A Robertson screw is driven with...",
+      "options": [
+        "A Phillips bit",
+        "A square bit",
+        "A flat bit",
+        "A hex bit"
+      ],
+      "answer": 1,
+      "explanation": "Robertson screws have a square recess that lets the bit hold the screw without magnetism. Phillips is a cross, flat is a single slot, and hex matches socket head cap screws."
     }
   ]
 }

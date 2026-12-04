@@ -49,7 +49,7 @@
     {
       "id": "mk-004",
       "lesson": "mk-1",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "A 64-item order is split between two shops in a ratio of 3 to 5. How many items does the smaller share get?",
       "options": [
@@ -139,7 +139,7 @@
     {
       "id": "mk-010",
       "lesson": "mk-1",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "What is the least common multiple of 12 and 18?",
       "options": [
@@ -169,7 +169,7 @@
     {
       "id": "mk-012",
       "lesson": "mk-1",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "Which expression is the prime factorization of 84?",
       "options": [
@@ -199,7 +199,7 @@
     {
       "id": "mk-014",
       "lesson": "mk-1",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "What is 1/2 ÷ 1/4?",
       "options": [
@@ -259,7 +259,7 @@
     {
       "id": "mk-018",
       "lesson": "mk-1",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "A value rises from 40 to 50. What is the percent increase?",
       "options": [
@@ -349,7 +349,7 @@
     {
       "id": "mk-024",
       "lesson": "mk-2",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "Solve for x: 2(x − 3) = 4x − 10.",
       "options": [
@@ -364,7 +364,7 @@
     {
       "id": "mk-025",
       "lesson": "mk-2",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "If x + y = 10 and x − y = 4, what is x?",
       "options": [
@@ -379,7 +379,7 @@
     {
       "id": "mk-026",
       "lesson": "mk-2",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "Which expression is the factorization of x² − 9?",
       "options": [
@@ -394,7 +394,7 @@
     {
       "id": "mk-027",
       "lesson": "mk-2",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "Factor x² + 7x + 12.",
       "options": [
@@ -424,7 +424,7 @@
     {
       "id": "mk-029",
       "lesson": "mk-2",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "What is the slope of the line through (2, 3) and (6, 11)?",
       "options": [
@@ -499,7 +499,7 @@
     {
       "id": "mk-034",
       "lesson": "mk-2",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "If 3x + 2y = 12 and x = 2, what is y?",
       "options": [
@@ -664,7 +664,7 @@
     {
       "id": "mk-045",
       "lesson": "mk-3",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "What is the area of a circle with a radius of 5?",
       "options": [
@@ -679,7 +679,7 @@
     {
       "id": "mk-046",
       "lesson": "mk-3",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "What is the circumference of a circle with a radius of 4?",
       "options": [
@@ -694,7 +694,7 @@
     {
       "id": "mk-047",
       "lesson": "mk-3",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "A circle has an area of 36π. What is its radius?",
       "options": [
@@ -769,7 +769,7 @@
     {
       "id": "mk-052",
       "lesson": "mk-3",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "An isosceles triangle has a vertex angle of 40°. What is each base angle?",
       "options": [

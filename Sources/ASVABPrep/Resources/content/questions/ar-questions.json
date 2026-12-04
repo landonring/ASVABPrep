@@ -184,7 +184,7 @@
     {
       "id": "ar-013",
       "lesson": "ar-1",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "Eight workers lay 320 feet of pipe per day. How many days will 4 workers need to lay 1,280 feet?",
       "options": [
@@ -244,7 +244,7 @@
     {
       "id": "ar-017",
       "lesson": "ar-1",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "A 12-tooth gear drives a 36-tooth gear. If the small gear turns 90 times, how many times does the large gear turn?",
       "options": [
@@ -424,7 +424,7 @@
     {
       "id": "ar-029",
       "lesson": "ar-2",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "Twelve liters of 25 percent solution are mixed with 8 liters of 50 percent solution. What is the strength of the mixture?",
       "options": [
@@ -439,7 +439,7 @@
     {
       "id": "ar-030",
       "lesson": "ar-2",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "A town's population rises from 2,500 to 3,000. What is the percent increase?",
       "options": [
@@ -469,7 +469,7 @@
     {
       "id": "ar-032",
       "lesson": "ar-2",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "A shop marks goods up 40 percent, then discounts them 25 percent. The sale price compared with cost is:",
       "options": [
@@ -484,7 +484,7 @@
     {
       "id": "ar-033",
       "lesson": "ar-2",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "A worker earns 18.50 dollars per hour for 40 hours, plus time and a half for 6 overtime hours. What is the total pay?",
       "options": [
@@ -529,7 +529,7 @@
     {
       "id": "ar-036",
       "lesson": "ar-2",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "Five pounds of coffee at 8 dollars per pound are blended with 3 pounds at 12 dollars per pound. What is the cost per pound of the blend?",
       "options": [
@@ -559,7 +559,7 @@
     {
       "id": "ar-038",
       "lesson": "ar-3",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "Two trains 300 miles apart travel toward each other at 50 and 70 mph. How long until they meet?",
       "options": [
@@ -679,7 +679,7 @@
     {
       "id": "ar-046",
       "lesson": "ar-3",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "A jar holds 24 coins, all dimes and quarters, worth 4.20 dollars. How many quarters are in it?",
       "options": [
@@ -709,7 +709,7 @@
     {
       "id": "ar-048",
       "lesson": "ar-3",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "A hose fills 2/5 of a pool in 3 hours. How long will the full pool take?",
       "options": [
@@ -799,7 +799,7 @@
     {
       "id": "ar-054",
       "lesson": "ar-3",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "A father is three times his son's age. In 12 years he will be twice as old. How old is the son now?",
       "options": [

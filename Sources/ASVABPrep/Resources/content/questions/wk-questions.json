@@ -124,7 +124,7 @@
     {
       "id": "wk-009",
       "lesson": "wk-3",
-      "difficulty": 3,
+      "difficulty": 2,
       "target": "ubiquitous",
       "prompt": "Plastic water bottles were ubiquitous on the base after the exercise.",
       "options": [
@@ -154,7 +154,7 @@
     {
       "id": "wk-011",
       "lesson": "wk-2",
-      "difficulty": 3,
+      "difficulty": 2,
       "target": "zealous",
       "prompt": "A zealous inspector checked every locker twice.",
       "options": [
@@ -199,7 +199,7 @@
     {
       "id": "wk-014",
       "lesson": "wk-2",
-      "difficulty": 3,
+      "difficulty": 4,
       "target": "perfidious",
       "prompt": "The perfidious guide led the patrol into an ambush.",
       "options": [
@@ -349,7 +349,7 @@
     {
       "id": "wk-024",
       "lesson": "wk-3",
-      "difficulty": 3,
+      "difficulty": 4,
       "target": "obloquy",
       "prompt": "The failed contract brought obloquy on the entire office.",
       "options": [
@@ -364,7 +364,7 @@
     {
       "id": "wk-025",
       "lesson": "wk-1",
-      "difficulty": 3,
+      "difficulty": 2,
       "target": "intrepid",
       "prompt": "The intrepid diver entered the flooded compartment without hesitation.",
       "options": [
@@ -379,7 +379,7 @@
     {
       "id": "wk-026",
       "lesson": "wk-2",
-      "difficulty": 3,
+      "difficulty": 4,
       "target": "pusillanimous",
       "prompt": "The pusillanimous clerk let a junior take the blame.",
       "options": [
@@ -409,7 +409,7 @@
     {
       "id": "wk-028",
       "lesson": "wk-1",
-      "difficulty": 3,
+      "difficulty": 2,
       "target": "cursory",
       "prompt": "Which word is most nearly opposite in meaning to cursory?",
       "options": [
@@ -454,7 +454,7 @@
     {
       "id": "wk-031",
       "lesson": "wk-1",
-      "difficulty": 3,
+      "difficulty": 4,
       "target": "inchoate",
       "prompt": "The plan was still inchoate when the deadline arrived.",
       "options": [
@@ -484,7 +484,7 @@
     {
       "id": "wk-033",
       "lesson": "wk-3",
-      "difficulty": 3,
+      "difficulty": 4,
       "target": "opprobrium",
       "prompt": "The officer's neglect earned him opprobrium across the command.",
       "options": [
@@ -529,7 +529,7 @@
     {
       "id": "wk-036",
       "lesson": "wk-3",
-      "difficulty": 3,
+      "difficulty": 2,
       "target": "succinct",
       "prompt": "Which word is closest in meaning to succinct?",
       "options": [
@@ -649,7 +649,7 @@
     {
       "id": "wk-044",
       "lesson": "wk-2",
-      "difficulty": 3,
+      "difficulty": 2,
       "target": "vindicated",
       "prompt": "New evidence vindicated the sailor a year after the hearing.",
       "options": [
@@ -679,7 +679,7 @@
     {
       "id": "wk-046",
       "lesson": "wk-1",
-      "difficulty": 3,
+      "difficulty": 4,
       "target": "obdurate",
       "prompt": "Which word is most nearly opposite in meaning to obdurate?",
       "options": [
@@ -694,7 +694,7 @@
     {
       "id": "wk-047",
       "lesson": "wk-2",
-      "difficulty": 3,
+      "difficulty": 2,
       "target": "quandary",
       "prompt": "The shortage left the planner in a quandary.",
       "options": [
@@ -709,7 +709,7 @@
     {
       "id": "wk-048",
       "lesson": "wk-3",
-      "difficulty": 3,
+      "difficulty": 2,
       "target": "prerogative",
       "prompt": "Changing the watch schedule is the chief's prerogative.",
       "options": [
@@ -739,7 +739,7 @@
     {
       "id": "wk-050",
       "lesson": "wk-2",
-      "difficulty": 3,
+      "difficulty": 2,
       "target": "deference",
       "prompt": "The junior officer showed deference to the board's judgment.",
       "options": [
@@ -754,7 +754,7 @@
     {
       "id": "wk-051",
       "lesson": "wk-3",
-      "difficulty": 3,
+      "difficulty": 2,
       "target": "exacerbate",
       "prompt": "Running the pump dry will exacerbate the damage.",
       "options": [
@@ -769,7 +769,7 @@
     {
       "id": "wk-052",
       "lesson": "wk-1",
-      "difficulty": 3,
+      "difficulty": 4,
       "target": "esoteric",
       "prompt": "The manual's esoteric notation confused every new technician.",
       "options": [
@@ -784,7 +784,7 @@
     {
       "id": "wk-053",
       "lesson": "wk-2",
-      "difficulty": 3,
+      "difficulty": 2,
       "target": "vindictive",
       "prompt": "The vindictive supervisor rewrote the schedule to punish one clerk.",
       "options": [
@@ -799,7 +799,7 @@
     {
       "id": "wk-054",
       "lesson": "wk-3",
-      "difficulty": 3,
+      "difficulty": 2,
       "target": "benediction",
       "prompt": "The word benediction joins bene, meaning well, and dicere, meaning to speak. A benediction is —",
       "options": [
@@ -814,7 +814,7 @@
     {
       "id": "wk-055",
       "lesson": "wk-1",
-      "difficulty": 3,
+      "difficulty": 4,
       "target": "vitiate",
       "prompt": "Which word is closest in meaning to vitiate?",
       "options": [

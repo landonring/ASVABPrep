@@ -41,6 +41,20 @@ enum SelfCheck {
                 }
             }
 
+            // Every drill tier needs a real set, and a drill may only serve its
+            // own band: easy is the old medium, medium the old hard, hard the top.
+            for tier in DrillTier.allCases {
+                let band = pool.filter { $0.difficulty == tier.band }
+                expect(band.count >= 8,
+                       "\(sub.abbr) has \(band.count) \(tier.title) items, expected at least 8")
+                let drill = TestEngine.drill(store: store, subtest: sub, tier: tier,
+                                             progress: StudyProgress())
+                let served = drill.sections.first?.questions ?? []
+                expect(!served.isEmpty, "\(sub.abbr) \(tier.title) drill is empty")
+                expect(served.allSatisfy { $0.difficulty == tier.band },
+                       "\(sub.abbr) \(tier.title) drill served an item outside band \(tier.band)")
+            }
+
             for question in pool {
                 expect(question.options?.count == 4 || question.isVisual,
                        "\(question.id) does not have four options")
@@ -100,24 +114,48 @@ enum SelfCheck {
         expect(Scoring.afqtPercentile(perfect) > Scoring.afqtPercentile(blank),
                "perfect score does not beat a blank one")
 
-        // Build and score a simulated full form.
+        // Build a full form, walk it on a perfect run, and score it.
         let form = TestEngine.fullForm(store: store, progress: StudyProgress())
         expect(form.questionCount == 135, "full form has \(form.questionCount) items, expected 135")
         expect(form.sections.count == 10, "full form has \(form.sections.count) sections")
-        var answers: [String: Int] = [:]
-        for section in form.sections {
-            for question in section.questions {
-                answers[question.id] = question.answer
-            }
+        expect(form.isAdaptive, "full form is not adaptive")
+        let perfectSession = TestSession(form: form)
+        var answered = 0
+        while let question = perfectSession.question, answered < 135 {
+            perfectSession.answer(question.answer)
+            answered += 1
+            perfectSession.next()
         }
-        var scores: [SubtestScore] = []
-        for section in form.sections {
-            let correct = section.questions.filter { answers[$0.id] == $0.answer }.count
-            scores.append(SubtestScore(subtest: section.subtest, correct: correct,
-                                       total: section.questions.count, seconds: section.seconds,
-                                       averageDifficulty: 2))
+        let report = perfectSession.finish()
+        expect(report.totalQuestions == 135, "perfect full run scored \(report.totalQuestions) questions")
+        expect(report.totalCorrect == 135, "perfect full run scored \(report.totalCorrect) correct")
+
+        // Adaptive staircase: correct answers climb, a miss drops one band and
+        // holds there until the next correct answer.
+        let adaptive = TestSession(form: TestEngine.fullForm(store: store, progress: StudyProgress()))
+        expect(adaptive.level == Difficulty.start, "adaptive test starts at level \(adaptive.level)")
+        for _ in 0..<4 {
+            guard let question = adaptive.question else { break }
+            adaptive.answer(question.answer)
+            adaptive.next()
         }
-        let report = Scoring.report(kind: .full, title: "Self check", scores: scores, missed: [], seconds: 60)
+        expect(adaptive.level == Difficulty.top, "four correct answers reached level \(adaptive.level)")
+        expect(adaptive.question?.difficulty == Difficulty.top,
+               "top level served band \(adaptive.question?.difficulty ?? -1)")
+        if let question = adaptive.question { adaptive.answer((question.answer + 1) % 4) }
+        expect(adaptive.level == Difficulty.top - 1, "a miss dropped to level \(adaptive.level)")
+        adaptive.next()
+        if let question = adaptive.question { adaptive.answer((question.answer + 1) % 4) }
+        expect(adaptive.level == Difficulty.top - 1, "a second miss kept dropping to level \(adaptive.level)")
+        adaptive.next()
+        if let question = adaptive.question { adaptive.answer(question.answer) }
+        expect(adaptive.level == Difficulty.top, "a correct answer left the level at \(adaptive.level)")
+
+        // Harder served items must raise the estimate, not lower it.
+        let easier = SubtestScore(subtest: .ar, correct: 10, total: 15, seconds: 60, averageDifficulty: 2)
+        let harder = SubtestScore(subtest: .ar, correct: 10, total: 15, seconds: 60, averageDifficulty: 3.5)
+        expect(harder.standard > easier.standard,
+               "harder items did not raise the standard score (\(harder.standard) vs \(easier.standard))")
         expect(report.afqt >= 1 && report.afqt <= 99, "simulated form AFQT out of range")
         expect(report.scores.count == 10, "simulated form scored \(report.scores.count) subtests")
 

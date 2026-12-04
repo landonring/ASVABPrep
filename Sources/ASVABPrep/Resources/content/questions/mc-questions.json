@@ -64,7 +64,7 @@
     {
       "id": "mc-005",
       "lesson": "mc-1",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "A fishing rod bends while you lift a fish, with your hand between the grip and the load. Which class is it?",
       "options": [
@@ -94,7 +94,7 @@
     {
       "id": "mc-007",
       "lesson": "mc-1",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "A single movable pulley supports a 120 lb load with two rope segments. Ignoring friction and the pulley's weight, what effort holds it?",
       "options": [
@@ -124,7 +124,7 @@
     {
       "id": "mc-009",
       "lesson": "mc-1",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "An effort of 40 lb applied 6 feet from the fulcrum balances a 120 lb load. How far is the load from the fulcrum?",
       "options": [
@@ -139,7 +139,7 @@
     {
       "id": "mc-010",
       "lesson": "mc-1",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "A 10-foot ramp lifts a 200 lb crate 2 feet. Ignoring friction, what effort is needed along the ramp?",
       "options": [
@@ -169,7 +169,7 @@
     {
       "id": "mc-012",
       "lesson": "mc-1",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "A screw has 8 threads per inch. How far does it advance in one full turn?",
       "options": [
@@ -214,7 +214,7 @@
     {
       "id": "mc-015",
       "lesson": "mc-1",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "A machine with mechanical advantage 4 lets you lift a load with one quarter of the force. What do you give up?",
       "options": [
@@ -349,7 +349,7 @@
     {
       "id": "mc-020",
       "lesson": "mc-2",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "Doubling the size of the driven gear while keeping the driving gear the same will:",
       "options": [
@@ -439,7 +439,7 @@
     {
       "id": "mc-026",
       "lesson": "mc-2",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "A simply supported beam sags under a load in the middle. Which part of the beam is in compression?",
       "options": [
@@ -454,7 +454,7 @@
     {
       "id": "mc-027",
       "lesson": "mc-2",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "A 12-tooth gear drives a 48-tooth gear. How many turns does the driven gear make for every 4 turns of the driver?",
       "options": [
@@ -499,7 +499,7 @@
     {
       "id": "mc-030",
       "lesson": "mc-2",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "Two gears are mounted on the same shaft. How do they turn?",
       "options": [
@@ -604,7 +604,7 @@
     {
       "id": "mc-033",
       "lesson": "mc-3",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "A hydraulic lift multiplies force. What must happen to the small input piston?",
       "options": [
@@ -739,7 +739,7 @@
     {
       "id": "mc-042",
       "lesson": "mc-3",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "A spring stretches 2 inches under a 10 lb pull. Within its elastic limit, how far will it stretch under 20 lb?",
       "options": [
@@ -769,7 +769,7 @@
     {
       "id": "mc-044",
       "lesson": "mc-3",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "A siphon carries water over a wall and down the other side. What keeps the flow moving?",
       "options": [
@@ -855,6 +855,51 @@
       ],
       "answer": 3,
       "explanation": "Doubling the force doubles the stretch, so 12 lb stretches the spring 6 inches."
+    },
+    {
+      "id": "mc-046",
+      "lesson": "mc-1",
+      "difficulty": 4,
+      "check": false,
+      "prompt": "A 180 lb load sits 2 feet from the fulcrum of a lever. How much effort applied 6 feet from the fulcrum will balance it, ignoring friction?",
+      "options": [
+        "30 lb",
+        "60 lb",
+        "90 lb",
+        "120 lb"
+      ],
+      "answer": 1,
+      "explanation": "Balance means load x load arm = effort x effort arm: 180 x 2 = effort x 6. The effort is 360/6 = 60 lb, and the mechanical advantage is 3."
+    },
+    {
+      "id": "mc-047",
+      "lesson": "mc-2",
+      "difficulty": 4,
+      "check": false,
+      "prompt": "A wheel with a 24 inch diameter turns on a 3 inch diameter axle. What is the mechanical advantage?",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "12"
+      ],
+      "answer": 2,
+      "explanation": "For a wheel and axle, MA is the wheel radius divided by the axle radius: 12 / 1.5 = 8. Using diameters gives the same ratio, but comparing diameter to radius does not."
+    },
+    {
+      "id": "mc-048",
+      "lesson": "mc-1",
+      "difficulty": 4,
+      "check": false,
+      "prompt": "A block and tackle has five rope segments supporting the moving block. Ignoring friction, what effort lifts a 500 lb load?",
+      "options": [
+        "50 lb",
+        "250 lb",
+        "500 lb",
+        "100 lb"
+      ],
+      "answer": 3,
+      "explanation": "Each supporting segment carries one fifth of the load, so the effort is 500 / 5 = 100 lb. The trade is distance: the rope must be pulled five times as far as the load rises."
     }
   ]
 }

@@ -5,7 +5,7 @@ struct SubtestScore: Identifiable, Hashable {
     let correct: Int
     let total: Int
     let seconds: Int
-    /// Mean difficulty of the items that were served (1...3).
+    /// Mean difficulty of the items that were served (1...4).
     let averageDifficulty: Double
 
     var id: String { subtest.rawValue }
@@ -18,7 +18,9 @@ struct SubtestScore: Identifiable, Hashable {
     /// the standard-score scale with 55% correct at the national mean.
     var standard: Int {
         guard total > 0 else { return 50 }
-        let difficultyAdjustment = (2.0 - averageDifficulty) * 0.06
+        // Harder served items raise the estimate for the same percent correct;
+        // an adaptive test hands the strongest students the hardest items.
+        let difficultyAdjustment = (averageDifficulty - 2.0) * 0.06
         let adjusted = min(max(percentCorrect + difficultyAdjustment, 0), 1)
         let raw = 50.0 + 10.0 * ((adjusted - 0.55) / 0.20)
         return Int(min(max(raw.rounded(), 20), 80))

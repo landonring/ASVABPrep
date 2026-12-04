@@ -32,13 +32,11 @@ struct PracticeView: View {
                 }
 
                 VStack(alignment: .leading, spacing: 12) {
-                    SectionHeading(title: "Subtest drills", subtitle: "Twelve items, instant feedback, no clock")
+                    SectionHeading(title: "Subtest drills", subtitle: "Easy, medium or hard · instant feedback, no clock")
                     LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 12), count: 2), spacing: 12) {
                         ForEach(content.subtests) { info in
                             let sub = Subtest(rawValue: info.id) ?? .ar
-                            Button {
-                                start(TestEngine.drill(store: content, subtest: sub, progress: store.progress))
-                            } label: {
+                            VStack(alignment: .leading, spacing: 9) {
                                 HStack(spacing: 11) {
                                     SubtestChip(info: info)
                                     VStack(alignment: .leading, spacing: 2) {
@@ -51,22 +49,46 @@ struct PracticeView: View {
                                             .lineLimit(1)
                                     }
                                     Spacer(minLength: 0)
-                                    Image(systemName: "play.circle")
-                                        .font(.system(size: 13))
-                                        .foregroundStyle(Theme.accent)
                                 }
-                                .padding(11)
-                                .background(
-                                    RoundedRectangle(cornerRadius: 10, style: .continuous)
-                                        .fill(Theme.panel)
-                                )
-                                .overlay(
-                                    RoundedRectangle(cornerRadius: 10, style: .continuous)
-                                        .stroke(Theme.stroke, lineWidth: 1)
-                                )
-                                .contentShape(Rectangle())
+                                HStack(spacing: 5) {
+                                    ForEach(DrillTier.allCases) { tier in
+                                        Button {
+                                            start(TestEngine.drill(store: content, subtest: sub,
+                                                                   tier: tier, progress: store.progress))
+                                        } label: {
+                                            HStack(spacing: 3) {
+                                                Text(tier.title)
+                                                Image(systemName: "play.fill")
+                                                    .font(.system(size: 6.5))
+                                            }
+                                            .font(.system(size: 10, weight: .medium))
+                                            .foregroundStyle(tierColour(tier))
+                                            .frame(maxWidth: .infinity)
+                                            .padding(.vertical, 5)
+                                            .background(
+                                                RoundedRectangle(cornerRadius: 6, style: .continuous)
+                                                    .fill(tierColour(tier).opacity(0.12))
+                                            )
+                                            .overlay(
+                                                RoundedRectangle(cornerRadius: 6, style: .continuous)
+                                                    .stroke(tierColour(tier).opacity(0.25), lineWidth: 1)
+                                            )
+                                            .contentShape(Rectangle())
+                                        }
+                                        .buttonStyle(.plain)
+                                        .help(tier.detail)
+                                    }
+                                }
                             }
-                            .buttonStyle(.plain)
+                            .padding(11)
+                            .background(
+                                RoundedRectangle(cornerRadius: 10, style: .continuous)
+                                    .fill(Theme.panel)
+                            )
+                            .overlay(
+                                RoundedRectangle(cornerRadius: 10, style: .continuous)
+                                    .stroke(Theme.stroke, lineWidth: 1)
+                            )
                         }
                     }
                 }
@@ -81,14 +103,27 @@ struct PracticeView: View {
         .background(Theme.background)
     }
 
+    private func tierColour(_ tier: DrillTier) -> Color {
+        switch tier {
+        case .easy: return Theme.success
+        case .medium: return Theme.gold
+        case .hard: return Theme.danger
+        }
+    }
+
     private var fullTestCard: some View {
         VStack(alignment: .leading, spacing: 12) {
             HStack {
                 SectionHeading(title: "Full Practice ASVAB", subtitle: "All ten subtests in official order")
                 Spacer()
+                Tag(text: "ADAPTIVE", color: Theme.gold)
                 Tag(text: "135 ITEMS", color: Theme.accent)
             }
             Text("The same item counts as the computer test: 15 General Science, 15 Arithmetic Reasoning, 15 Word Knowledge, 10 Paragraph Comprehension, 15 Mathematics Knowledge, 15 Electronics, 10 Auto, 10 Shop, 15 Mechanical and 15 Assembling Objects.")
+                .font(.system(size: 11.5))
+                .foregroundStyle(Theme.secondary)
+                .fixedSize(horizontal: false, vertical: true)
+            Text("Adaptive, like the real computer test: it opens at medium. Each correct answer moves you up a level; a miss moves you down one and the level holds there until your next correct answer. The questions follow you.")
                 .font(.system(size: 11.5))
                 .foregroundStyle(Theme.secondary)
                 .fixedSize(horizontal: false, vertical: true)

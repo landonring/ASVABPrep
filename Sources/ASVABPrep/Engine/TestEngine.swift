@@ -1,13 +1,72 @@
 import Foundation
 
+/// The three drill levels. The ladder sits one band higher than the old
+/// easy/medium/hard tags: Easy serves what used to be the medium bank, Medium
+/// serves what used to be the hard bank, and Hard serves the new top band.
+enum DrillTier: String, CaseIterable, Identifiable {
+    case easy, medium, hard
+
+    var id: String { rawValue }
+
+    var title: String {
+        switch self {
+        case .easy: return "Easy"
+        case .medium: return "Medium"
+        case .hard: return "Hard"
+        }
+    }
+
+    var band: Int {
+        switch self {
+        case .easy: return 2
+        case .medium: return 3
+        case .hard: return 4
+        }
+    }
+
+    var detail: String {
+        switch self {
+        case .easy: return "Warm-up at the old medium level"
+        case .medium: return "The old hard level"
+        case .hard: return "The toughest items in the bank"
+        }
+    }
+}
+
+enum Difficulty {
+    /// Lowest band served. The adaptive test floors here.
+    static let first = 1
+    /// Where the full test opens: medium, not the easiest band.
+    static let start = 2
+    /// Highest band in the bank.
+    static let top = 4
+
+    static func name(_ band: Int) -> String {
+        switch band {
+        case 1: return "Easy"
+        case 2: return "Medium"
+        case 3: return "Hard"
+        default: return "Hardest"
+        }
+    }
+}
+
 struct TestSection: Identifiable {
     let subtest: Subtest
+    /// The exact items for a drill or AFQT section; the candidate pool for an
+    /// adaptive section, which draws from it as the level moves.
     let questions: [Question]
     /// Seconds allowed. Zero means untimed.
     let seconds: Int
+    /// How many items an adaptive section serves. Nil for a fixed section.
+    let adaptiveCount: Int?
 
     var id: String { subtest.rawValue }
     var isTimed: Bool { seconds > 0 }
+    var isAdaptive: Bool { adaptiveCount != nil }
+    /// Number of questions the section will contain, whether or not they are
+    /// materialized yet. Adaptive sections fill in as you answer.
+    var plannedCount: Int { adaptiveCount ?? questions.count }
 }
 
 struct TestForm {
@@ -15,17 +74,20 @@ struct TestForm {
     let title: String
     let sections: [TestSection]
 
-    var questionCount: Int { sections.reduce(0) { $0 + $1.questions.count } }
+    var questionCount: Int { sections.reduce(0) { $0 + $1.plannedCount } }
+    var isAdaptive: Bool { sections.contains { $0.isAdaptive } }
 }
 
 enum TestEngine {
-    /// Builds the full 135-item CAT-ASVAB practice form from the official counts.
+    /// Builds the full 135-item CAT-ASVAB practice form from the official
+    /// counts. Each section carries the whole subtest bank as its pool; the
+    /// session picks items at the current level as the test runs.
     static func fullForm(store: ContentStore, progress: StudyProgress) -> TestForm {
         let sections = store.subtests.compactMap { info -> TestSection? in
             guard let sub = Subtest(rawValue: info.id),
-                  let pool = store.bank[sub], !pool.isEmpty else { return nil }
-            let selected = pick(from: pool, count: info.count, progress: progress)
-            return TestSection(subtest: sub, questions: selected, seconds: info.minutes * 60)
+                  let pool = store.bank[sub], pool.count >= info.count else { return nil }
+            return TestSection(subtest: sub, questions: pool.shuffled(),
+                               seconds: info.minutes * 60, adaptiveCount: info.count)
         }
         return TestForm(kind: .full, title: "Full Practice ASVAB", sections: sections)
     }
@@ -36,16 +98,23 @@ enum TestEngine {
             guard let sub = Subtest(rawValue: info.id),
                   let pool = store.bank[sub], !pool.isEmpty else { return nil }
             let selected = pick(from: pool, count: info.count, progress: progress)
-            return TestSection(subtest: sub, questions: selected, seconds: timed ? info.minutes * 60 : 0)
+            return TestSection(subtest: sub, questions: selected,
+                               seconds: timed ? info.minutes * 60 : 0, adaptiveCount: nil)
         }
         return TestForm(kind: .afqt, title: "AFQT Focus Test", sections: sections)
     }
 
-    static func drill(store: ContentStore, subtest: Subtest, count: Int = 12, progress: StudyProgress) -> TestForm {
+    /// A drill from one difficulty band. The band is exclusive: an Easy set is
+    /// all band 2, a Medium set all band 3, a Hard set all band 4.
+    static func drill(store: ContentStore, subtest: Subtest, tier: DrillTier = .medium,
+                      count: Int = 12, progress: StudyProgress) -> TestForm {
         let pool = store.bank[subtest] ?? []
-        let selected = pick(from: pool, count: min(count, pool.count), progress: progress)
-        return TestForm(kind: .drill, title: "\(store.name(subtest)) Drill",
-                        sections: [TestSection(subtest: subtest, questions: selected, seconds: 0)])
+        let band = pool.filter { $0.difficulty == tier.band }
+        let selected = pick(from: band.isEmpty ? pool : band,
+                            count: min(count, max(band.count, 1)), progress: progress)
+        return TestForm(kind: .drill, title: "\(store.name(subtest)) · \(tier.title)",
+                        sections: [TestSection(subtest: subtest, questions: selected,
+                                               seconds: 0, adaptiveCount: nil)])
     }
 
     /// Prefers items you have missed, then fills randomly so repeats stay low.
@@ -57,7 +126,8 @@ enum TestEngine {
     }
 }
 
-/// A live attempt. Owns answers, flags and the per-section clock.
+/// A live attempt. Owns answers, flags, the per-section clock and — on the full
+/// test — the adaptive level that decides which band the next item comes from.
 final class TestSession: ObservableObject, Identifiable {
     let id = UUID()
     let form: TestForm
@@ -72,29 +142,59 @@ final class TestSession: ObservableObject, Identifiable {
     @Published private(set) var isPaused = false
     /// Set when the clock runs out on a timed section so the runner can move on.
     @Published var sectionExpired = false
+    /// Current adaptive level. Starts at medium and moves one band per answer.
+    @Published private(set) var level = Difficulty.start
+    /// True after a miss until the next correct answer, so a run of misses does
+    /// not keep dropping the level.
+    @Published private(set) var levelHeld = false
+
+    /// Questions materialized so far, one list per section. Fixed sections are
+    /// filled at init; adaptive sections grow as the test is worked.
+    @Published private(set) var served: [[Question]]
 
     private var lastTick = Date()
     private var sectionElapsed: [String: Int] = [:]
 
     init(form: TestForm) {
         self.form = form
+        self.served = form.sections.map { $0.isAdaptive ? [] : $0.questions }
         remaining = form.sections.first?.seconds ?? 0
+        materialize(section: 0, through: 0)
     }
 
     var section: TestSection { form.sections[min(sectionIndex, form.sections.count - 1)] }
-    var question: Question? {
-        guard questionIndex < section.questions.count else { return nil }
-        return section.questions[questionIndex]
+    /// Planned size of the current section, including questions not yet drawn.
+    var sectionCount: Int { form.sections.isEmpty ? 0 : section.plannedCount }
+    var question: Question? { servedQuestion(at: questionIndex) }
+
+    func servedQuestion(at index: Int) -> Question? {
+        guard served.indices.contains(sectionIndex) else { return nil }
+        let list = served[sectionIndex]
+        return list.indices.contains(index) ? list[index] : nil
     }
+
+    var levelName: String { Difficulty.name(level) }
     var isLastSection: Bool { sectionIndex >= form.sections.count - 1 }
     var sectionTimeUp: Bool { section.isTimed && remaining <= 0 }
 
-    var answeredCount: Int { section.questions.filter { answers[$0.id] != nil }.count }
+    var answeredCount: Int {
+        guard served.indices.contains(sectionIndex) else { return 0 }
+        return served[sectionIndex].filter { answers[$0.id] != nil }.count
+    }
     var totalAnswered: Int { answers.count }
 
     func answer(_ index: Int) {
         guard let question else { return }
+        let isFirstAnswer = answers[question.id] == nil
         answers[question.id] = index
+        guard isFirstAnswer, section.isAdaptive else { return }
+        if question.isCorrect(index) {
+            level = min(level + 1, Difficulty.top)
+            levelHeld = false
+        } else if !levelHeld {
+            level = max(level - 1, Difficulty.first)
+            levelHeld = true
+        }
     }
 
     func toggleFlag() {
@@ -103,11 +203,14 @@ final class TestSession: ObservableObject, Identifiable {
     }
 
     func go(to index: Int) {
-        questionIndex = min(max(index, 0), max(section.questions.count - 1, 0))
+        let target = min(max(index, 0), max(sectionCount - 1, 0))
+        materialize(section: sectionIndex, through: target)
+        questionIndex = target
     }
 
     func next() {
-        if questionIndex + 1 < section.questions.count {
+        if questionIndex + 1 < sectionCount {
+            materialize(section: sectionIndex, through: questionIndex + 1)
             questionIndex += 1
         } else if !isLastSection {
             advanceSection()
@@ -126,6 +229,7 @@ final class TestSession: ObservableObject, Identifiable {
         remaining = section.seconds
         sectionExpired = false
         lastTick = Date()
+        materialize(section: sectionIndex, through: 0)
     }
 
     /// Called by the runner's timer. Counts real elapsed time and the countdown.
@@ -156,15 +260,51 @@ final class TestSession: ObservableObject, Identifiable {
         return untimed > 0 ? max(elapsed / max(untimed, 1), 0) : 0
     }
 
+    // MARK: - Adaptive selection
+
+    /// Draws questions until `target` is materialized, never past the section's
+    /// planned size. The band is chosen by the level at the moment of the draw.
+    private func materialize(section index: Int, through target: Int) {
+        guard form.sections.indices.contains(index), form.sections[index].isAdaptive else { return }
+        let section = form.sections[index]
+        guard section.plannedCount > 0 else { return }
+        let last = min(target, section.plannedCount - 1)
+        while served[index].count <= last && served[index].count < section.plannedCount {
+            guard let next = nextAdaptiveQuestion(in: index) else { break }
+            served[index].append(next)
+        }
+    }
+
+    private func nextAdaptiveQuestion(in index: Int) -> Question? {
+        let section = form.sections[index]
+        let used = Set(served[index].map(\.id))
+        let candidates = section.questions.filter { !used.contains($0.id) }
+        guard !candidates.isEmpty else { return nil }
+        if let exact = candidates.first(where: { $0.difficulty == level }) { return exact }
+        // The band may be exhausted: take the nearest one, harder on a tie.
+        return candidates.min { a, b in
+            let da = abs(a.difficulty - level), db = abs(b.difficulty - level)
+            if da != db { return da < db }
+            return a.difficulty > b.difficulty
+        }
+    }
+
     func finish() -> ScoreReport {
         recordSectionTime()
+        // Everything left unanswered still counts, so materialize the rest of
+        // each adaptive section before scoring.
+        for index in form.sections.indices where form.sections[index].isAdaptive {
+            materialize(section: index, through: form.sections[index].plannedCount - 1)
+        }
+
         var scores: [SubtestScore] = []
         var missed: [String] = []
 
-        for section in form.sections {
+        for (index, section) in form.sections.enumerated() {
+            let questions = served.indices.contains(index) ? served[index] : section.questions
             var correct = 0
             var difficultyTotal = 0
-            for question in section.questions {
+            for question in questions {
                 difficultyTotal += question.difficulty
                 if answers[question.id] == question.answer {
                     correct += 1
@@ -172,12 +312,12 @@ final class TestSession: ObservableObject, Identifiable {
                     missed.append(question.id)
                 }
             }
-            let avgDifficulty = section.questions.isEmpty ? 2.0
-                : Double(difficultyTotal) / Double(section.questions.count)
+            let avgDifficulty = questions.isEmpty ? 2.0
+                : Double(difficultyTotal) / Double(questions.count)
             scores.append(SubtestScore(
                 subtest: section.subtest,
                 correct: correct,
-                total: section.questions.count,
+                total: questions.count,
                 seconds: sectionElapsed[section.id] ?? 0,
                 averageDifficulty: avgDifficulty
             ))

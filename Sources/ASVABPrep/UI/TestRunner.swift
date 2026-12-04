@@ -15,6 +15,13 @@ struct TestRunner: View {
     private var question: Question? { session.question }
     private var isDrill: Bool { session.form.kind == .drill }
 
+    private var headerDetail: String {
+        if isDrill { return "Untimed · answers reviewed at the end" }
+        if session.form.isAdaptive { return "Adaptive · a correct answer raises the level, a miss lowers it" }
+        if session.form.kind == .afqt { return "Untimed · answers reviewed at the end" }
+        return "Official time limit for this subtest"
+    }
+
     var body: some View {
         VStack(spacing: 0) {
             header
@@ -93,7 +100,7 @@ struct TestRunner: View {
     }
 
     private var unansweredMessage: String {
-        let left = session.section.questions.count - session.answeredCount
+        let left = session.sectionCount - session.answeredCount
         if left == 0 { return "Every question in this section is answered." }
         return "\(left) question\(left == 1 ? "" : "s") in this section are unanswered."
     }
@@ -123,9 +130,7 @@ struct TestRunner: View {
                                 .foregroundStyle(Theme.secondary)
                         }
                     }
-                    Text(session.form.kind == .afqt || isDrill
-                         ? "Untimed · answers reviewed at the end"
-                         : "Official time limit for this subtest")
+                    Text(headerDetail)
                         .font(.system(size: 10))
                         .foregroundStyle(Theme.secondary)
                 }
@@ -202,20 +207,24 @@ struct TestRunner: View {
                 Text(ContentStore.shared.name(session.section.subtest))
                     .font(.system(size: 11))
                     .foregroundStyle(Theme.secondary)
+                if session.form.isAdaptive {
+                    Tag(text: "LEVEL \(session.level) · \(session.levelName.uppercased())", color: Theme.gold)
+                }
                 Spacer()
-                Text("\(session.answeredCount) of \(session.section.questions.count) answered")
+                Text("\(session.answeredCount) of \(session.sectionCount) answered")
                     .font(.system(size: 10, design: .rounded))
                     .foregroundStyle(Theme.secondary)
-                ProgressBar(value: Double(session.answeredCount) / Double(max(session.section.questions.count, 1)),
+                ProgressBar(value: Double(session.answeredCount) / Double(max(session.sectionCount, 1)),
                             tint: Theme.accent, height: 4)
                     .frame(width: 120)
             }
 
             if showGrid {
                 LazyVGrid(columns: Array(repeating: GridItem(.fixed(30), spacing: 6), count: 15), spacing: 6) {
-                    ForEach(Array(session.section.questions.enumerated()), id: \.offset) { index, item in
-                        let answered = session.answers[item.id] != nil
-                        let flagged = session.flagged.contains(item.id)
+                    ForEach(0..<session.sectionCount, id: \.self) { index in
+                        let item = session.servedQuestion(at: index)
+                        let answered = item.flatMap { session.answers[$0.id] } != nil
+                        let flagged = item.map { session.flagged.contains($0.id) } ?? false
                         Button {
                             session.go(to: index)
                         } label: {
@@ -255,7 +264,9 @@ struct TestRunner: View {
                         .font(.system(size: 10, weight: .semibold))
                         .tracking(0.5)
                         .foregroundStyle(Theme.secondary)
-                    if question.difficulty >= 3 {
+                    if question.difficulty >= 4 {
+                        Tag(text: "HARDEST", color: Theme.danger)
+                    } else if question.difficulty == 3 {
                         Tag(text: "HARD", color: Theme.danger)
                     }
                     Spacer()
@@ -385,7 +396,7 @@ struct TestRunner: View {
             if isDrill {
                 Button(revealed ? "Next" : "Reveal answer") {
                     if revealed {
-                        if session.questionIndex + 1 < session.section.questions.count {
+                        if session.questionIndex + 1 < session.sectionCount {
                             session.next()
                         } else {
                             finish()
@@ -395,7 +406,7 @@ struct TestRunner: View {
                     }
                 }
                 .buttonStyle(PrimaryButtonStyle())
-            } else if session.questionIndex + 1 < session.section.questions.count {
+            } else if session.questionIndex + 1 < session.sectionCount {
                 Button("Next question") {
                     session.next()
                 }

@@ -13,7 +13,7 @@
 
 <p align="center">
   <b>Pick your branch, pick your state, then study for the ASVAB the way it is actually given.</b><br>
-  Thirty visual lessons, 409 multiple-choice items, a 135-item practice test that matches the real computer test, and the jobs your scores actually unlock.
+  Thirty visual lessons, 432 multiple-choice items, a 135-item adaptive practice test that matches the real computer test, and the jobs your scores actually unlock.
 </p>
 
 <p align="center">
@@ -34,8 +34,8 @@ only four of them.
 ASVAB Prep answers both. You choose your branch and your state once, and the app turns that into a
 target score, the line scores that branch actually reads, and the Guard education benefits for where
 you live. Study is organised by subtest with three lessons each, every lesson ends with four checks,
-and Practice serves a full 135-item test with the real clocks or a shorter AFQT-only test with the
-clock off. Results break the attempt down by subtest, estimate your AFQT percentile and category,
+and Practice serves a full 135-item adaptive test with the real clocks or a shorter AFQT-only test
+with the clock off. Results break the attempt down by subtest, estimate your AFQT percentile and category,
 compute your branch's line scores, and name the three subtests to work on next.
 
 No account, no subscription, no analytics, no network calls. A 9 MB app, one command to install,
@@ -58,16 +58,16 @@ and your work stays in a folder you can open yourself.
 
 | Subtest | Items on the real CAT | Time | Lessons | Practice items |
 |---|---|---|---|---|
-| General Science (GS) | 15 | 12 min | 3 | 40 |
+| General Science (GS) | 15 | 12 min | 3 | 42 |
 | Arithmetic Reasoning (AR) | 15 | 55 min | 3 | 55 |
 | Word Knowledge (WK) | 15 | 9 min | 3 | 55 |
 | Paragraph Comprehension (PC) | 10 | 27 min | 3 | 35 |
 | Mathematics Knowledge (MK) | 15 | 31 min | 3 | 55 |
-| Electronics Information (EI) | 15 | 10 min | 3 | 40 |
-| Auto Information (AI) | 10 | 7 min | 3 | 30 |
-| Shop Information (SI) | 10 | 6 min | 3 | 30 |
-| Mechanical Comprehension (MC) | 15 | 22 min | 3 | 45 |
-| Assembling Objects (AO) | 15 | 18 min | 3 | 24 |
+| Electronics Information (EI) | 15 | 10 min | 3 | 44 |
+| Auto Information (AI) | 10 | 7 min | 3 | 33 |
+| Shop Information (SI) | 10 | 6 min | 3 | 33 |
+| Mechanical Comprehension (MC) | 15 | 22 min | 3 | 48 |
+| Assembling Objects (AO) | 15 | 18 min | 3 | 32 |
 
 Every practice item is original, multiple choice with four options, one correct answer, a short
 explanation, a difficulty level, and a lesson tag so missed questions point back at the reading.
@@ -88,12 +88,13 @@ synonyms, so a decent score there should make the real section feel easier.
 
 **A practice test that behaves like the real one**
 - Full Practice ASVAB: exactly 135 items in official order, with each subtest's real clock, a countdown, flag-for-review, a jump grid and a submit guard that tells you how many are unanswered.
+- Adaptive difficulty, like the computer test: it opens at medium. Each correct answer moves you up a band, a miss moves you down one and the band holds there until your next correct answer. A badge shows the current level; the next question is drawn to match it.
 - AFQT Focus Test: only AR, WK, PC and MK, untimed by default with a switch for the real per-subtest clocks.
-- Subtest drills: twelve items with instant feedback and the explanation.
+- Subtest drills: easy, medium and hard sets with instant feedback and the explanation. The ladder is shifted up a notch, so easy draws what used to be the medium bank, medium the old hard bank, and hard the new top band. A drill never leaves its own band.
 - Assembling Objects items are drawn from compact shape specs, with the correct join and three near-misses (mirrored, rotated, gapped). The real subtest uses photographs; the app says so in the lesson.
 
 **Scoring you can reason about**
-- Percent correct is adjusted for item difficulty, mapped to the ASVAB's mean-50/SD-10 scale, then combined as VE from WK and PC, and AFQT = 2(VE) + AR + MK — the formula in force since 1989.
+- Percent correct is adjusted for the difficulty of the items actually served — harder items raise the estimate — then mapped to the ASVAB's mean-50/SD-10 scale, combined as VE from WK and PC, and AFQT = 2(VE) + AR + MK, the formula in force since 1989.
 - The composite is converted to a percentile against the 1997 norm (mean 200, SD roughly 24.5) and clamped to the reported 1–99 range, with the official category table (I through V).
 - Line scores use the published composites: Army GT, Navy GT/EL/BEE/ENG/MEC/MEC2/NUC/OPS/HM/ADM, Air Force MAGE, Marine GT/MM/EL/CL, and Coast Guard rating sums with their minimums.
 - Every screen that shows a score says it is an estimate, and why.

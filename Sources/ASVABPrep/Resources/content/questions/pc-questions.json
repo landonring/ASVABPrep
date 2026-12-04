@@ -34,7 +34,7 @@
     {
       "id": "pc-003",
       "lesson": "pc-1",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "During the Second World War, American shipyards built Liberty ships from prefabricated sections welded together rather than riveted. A single yard could deliver one hull in a matter of weeks, and roughly 2,700 were completed. The speed came at a cost: some early hulls cracked in cold water, a problem traced to square hatch corners that concentrated stress. Designers rounded those corners, and the failures became far less frequent.\n\nWhat can be inferred about the design change?",
       "options": [
@@ -49,7 +49,7 @@
     {
       "id": "pc-004",
       "lesson": "pc-1",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "A torque wrench does not simply tighten a bolt as far as it will go. It measures the twisting force applied and signals the mechanic when a set value is reached, usually with a click or a brief release of resistance. Under-tightening can let a joint work loose; over-tightening can stretch or snap the fastener. Manufacturers publish a specification for nearly every critical joint, and the wrench exists so that the mechanic can hit that number repeatably.\n\nWhy does the passage mention under-tightening and over-tightening?",
       "options": [
@@ -79,7 +79,7 @@
     {
       "id": "pc-006",
       "lesson": "pc-1",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "Before the telegraph, a message moved only as fast as a rider or a train could carry it, so dispatchers along a rail line could not know where a train actually was. The telegraph changed that. Station agents tapped train positions down the line within minutes, and dispatchers issued orders that kept trains from meeting on a single track. Train speeds rose not because engines improved, but because the space between trains could finally be managed.\n\nAccording to the passage, what allowed trains to run faster?",
       "options": [
@@ -124,7 +124,7 @@
     {
       "id": "pc-009",
       "lesson": "pc-2",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "Reef-building corals live in partnership with microscopic algae that supply them with food and give them color. When water grows too warm, the corals expel the algae. The coral tissue turns stark white, a condition called bleaching, and the colony begins to starve. If the water cools within a few weeks, the algae may return. If the heat persists, the coral dies, and the reef structure slowly erodes.\n\nAs used in the passage, the word bleaching most nearly means",
       "options": [
@@ -139,7 +139,7 @@
     {
       "id": "pc-010",
       "lesson": "pc-2",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "A warehouse that counts its whole stock once a year will always be least certain about inventory in the months just before that count. Cycle counting replaces the annual event with small daily counts of a rotating set of items. Errors surface within days, while the cause is still fresh, and the staff never has to close the building for a full audit. The count becomes routine work instead of a yearly disruption.\n\nWhat is the main advantage of cycle counting described in the passage?",
       "options": [
@@ -154,7 +154,7 @@
     {
       "id": "pc-011",
       "lesson": "pc-2",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "The keeper's log for that winter is short on feeling and long on facts: wind direction, hours of fog, the amount of oil burned, the arrival of a supply boat three days late. Only once does the tone slip. On the page for the longest night, after recording that the lamp had burned without interruption, the keeper adds a single line: the sea was loud enough to hear through the stone.\n\nThe final line of the log most likely suggests that the keeper",
       "options": [
@@ -184,7 +184,7 @@
     {
       "id": "pc-013",
       "lesson": "pc-2",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "For centuries, sailors on long voyages suffered bleeding gums, reopening wounds and exhaustion. A Scottish naval surgeon, James Lind, ran one of the first controlled comparisons in medicine in 1747: he gave groups of scorbutic sailors different remedies, including citrus fruit. Those given citrus recovered. The navy was slow to adopt the finding, and scurvy continued to appear on long deployments for decades afterward.\n\nWhat does the passage suggest about the adoption of Lind's finding?",
       "options": [
@@ -259,7 +259,7 @@
     {
       "id": "pc-018",
       "lesson": "pc-2",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "Birds that migrate at night appear to use the stars, but not as a simple map. Chicks raised in a planetarium learned to orient to the pattern of rotation around the pole star rather than to any single star. On cloudy nights, many species fall back on Earth's magnetic field. Experiments that shifted the field with coils caused the birds to change heading even when the sky was clear, which suggests the two systems work together.\n\nWhat did the planetarium experiment show?",
       "options": [
@@ -274,7 +274,7 @@
     {
       "id": "pc-019",
       "lesson": "pc-2",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "Desalination plants separate fresh water from salt, usually by forcing seawater through a membrane at high pressure. The process works, but it takes energy: pumping water against a membrane is the largest operating cost, and the leftover brine must be discharged carefully so it does not smother seabed life. Coastal cities short of water accept those costs; inland cities rarely do, because the water still has to be pumped a long way.\n\nWhat can be inferred about desalination for inland cities?",
       "options": [
@@ -304,7 +304,7 @@
     {
       "id": "pc-021",
       "lesson": "pc-3",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "The familiar QWERTY keyboard was arranged in the 1870s partly to keep the most frequently used type bars from colliding. When electric typewriters and then computers removed the collision problem, other layouts that grouped common letters together could have replaced it. They did not, largely because a generation of typists had already learned QWERTY, and retraining a workforce is expensive. The arrangement persisted out of habit rather than necessity.\n\nAs used in the passage, inferior most nearly means",
       "options": [
@@ -334,7 +334,7 @@
     {
       "id": "pc-023",
       "lesson": "pc-3",
-      "difficulty": 3,
+      "difficulty": 4,
       "check": false,
       "prompt": "Growing the same crop in the same field year after year allows pests and diseases that specialize in that crop to build up in the soil. Rotating to an unrelated crop interrupts their life cycle, because the pest that thrives on corn does not feed on soybeans. Rotation also varies how deeply roots draw water and nutrients, which can leave the soil in better condition than a single crop would.\n\nWhy does crop rotation reduce pest problems?",
       "options": [
@@ -439,7 +439,7 @@
     {
       "id": "pc-030",
       "lesson": "pc-3",
-      "difficulty": 2,
+      "difficulty": 3,
       "check": false,
       "prompt": "Radio phraseology in air traffic control is deliberately repetitive and narrow. Every instruction follows a fixed pattern, numbers are spoken digit by digit, and standard words replace ambiguous ones: roger means received, wilco means will comply. The aim is to reduce the chance that two pilots interpret the same transmission differently. Plain conversational language, however clear to a listener on the ground, is not trusted in the air.\n\nWhy does air traffic control use fixed phrases?",
       "options": [
