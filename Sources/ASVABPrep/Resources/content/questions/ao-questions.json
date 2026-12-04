@@ -836,7 +836,7 @@
       "check": false,
       "prompt": "Which figure is made by joining the two pieces exactly as shown?",
       "answer": 0,
-      "explanation": "The wedge is turned on its side and the L is mirrored before the two meet. Check each piece against the stem, not just the overall silhouette.",
+      "explanation": "Join the two pieces exactly as drawn. The other options turn, mirror or separate a piece, so compare each piece with the stem rather than the overall outline.",
       "figure": {
         "pieces": [
           {
@@ -861,7 +861,7 @@
       "check": false,
       "prompt": "Which figure is made by joining the two pieces exactly as shown?",
       "answer": 1,
-      "explanation": "The arc sits on its flat edge under the rhombus, which is turned 45 degrees. A rotated arc or a mirrored rhombus is the usual trap here.",
+      "explanation": "Join the two pieces exactly as drawn. The other options turn, mirror or separate a piece, so compare each piece with the stem rather than the overall outline.",
       "figure": {
         "pieces": [
           {
@@ -886,7 +886,7 @@
       "check": false,
       "prompt": "Which figure is made by joining the two pieces exactly as shown?",
       "answer": 2,
-      "explanation": "The triangle points the opposite way from its default and the notch opens downward. Two separate flips are needed, which rules out the single-change distractors.",
+      "explanation": "Join the two pieces exactly as drawn. The other options turn, mirror or separate a piece, so compare each piece with the stem rather than the overall outline.",
       "figure": {
         "pieces": [
           {
@@ -911,7 +911,7 @@
       "check": false,
       "prompt": "Which figure is made by joining the two pieces exactly as shown?",
       "answer": 3,
-      "explanation": "The L is upside down and the wedge is mirrored, so the long leg and the slope both change direction. Compare the corner of the L first.",
+      "explanation": "Join the two pieces exactly as drawn. The other options turn, mirror or separate a piece, so compare each piece with the stem rather than the overall outline.",
       "figure": {
         "pieces": [
           {
@@ -936,7 +936,7 @@
       "check": false,
       "prompt": "Which figure is made by joining the two pieces exactly as shown?",
       "answer": 0,
-      "explanation": "The rhombus becomes a square standing on a corner, and the half circle bulges to the left. A mirrored half circle alone would flip the bulge.",
+      "explanation": "Join the two pieces exactly as drawn. The other options turn, mirror or separate a piece, so compare each piece with the stem rather than the overall outline.",
       "figure": {
         "pieces": [
           {
@@ -961,7 +961,7 @@
       "check": false,
       "prompt": "Which figure is made by joining the two pieces exactly as shown?",
       "answer": 1,
-      "explanation": "The notch moves to the left edge and the triangle points down into the square. Watch the notch: it is the easiest feature to check.",
+      "explanation": "Join the two pieces exactly as drawn. The other options turn, mirror or separate a piece, so compare each piece with the stem rather than the overall outline.",
       "figure": {
         "pieces": [
           {
@@ -986,7 +986,7 @@
       "check": false,
       "prompt": "Which figure is made by joining the two pieces exactly as shown?",
       "answer": 2,
-      "explanation": "The wedge's slope faces the other way and the arc opens to the side rather than upward. Rotate the pair in your head before choosing.",
+      "explanation": "Join the two pieces exactly as drawn. The other options turn, mirror or separate a piece, so compare each piece with the stem rather than the overall outline.",
       "figure": {
         "pieces": [
           {
@@ -1012,7 +1012,7 @@
       "check": false,
       "prompt": "Which figure is made by joining the two pieces exactly as shown?",
       "answer": 3,
-      "explanation": "The triangle points right and the L opens down and left. Two rotations and a mirror are in play, so rule out any option that changes only one.",
+      "explanation": "Join the two pieces exactly as drawn. The other options turn, mirror or separate a piece, so compare each piece with the stem rather than the overall outline.",
       "figure": {
         "pieces": [
           {

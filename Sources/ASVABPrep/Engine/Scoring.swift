@@ -20,7 +20,9 @@ struct SubtestScore: Identifiable, Hashable {
         guard total > 0 else { return 50 }
         // Harder served items raise the estimate for the same percent correct;
         // an adaptive test hands the strongest students the hardest items.
-        let difficultyAdjustment = (averageDifficulty - 2.0) * 0.06
+        // Scaling by the earned share keeps a blank run at zero no matter how
+        // hard the items were: difficulty cannot create credit.
+        let difficultyAdjustment = (averageDifficulty - 2.0) * 0.06 * percentCorrect
         let adjusted = min(max(percentCorrect + difficultyAdjustment, 0), 1)
         let raw = 50.0 + 10.0 * ((adjusted - 0.55) / 0.20)
         return Int(min(max(raw.rounded(), 20), 80))

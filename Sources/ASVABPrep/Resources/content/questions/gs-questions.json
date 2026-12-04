@@ -801,15 +801,15 @@
       "lesson": "gs-3",
       "difficulty": 4,
       "check": false,
-      "prompt": "Why does the sky look blue during the day?",
+      "prompt": "A 2 kg cart is pushed with a 6 N force while 2 N of friction acts against it. What is its acceleration?",
       "options": [
-        "The atmosphere absorbs red light and re-emits blue light",
-        "Sunlight is naturally blue at the top of the atmosphere",
-        "Air molecules scatter shorter wavelengths of sunlight more strongly",
-        "The oceans reflect blue light up onto the sky"
+        "1 m/s2",
+        "2 m/s2",
+        "3 m/s2",
+        "4 m/s2"
       ],
-      "answer": 2,
-      "explanation": "Rayleigh scattering is strongest at short wavelengths, so blue light is redirected across the sky far more than red. At sunset the light travels through more air and the blue is scattered out of the direct path, leaving reds and oranges."
+      "answer": 1,
+      "explanation": "The net force is 6 - 2 = 4 N, and a = F/m = 4/2 = 2 m/s2. Using the 6 N push without subtracting friction gives 3 m/s2, the usual trap."
     }
   ]
 }

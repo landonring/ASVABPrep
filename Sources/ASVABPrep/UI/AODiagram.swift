@@ -22,25 +22,92 @@ enum AOVariants {
 
     static func options(for spec: FigureSpec) -> [[PlacedPiece]] {
         let base = layout(spec)
-        var mirrored = base
-        if mirrored.count > 1 {
-            mirrored[1].mirrored.toggle()
-            mirrored[1].rect.origin.x = 1 - mirrored[1].rect.maxX
+        var variants: [[PlacedPiece]] = [base]
+        var seen: Set<String> = [signature(base)]
+
+        func add(_ pieces: [PlacedPiece]) {
+            let key = signature(pieces)
+            guard !seen.contains(key) else { return }
+            seen.insert(key)
+            variants.append(pieces)
         }
-        var rotated = base
-        if rotated.count > 1 {
-            rotated[1].rotation += 90
-            let side = rotated[1].rect.width
-            rotated[1].rect = CGRect(x: rotated[1].rect.midX - side / 2,
-                                     y: rotated[1].rect.midY - side / 2,
-                                     width: side, height: side)
+
+        // Mirroring a symmetric piece changes nothing, and rotating a square or
+        // a rhombus changes nothing either. Generate every candidate and keep
+        // only drawings that actually differ, or two answer choices would show
+        // the same picture and one of them would be marked wrong.
+        add(mirroredAll(base))
+        for index in base.indices {
+            add(rotated(base, index: index))
+            add(mirroredPiece(base, index: index))
+            add(shiftedPiece(base, index: index, by: 0.16))
+            add(shiftedPiece(base, index: index, by: -0.16))
         }
-        var gapped = base
-        if gapped.count > 1 {
-            gapped[1].rect.origin.x += 0.16
-            if gapped[1].rect.maxX > 1 { gapped[1].rect.origin.x -= 0.32 }
+
+        var offset = 0.10
+        while variants.count < 4 && offset < 0.5 {
+            add(shiftedAll(base, by: offset))
+            add(shiftedAll(base, by: -offset))
+            offset += 0.10
         }
-        return [base, mirrored, rotated, gapped]
+        return Array(variants.prefix(4))
+    }
+
+    /// Stable description of a drawing, used to keep the four choices distinct.
+    static func signature(_ pieces: [PlacedPiece]) -> String {
+        pieces.map { piece -> String in
+            let rotation = ((piece.rotation.truncatingRemainder(dividingBy: 360)) + 360)
+                .truncatingRemainder(dividingBy: 360)
+            let rect = String(format: "%.3f,%.3f,%.3f,%.3f",
+                              piece.rect.minX, piece.rect.minY,
+                              piece.rect.width, piece.rect.height)
+            let angle = Int(rotation.rounded())
+            let mirrored = piece.mirrored ? 1 : 0
+            return "\(piece.shape)|\(rect)|\(angle)|\(mirrored)"
+        }.joined(separator: ";")
+    }
+
+    private static func mirroredAll(_ pieces: [PlacedPiece]) -> [PlacedPiece] {
+        pieces.map { piece in
+            var copy = piece
+            copy.mirrored.toggle()
+            copy.rect.origin.x = 1 - copy.rect.maxX
+            return copy
+        }
+    }
+
+    private static func mirroredPiece(_ pieces: [PlacedPiece], index: Int) -> [PlacedPiece] {
+        guard pieces.indices.contains(index) else { return pieces }
+        var copy = pieces
+        copy[index].mirrored.toggle()
+        copy[index].rect.origin.x = 1 - copy[index].rect.maxX
+        return copy
+    }
+
+    private static func rotated(_ pieces: [PlacedPiece], index: Int) -> [PlacedPiece] {
+        guard pieces.indices.contains(index) else { return pieces }
+        var copy = pieces
+        copy[index].rotation += 90
+        return copy
+    }
+
+    private static func shiftedPiece(_ pieces: [PlacedPiece], index: Int, by dx: Double) -> [PlacedPiece] {
+        guard pieces.indices.contains(index) else { return pieces }
+        var copy = pieces
+        copy[index].rect.origin.x += dx
+        if copy[index].rect.maxX > 1 { copy[index].rect.origin.x -= 2 * dx }
+        if copy[index].rect.minX < 0 { copy[index].rect.origin.x += 2 * dx }
+        return copy
+    }
+
+    private static func shiftedAll(_ pieces: [PlacedPiece], by dx: Double) -> [PlacedPiece] {
+        pieces.map { piece in
+            var copy = piece
+            copy.rect.origin.x += dx
+            if copy.rect.maxX > 1 { copy.rect.origin.x -= 2 * dx }
+            if copy.rect.minX < 0 { copy.rect.origin.x += 2 * dx }
+            return copy
+        }
     }
 
     private static func layout(_ spec: FigureSpec) -> [PlacedPiece] {

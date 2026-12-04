@@ -88,7 +88,7 @@ synonyms, so a decent score there should make the real section feel easier.
 
 **A practice test that behaves like the real one**
 - Full Practice ASVAB: exactly 135 items in official order, with each subtest's real clock, a countdown, flag-for-review, a jump grid and a submit guard that tells you how many are unanswered.
-- Adaptive difficulty, like the computer test: it opens at medium. Each correct answer moves you up a band, a miss moves you down one and the band holds there until your next correct answer. A badge shows the current level; the next question is drawn to match it.
+- Adaptive difficulty, like the computer test: it opens at medium. Each correct answer moves you up a band, a miss moves you down one and the band holds there until your next correct answer. A badge shows the current level and the next question is drawn to match it. When a section uses up its hardest items, the level holds, the header says so, and the hardest remaining items are served.
 - AFQT Focus Test: only AR, WK, PC and MK, untimed by default with a switch for the real per-subtest clocks.
 - Subtest drills: easy, medium and hard sets with instant feedback and the explanation. The ladder is shifted up a notch, so easy draws what used to be the medium bank, medium the old hard bank, and hard the new top band. A drill never leaves its own band.
 - Assembling Objects items are drawn from compact shape specs, with the correct join and three near-misses (mirrored, rotated, gapped). The real subtest uses photographs; the app says so in the lesson.

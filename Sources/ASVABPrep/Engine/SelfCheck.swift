@@ -156,6 +156,20 @@ enum SelfCheck {
         let harder = SubtestScore(subtest: .ar, correct: 10, total: 15, seconds: 60, averageDifficulty: 3.5)
         expect(harder.standard > easier.standard,
                "harder items did not raise the standard score (\(harder.standard) vs \(easier.standard))")
+        let blankEasy = SubtestScore(subtest: .ar, correct: 0, total: 15, seconds: 60, averageDifficulty: 1)
+        let blankHard = SubtestScore(subtest: .ar, correct: 0, total: 15, seconds: 60, averageDifficulty: 4)
+        expect(blankHard.standard == blankEasy.standard,
+               "a blank hard test scored \(blankHard.standard) against a blank easy one at \(blankEasy.standard)")
+
+        // Correcting a mistaken answer has to lift the level back, since the
+        // full test lets you change a selection before submitting.
+        if let question = adaptive.question {
+            let settled = adaptive.level
+            adaptive.answer((question.answer + 1) % 4)
+            expect(adaptive.level == settled - 1, "changing a right answer to a miss left level \(adaptive.level)")
+            adaptive.answer(question.answer)
+            expect(adaptive.level == settled, "correcting a miss left level \(adaptive.level), expected \(settled)")
+        }
         expect(report.afqt >= 1 && report.afqt <= 99, "simulated form AFQT out of range")
         expect(report.scores.count == 10, "simulated form scored \(report.scores.count) subtests")
 
@@ -164,8 +178,10 @@ enum SelfCheck {
         expect(Set(store.states.states.map(\.code)).count == store.states.states.count,
                "duplicate state codes")
 
-        // Assembling Objects needs one asymmetric piece per item, or the mirrored
-        // and rotated distractors would be identical to the correct answer.
+        // Assembling Objects needs one asymmetric piece per item, and all four
+        // answer pictures must actually differ. A mirrored square or a rotated
+        // rhombus is the same drawing, which would put two identical choices on
+        // screen and mark one of them wrong.
         let symmetricShapes: Set<String> = ["square", "circle"]
         for question in store.bank[.ao] ?? [] {
             guard let figure = question.figure else {
@@ -175,6 +191,10 @@ enum SelfCheck {
             expect(figure.pieces.count == 2, "\(question.id) does not have two pieces")
             expect(figure.pieces.contains { !symmetricShapes.contains($0.shape) },
                    "\(question.id) uses only symmetric pieces, so its distractors are ambiguous")
+            let variants = AOVariants.options(for: figure)
+            expect(variants.count == 4, "\(question.id) generated \(variants.count) answer pictures")
+            expect(Set(variants.map { AOVariants.signature($0) }).count == variants.count,
+                   "\(question.id) has two identical answer pictures")
         }
 
         // No single answer position may dominate a bank, or the test is guessable.

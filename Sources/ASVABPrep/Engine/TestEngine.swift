@@ -26,9 +26,9 @@ enum DrillTier: String, CaseIterable, Identifiable {
 
     var detail: String {
         switch self {
-        case .easy: return "Warm-up at the old medium level"
-        case .medium: return "The old hard level"
-        case .hard: return "The toughest items in the bank"
+        case .easy: return "The old medium bank"
+        case .medium: return "The old hard bank"
+        case .hard: return "The new top band"
         }
     }
 }
@@ -174,6 +174,10 @@ final class TestSession: ObservableObject, Identifiable {
     }
 
     var levelName: String { Difficulty.name(level) }
+    /// True when the section has used up the current band and is serving the
+    /// hardest items that are left. The badge says the target; this says the
+    /// question in front of you is below it.
+    var isBelowTarget: Bool { form.isAdaptive && (question?.difficulty ?? level) < level }
     var isLastSection: Bool { sectionIndex >= form.sections.count - 1 }
     var sectionTimeUp: Bool { section.isTimed && remaining <= 0 }
 
@@ -185,16 +189,31 @@ final class TestSession: ObservableObject, Identifiable {
 
     func answer(_ index: Int) {
         guard let question else { return }
-        let isFirstAnswer = answers[question.id] == nil
         answers[question.id] = index
-        guard isFirstAnswer, section.isAdaptive else { return }
-        if question.isCorrect(index) {
-            level = min(level + 1, Difficulty.top)
-            levelHeld = false
-        } else if !levelHeld {
-            level = max(level - 1, Difficulty.first)
-            levelHeld = true
+        guard section.isAdaptive else { return }
+        // Answers can be changed before submit, so replay the whole run rather
+        // than only counting the first tap. Correcting a miss lifts the level
+        // back; changing a right answer to a wrong one lowers it.
+        recomputeLevel()
+    }
+
+    private func recomputeLevel() {
+        var newLevel = Difficulty.start
+        var held = false
+        for questions in served {
+            for question in questions {
+                guard let index = answers[question.id] else { continue }
+                if question.isCorrect(index) {
+                    newLevel = min(newLevel + 1, Difficulty.top)
+                    held = false
+                } else if !held {
+                    newLevel = max(newLevel - 1, Difficulty.first)
+                    held = true
+                }
+            }
         }
+        level = newLevel
+        levelHeld = held
     }
 
     func toggleFlag() {
@@ -280,13 +299,16 @@ final class TestSession: ObservableObject, Identifiable {
         let used = Set(served[index].map(\.id))
         let candidates = section.questions.filter { !used.contains($0.id) }
         guard !candidates.isEmpty else { return nil }
-        if let exact = candidates.first(where: { $0.difficulty == level }) { return exact }
-        // The band may be exhausted: take the nearest one, harder on a tie.
-        return candidates.min { a, b in
-            let da = abs(a.difficulty - level), db = abs(b.difficulty - level)
-            if da != db { return da < db }
-            return a.difficulty > b.difficulty
-        }
+        let band = min(max(level, Difficulty.first), Difficulty.top)
+        if let exact = candidates.first(where: { $0.difficulty == band }) { return exact }
+        // This section has used up that band. Take the hardest items left, so
+        // the top level never quietly drops into the middle of the bank; the
+        // question's own tag and the header note say when that happens.
+        let ordered = candidates.shuffled().sorted { $0.difficulty < $1.difficulty }
+        let count = ordered.count
+        let lower = Int(Double(count) * Double(band - 1) / Double(Difficulty.top))
+        let upper = max(lower + 1, Int(Double(count) * Double(band) / Double(Difficulty.top)))
+        return Array(ordered[lower..<min(upper, count)]).randomElement()
     }
 
     func finish() -> ScoreReport {

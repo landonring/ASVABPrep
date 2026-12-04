@@ -209,6 +209,11 @@ struct TestRunner: View {
                     .foregroundStyle(Theme.secondary)
                 if session.form.isAdaptive {
                     Tag(text: "LEVEL \(session.level) · \(session.levelName.uppercased())", color: Theme.gold)
+                    if session.isBelowTarget {
+                        Text("no harder items left")
+                            .font(.system(size: 9, weight: .medium))
+                            .foregroundStyle(Theme.warning)
+                    }
                 }
                 Spacer()
                 Text("\(session.answeredCount) of \(session.sectionCount) answered")

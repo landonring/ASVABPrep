@@ -831,15 +831,15 @@
       "lesson": "ei-3",
       "difficulty": 4,
       "check": false,
-      "prompt": "A 12 V relay coil has a resistance of 240 ohms. How much current does it draw?",
+      "prompt": "A 12 V supply is connected across two 6 ohm resistors in parallel. What total power does the circuit dissipate?",
       "options": [
-        "5 mA",
-        "500 mA",
-        "2.4 A",
-        "50 mA"
+        "12 W",
+        "24 W",
+        "48 W",
+        "72 W"
       ],
-      "answer": 3,
-      "explanation": "I = V/R = 12/240 = 0.05 A, which is 50 mA. Multiplying instead of dividing, or slipping a decimal, gives the other choices."
+      "answer": 2,
+      "explanation": "Two 6 ohm resistors in parallel give 3 ohms. Power is V squared over R: 144 / 3 = 48 W. Adding the resistors instead of combining them, or using one branch only, gives the other answers."
     }
   ]
 }

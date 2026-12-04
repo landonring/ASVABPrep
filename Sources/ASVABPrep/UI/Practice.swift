@@ -32,7 +32,7 @@ struct PracticeView: View {
                 }
 
                 VStack(alignment: .leading, spacing: 12) {
-                    SectionHeading(title: "Subtest drills", subtitle: "Easy, medium or hard · instant feedback, no clock")
+                    SectionHeading(title: "Subtest drills", subtitle: "Easy is the old medium · 8–12 items · instant feedback, no clock")
                     LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 12), count: 2), spacing: 12) {
                         ForEach(content.subtests) { info in
                             let sub = Subtest(rawValue: info.id) ?? .ar
@@ -123,7 +123,7 @@ struct PracticeView: View {
                 .font(.system(size: 11.5))
                 .foregroundStyle(Theme.secondary)
                 .fixedSize(horizontal: false, vertical: true)
-            Text("Adaptive, like the real computer test: it opens at medium. Each correct answer moves you up a level; a miss moves you down one and the level holds there until your next correct answer. The questions follow you.")
+            Text("Adaptive, like the real computer test: it opens at medium. Each correct answer moves you up a level; a miss moves you down one and the level holds there until your next correct answer. The questions follow you. When a section runs out of its hardest items, the level holds and you get the hardest ones left.")
                 .font(.system(size: 11.5))
                 .foregroundStyle(Theme.secondary)
                 .fixedSize(horizontal: false, vertical: true)
