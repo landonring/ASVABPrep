@@ -72,6 +72,10 @@ and your work stays in a folder you can open yourself.
 Every practice item is original, multiple choice with four options, one correct answer, a short
 explanation, a difficulty level, and a lesson tag so missed questions point back at the reading.
 
+Word Knowledge underlines the word under test in every stem, and that bank runs deliberately
+hard - obstreperous, inchoate, perfidious, obloquy, vitiate - with distractors that are close
+synonyms, so a decent score there should make the real section feel easier.
+
 **Every lesson teaches in plain English, with a diagram**
 - Each lesson opens with a two-sentence plain-English explanation, a real-life analogy, and a diagram drawn from that lesson's own numbers: fraction bars, percent bars, number lines, lever arms, gear pairs, circuits, ramps, triangles, grids and more.
 - Then the detail sections, the key facts, a formula where one applies, a step-by-step worked example, and a "what trips people up" list of the exact mistakes the lesson prevents.

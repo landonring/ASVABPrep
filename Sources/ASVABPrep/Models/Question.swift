@@ -8,6 +8,8 @@ struct Question: Codable, Identifiable, Hashable {
     let difficulty: Int
     let check: Bool?
     let prompt: String
+    /// The word under test in a Word Knowledge item, underlined when the prompt is shown.
+    let target: String?
     let options: [String]?
     let answer: Int
     let explanation: String

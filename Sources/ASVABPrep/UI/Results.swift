@@ -310,7 +310,7 @@ struct ResultsView: View {
                         ForEach(attempt.missed, id: \.self) { id in
                             if let question = content.questions[id] {
                                 VStack(alignment: .leading, spacing: 6) {
-                                    Text(question.prompt)
+                                    Text(QuestionText.stem(question))
                                         .font(.system(size: 11.5, weight: .medium))
                                         .foregroundStyle(Theme.text)
                                         .fixedSize(horizontal: false, vertical: true)

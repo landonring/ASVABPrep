@@ -266,7 +266,7 @@ struct TestRunner: View {
                     }
                 }
 
-                Text(question.prompt)
+                Text(QuestionText.stem(question))
                     .font(.system(size: 15, weight: .medium))
                     .lineSpacing(4)
                     .foregroundStyle(Theme.text)

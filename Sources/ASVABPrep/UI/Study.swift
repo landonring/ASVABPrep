@@ -418,7 +418,7 @@ struct CheckQuiz: View {
                     .foregroundStyle(Theme.secondary)
             } else {
                 let question = questions[index]
-                Text(question.prompt)
+                Text(QuestionText.stem(question))
                     .font(.system(size: 12.5, weight: .medium))
                     .foregroundStyle(Theme.text)
                     .fixedSize(horizontal: false, vertical: true)

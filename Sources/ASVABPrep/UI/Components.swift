@@ -1,5 +1,24 @@
 import SwiftUI
 
+/// Builds a Word Knowledge prompt with the word under test underlined, so the
+/// reader never has to guess which word the question is about.
+enum QuestionText {
+    static func stem(_ question: Question) -> AttributedString {
+        let source = question.prompt as NSString
+        guard let target = question.target, !target.isEmpty else { return AttributedString(question.prompt) }
+        let found = source.range(of: target, options: .caseInsensitive)
+        guard found.location != NSNotFound else { return AttributedString(question.prompt) }
+
+        var result = AttributedString(source.substring(to: found.location))
+        var word = AttributedString(source.substring(with: found))
+        word.underlineStyle = .single
+        word.foregroundColor = Theme.accent
+        result += word
+        result += AttributedString(source.substring(from: found.location + found.length))
+        return result
+    }
+}
+
 struct StatTile: View {
     let label: String
     let value: String

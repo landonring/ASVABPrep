@@ -49,6 +49,15 @@ enum SelfCheck {
                 expect(question.explanation.count > 10, "\(question.id) has no explanation")
                 expect(store.lessons[question.lesson] != nil,
                        "\(question.id) points at missing lesson \(question.lesson)")
+                if question.lesson.hasPrefix("wk") {
+                    expect(question.target != nil, "\(question.id) is Word Knowledge with no word to underline")
+                    if let target = question.target {
+                        expect(question.prompt.range(of: target, options: .caseInsensitive) != nil,
+                               "\(question.id) target \(target) does not appear in the prompt")
+                        expect(QuestionText.stem(question).runs.contains { $0.underlineStyle != nil },
+                               "\(question.id) prompt has no underlined word")
+                    }
+                }
             }
         }
 
