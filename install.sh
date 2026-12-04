@@ -2,22 +2,24 @@
 # ASVAB Prep installer / updater / uninstaller.
 #
 #   curl -fsSL https://github.com/landonring/ASVABPrep/releases/latest/download/install.sh | bash
-#   bash install.sh ./ASVABPrep-1.0.0.zip
+#   bash install.sh ./ASVABPrep-1.0.1.zip
+#   bash install.sh --update
 #   bash install.sh --uninstall
 #
 # Files fetched with curl carry no quarantine flag, so Gatekeeper doesn't block the
 # app. That is the whole trick — and the reason this project ships no .dmg.
 set -euo pipefail
 
-SCRIPT_VERSION="1.0.0"
+SCRIPT_VERSION="1.0.1"
 APP_NAME="ASVABPrep"
 EXECUTABLE="ASVABPrep"
 BUNDLE_ID="com.landonring.asvabprep"
-VERSION="${ASVABPREP_VERSION:-1.0.0}"
+VERSION="${ASVABPREP_VERSION:-1.0.1}"
 DEFAULT_BASE_URL="https://github.com/landonring/ASVABPrep/releases/latest/download"
 BASE_URL="${ASVABPREP_BASE_URL:-$DEFAULT_BASE_URL}"
 
 PREFIX=""
+DO_UPDATE=0
 DO_LAUNCH=1
 DO_UNINSTALL=0
 DO_PURGE=0
@@ -41,6 +43,7 @@ Usage: install.sh [options] [path-or-url]
 
 Options:
   --prefix DIR         install into DIR (default: /Applications, or ~/Applications)
+  --update             replace an installed copy with the latest release, keeping progress
   --uninstall          remove the app
   --purge              with --uninstall, also delete lessons and test history
   --no-launch          install without opening the app
@@ -59,6 +62,7 @@ EOF
 while [[ $# -gt 0 ]]; do
   case "$1" in
     --prefix)        PREFIX="${2:-}"; [[ -n "$PREFIX" ]] || die "--prefix needs a directory"; shift 2 ;;
+    --update)        DO_UPDATE=1; shift ;;
     --uninstall)     DO_UNINSTALL=1; shift ;;
     --purge)         DO_PURGE=1; shift ;;
     --no-launch)     DO_LAUNCH=0; shift ;;
@@ -182,6 +186,18 @@ esac
 
 # ---------------------------------------------------------------- install
 mkdir -p "$PREFIX" || die "Can't create $PREFIX"
+
+PREVIOUS_VERSION=""
+if [[ -f "$DEST/Contents/Info.plist" ]]; then
+  PREVIOUS_VERSION="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$DEST/Contents/Info.plist" 2>/dev/null || true)"
+fi
+if [[ "$DO_UPDATE" -eq 1 ]]; then
+  if [[ -n "$PREVIOUS_VERSION" ]]; then
+    info "Updating $PREVIOUS_VERSION -> $VERSION"
+  else
+    warn "Nothing installed at $DEST yet — installing $VERSION instead."
+  fi
+fi
 info "Installing to $DEST"
 quit_running
 rm -rf "$DEST"
@@ -203,6 +219,14 @@ if [[ "$DO_LAUNCH" -eq 1 ]]; then
 fi
 
 SELF_URL="${BASE_URL%/}/install.sh"
+
+if [[ -n "$PREVIOUS_VERSION" && "$PREVIOUS_VERSION" == "$INSTALLED_VERSION" ]]; then
+  printf '\n  Already on %s — %s was reinstalled, nothing newer is published.\n' \
+    "$INSTALLED_VERSION" "$INSTALLED_BUILD"
+elif [[ -n "$PREVIOUS_VERSION" ]]; then
+  printf '\n  Updated %s -> %s.\n' "$PREVIOUS_VERSION" "$INSTALLED_VERSION"
+fi
+
 cat <<EOF
 
   ASVAB Prep $INSTALLED_VERSION ($INSTALLED_BUILD) is installed.
@@ -210,6 +234,6 @@ cat <<EOF
   Location   $DEST
   Progress   ~/Library/Application Support/ASVABPrep
 
-  Update     curl -fsSL $SELF_URL | bash
+  Update     curl -fsSL $SELF_URL | bash -s -- --update
   Uninstall  curl -fsSL $SELF_URL | bash -s -- --uninstall
 EOF

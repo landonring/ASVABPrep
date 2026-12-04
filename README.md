@@ -117,7 +117,7 @@ That's the entire installation process. It puts **ASVABPrep.app** in `/Applicati
 
 What the script does, so there are no surprises:
 
-1. Downloads `ASVABPrep-1.0.0.zip` from the latest release.
+1. Downloads `ASVABPrep-1.0.1.zip` from the latest release.
 2. Fetches `SHA256SUMS` and refuses to continue if the hash does not match.
 3. Unpacks with `ditto` and clears the quarantine flag.
 4. Verifies the code signature with `codesign --verify --deep --strict`.
@@ -129,14 +129,25 @@ screen recording, accessibility, contacts or network access, because it does not
 ### Updating
 
 There is no background updater: the app makes no network requests at all, so it cannot check for
-releases on its own. To update, run the same command again:
+releases on its own. Update when you want to:
 
 ```bash
-curl -fsSL https://github.com/landonring/ASVABPrep/releases/latest/download/install.sh | bash
+curl -fsSL https://github.com/landonring/ASVABPrep/releases/latest/download/install.sh | bash -s -- --update
 ```
 
-Your lessons and test history are kept; only the app bundle is replaced. The installer prints the
-version it installed and the one-line commands for updating and uninstalling.
+The installer quits the app, replaces the bundle and tells you what it actually did — for example
+`Updated 1.0.0 -> 1.0.1`. If you already have the newest published build it says so instead of
+pretending something changed:
+
+```
+  Already on 1.0.1 — ASVABPrep.app was reinstalled, nothing newer is published.
+```
+
+That message is the one to expect when a build has not been published yet: the installer can only
+fetch what is on the releases page, so if the version number does not move, there is no newer
+release to get. Plain `bash` with no `--update` still installs or reinstalls the latest release.
+
+Your lessons and test history are kept; only the app bundle is replaced.
 
 ### Uninstalling
 
@@ -269,7 +280,7 @@ cd ASVABPrep
 ./build.sh
 ```
 
-`build.sh` produces `dist/`: the assembled app, `ASVABPrep-1.0.0.zip`, and `SHA256SUMS`. It builds
+`build.sh` produces `dist/`: the assembled app, `ASVABPrep-1.0.1.zip`, and `SHA256SUMS`. It builds
 arm64 and x86_64 separately and merges them with `lipo`, so the result runs natively on Intel and
 Apple Silicon. Icon conversion uses `sips` and `iconutil`; nothing else is required.
 
@@ -298,7 +309,7 @@ Gatekeeper rejects unnotarized builds when opened from Finder, which is why the 
 ### Installing a build you made
 
 ```bash
-./install.sh "dist/ASVABPrep-1.0.0.zip"
+./install.sh "dist/ASVABPrep-1.0.1.zip"
 ```
 
 Use `--prefix ~/Applications` to install somewhere else, or `--no-launch` to skip opening it.
@@ -306,10 +317,10 @@ Use `--prefix ~/Applications` to install somewhere else, or `--no-launch` to ski
 ### Publishing a release
 
 Version-bump `VERSION` in `build.sh`, `install.sh` and `Support/Info.plist`, run `./build.sh`, then
-create a tag `v1.0.0` in the GitHub web UI and attach exactly three assets:
+create a tag `v1.0.1` in the GitHub web UI and attach exactly three assets:
 
 - `install.sh`
-- `ASVABPrep-1.0.0.zip`
+- `ASVABPrep-1.0.1.zip`
 - `SHA256SUMS`
 
 The download badges and the install command point at `/releases/latest/download/`, so they follow
