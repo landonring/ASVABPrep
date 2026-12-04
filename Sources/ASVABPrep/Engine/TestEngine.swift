@@ -26,7 +26,7 @@ enum DrillTier: String, CaseIterable, Identifiable {
 
     var detail: String {
         switch self {
-        case .easy: return "The old medium bank"
+        case .easy: return "One band below the old hard bank"
         case .medium: return "The old hard bank"
         case .hard: return "The new top band"
         }

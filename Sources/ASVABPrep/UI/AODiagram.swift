@@ -32,14 +32,21 @@ enum AOVariants {
             variants.append(pieces)
         }
 
-        // Mirroring a symmetric piece changes nothing, and rotating a square or
-        // a rhombus changes nothing either. Generate every candidate and keep
-        // only drawings that actually differ, or two answer choices would show
-        // the same picture and one of them would be marked wrong.
-        add(mirroredAll(base))
+        // Mirroring a square, circle, rhombus, triangle, half circle or arc
+        // changes nothing, and a quarter turn leaves a square, circle or
+        // rhombus unchanged. Only apply a transform that visibly changes the
+        // piece, or two answer choices would show the same picture and one of
+        // them would be marked wrong.
+        if base.contains(where: { canMirror($0.shape) }) {
+            add(mirroredAll(base))
+        }
         for index in base.indices {
-            add(rotated(base, index: index))
-            add(mirroredPiece(base, index: index))
+            if canRotate(base[index].shape) {
+                add(rotated(base, index: index))
+            }
+            if canMirror(base[index].shape) {
+                add(mirroredPiece(base, index: index))
+            }
             add(shiftedPiece(base, index: index, by: 0.16))
             add(shiftedPiece(base, index: index, by: -0.16))
         }
@@ -53,17 +60,33 @@ enum AOVariants {
         return Array(variants.prefix(4))
     }
 
-    /// Stable description of a drawing, used to keep the four choices distinct.
+    /// Shapes whose mirror image is the same drawing.
+    private static let mirrorSymmetric: Set<String> = [
+        "square", "circle", "rhombus", "triangle", "halfCircle", "arc"
+    ]
+    /// Shapes that look the same after a quarter turn.
+    private static let quarterTurnSymmetric: Set<String> = ["square", "circle", "rhombus"]
+
+    private static func canMirror(_ shape: String) -> Bool { !mirrorSymmetric.contains(shape) }
+    private static func canRotate(_ shape: String) -> Bool { !quarterTurnSymmetric.contains(shape) }
+
+    /// Stable description of what is actually drawn. Rotation is reduced by the
+    /// shape's own symmetry and a mirror is ignored on symmetric shapes, so two
+    /// variants that render the same picture cannot be kept as different answers.
     static func signature(_ pieces: [PlacedPiece]) -> String {
         pieces.map { piece -> String in
-            let rotation = ((piece.rotation.truncatingRemainder(dividingBy: 360)) + 360)
+            var rotation = ((piece.rotation.truncatingRemainder(dividingBy: 360)) + 360)
                 .truncatingRemainder(dividingBy: 360)
+            if piece.shape == "circle" { rotation = 0 }
+            if quarterTurnSymmetric.contains(piece.shape) {
+                rotation = rotation.truncatingRemainder(dividingBy: 90)
+            }
             let rect = String(format: "%.3f,%.3f,%.3f,%.3f",
                               piece.rect.minX, piece.rect.minY,
                               piece.rect.width, piece.rect.height)
             let angle = Int(rotation.rounded())
-            let mirrored = piece.mirrored ? 1 : 0
-            return "\(piece.shape)|\(rect)|\(angle)|\(mirrored)"
+            let mirrored = piece.mirrored && !mirrorSymmetric.contains(piece.shape)
+            return "\(piece.shape)|\(rect)|\(angle)|\(mirrored ? 1 : 0)"
         }.joined(separator: ";")
     }
 

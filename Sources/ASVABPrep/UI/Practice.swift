@@ -32,7 +32,7 @@ struct PracticeView: View {
                 }
 
                 VStack(alignment: .leading, spacing: 12) {
-                    SectionHeading(title: "Subtest drills", subtitle: "Easy is the old medium · 8–12 items · instant feedback, no clock")
+                    SectionHeading(title: "Subtest drills", subtitle: "Easy sits one band below the old hard set · 8–12 items · instant feedback, no clock")
                     LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 12), count: 2), spacing: 12) {
                         ForEach(content.subtests) { info in
                             let sub = Subtest(rawValue: info.id) ?? .ar

@@ -151,6 +151,22 @@ enum SelfCheck {
         if let question = adaptive.question { adaptive.answer(question.answer) }
         expect(adaptive.level == Difficulty.top, "a correct answer left the level at \(adaptive.level)")
 
+        // The top band is finite, so the section has to fall back to the hardest
+        // items left and say so, rather than sliding into the middle of the bank.
+        let topSession = TestSession(form: TestEngine.fullForm(store: store, progress: StudyProgress()))
+        for _ in 0..<12 {
+            guard let question = topSession.question else { break }
+            topSession.answer(question.answer)
+            topSession.next()
+        }
+        let topServed = topSession.served.first ?? []
+        expect(topServed.filter { $0.difficulty == Difficulty.top }.count == 8,
+               "served \(topServed.filter { $0.difficulty == Difficulty.top }.count) top-band items, expected 8")
+        expect(topSession.level == Difficulty.top, "perfect run left the level at \(topSession.level)")
+        expect(topSession.question?.difficulty == 3,
+               "after the top band the section served band \(topSession.question?.difficulty ?? -1)")
+        expect(topSession.isBelowTarget, "the header did not flag that the top band is used up")
+
         // Harder served items must raise the estimate, not lower it.
         let easier = SubtestScore(subtest: .ar, correct: 10, total: 15, seconds: 60, averageDifficulty: 2)
         let harder = SubtestScore(subtest: .ar, correct: 10, total: 15, seconds: 60, averageDifficulty: 3.5)
