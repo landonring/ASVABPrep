@@ -221,7 +221,7 @@ fi
 SELF_URL="${BASE_URL%/}/install.sh"
 
 if [[ -n "$PREVIOUS_VERSION" && "$PREVIOUS_VERSION" == "$INSTALLED_VERSION" ]]; then
-  printf '\n  Already on %s — %s was reinstalled, nothing newer is published.\n' \
+  printf '\n  Already on %s (build %s) — reinstalled, nothing newer is published.\n' \
     "$INSTALLED_VERSION" "$INSTALLED_BUILD"
 elif [[ -n "$PREVIOUS_VERSION" ]]; then
   printf '\n  Updated %s -> %s.\n' "$PREVIOUS_VERSION" "$INSTALLED_VERSION"
