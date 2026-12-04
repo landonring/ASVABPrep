@@ -1,0 +1,785 @@
+{
+  "subtest": "gs",
+  "questions": [
+    {
+      "id": "gs-001",
+      "lesson": "gs-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "What is the basic unit of structure and function in all living things?",
+      "options": [
+        "Cell",
+        "Atom",
+        "Organ",
+        "Tissue"
+      ],
+      "answer": 0,
+      "explanation": "Cell theory states that the cell is the basic unit of life. Tissues and organs are built from cells, and atoms are not alive."
+    },
+    {
+      "id": "gs-002",
+      "lesson": "gs-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Which organelle releases energy from food in the form of ATP?",
+      "options": [
+        "Nucleus",
+        "Mitochondrion",
+        "Chloroplast",
+        "Ribosome"
+      ],
+      "answer": 1,
+      "explanation": "Mitochondria carry out cellular respiration and release stored energy as ATP, which is why they are called the powerhouse of the cell."
+    },
+    {
+      "id": "gs-003",
+      "lesson": "gs-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Which structure is found in plant cells but not in animal cells?",
+      "options": [
+        "Cell membrane",
+        "Mitochondrion",
+        "Chloroplast",
+        "Ribosome"
+      ],
+      "answer": 2,
+      "explanation": "Chloroplasts perform photosynthesis and occur in plants and algae. Membranes, mitochondria and ribosomes are found in both plant and animal cells."
+    },
+    {
+      "id": "gs-004",
+      "lesson": "gs-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Bacteria are classified as prokaryotes because their cells lack what?",
+      "options": [
+        "A cell membrane",
+        "DNA",
+        "Cytoplasm",
+        "A nucleus"
+      ],
+      "answer": 3,
+      "explanation": "Prokaryote means no true nucleus. Bacterial DNA sits loose in the cytoplasm rather than inside a membrane-bound nucleus."
+    },
+    {
+      "id": "gs-005",
+      "lesson": "gs-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "In a DNA molecule, adenine always pairs with which base?",
+      "options": [
+        "Thymine",
+        "Guanine",
+        "Cytosine",
+        "Uracil"
+      ],
+      "answer": 0,
+      "explanation": "The base pairs are adenine with thymine and cytosine with guanine. Uracil replaces thymine in RNA, not in DNA."
+    },
+    {
+      "id": "gs-006",
+      "lesson": "gs-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "How many chromosomes are in a normal human body cell?",
+      "options": [
+        "23",
+        "46",
+        "64",
+        "92"
+      ],
+      "answer": 1,
+      "explanation": "A human body cell has 46 chromosomes in 23 pairs. Sex cells carry 23, which is half the body-cell count."
+    },
+    {
+      "id": "gs-007",
+      "lesson": "gs-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Which process produces two daughter cells with the same chromosome number as the parent cell?",
+      "options": [
+        "Meiosis",
+        "Fertilization",
+        "Mitosis",
+        "Osmosis"
+      ],
+      "answer": 2,
+      "explanation": "Mitosis copies the DNA and divides into two identical cells. Meiosis halves the chromosome number to produce sex cells."
+    },
+    {
+      "id": "gs-008",
+      "lesson": "gs-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Which blood cells carry oxygen from the lungs to the rest of the body?",
+      "options": [
+        "White blood cells",
+        "Platelets",
+        "Plasma cells",
+        "Red blood cells"
+      ],
+      "answer": 3,
+      "explanation": "Red blood cells contain hemoglobin, which binds oxygen. White blood cells fight infection and platelets help blood clot."
+    },
+    {
+      "id": "gs-009",
+      "lesson": "gs-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Which body system exchanges oxygen and carbon dioxide with the air?",
+      "options": [
+        "Respiratory",
+        "Circulatory",
+        "Digestive",
+        "Endocrine"
+      ],
+      "answer": 0,
+      "explanation": "The respiratory system moves air into the lungs, where oxygen enters the blood and carbon dioxide leaves it."
+    },
+    {
+      "id": "gs-010",
+      "lesson": "gs-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Which organ produces insulin, the hormone that lowers blood glucose?",
+      "options": [
+        "Liver",
+        "Pancreas",
+        "Kidney",
+        "Spleen"
+      ],
+      "answer": 1,
+      "explanation": "The pancreas releases insulin from its islet cells. The liver stores glucose but does not produce insulin."
+    },
+    {
+      "id": "gs-011",
+      "lesson": "gs-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Organisms that make their own food using sunlight are called what?",
+      "options": [
+        "Consumers",
+        "Decomposers",
+        "Producers",
+        "Predators"
+      ],
+      "answer": 2,
+      "explanation": "Producers, also called autotrophs, use photosynthesis to build food. Consumers must eat other organisms for energy."
+    },
+    {
+      "id": "gs-012",
+      "lesson": "gs-1",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "In the two-part scientific name Homo sapiens, which two classification levels are named?",
+      "options": [
+        "Family and species",
+        "Kingdom and genus",
+        "Order and family",
+        "Genus and species"
+      ],
+      "answer": 3,
+      "explanation": "Binomial nomenclature combines the genus and the species. Homo is the genus and sapiens is the species."
+    },
+    {
+      "id": "gs-013",
+      "lesson": "gs-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "What is the main role of decomposers in an ecosystem?",
+      "options": [
+        "Break down dead material and recycle nutrients",
+        "Produce oxygen",
+        "Eat living plants",
+        "Store water"
+      ],
+      "answer": 0,
+      "explanation": "Decomposers such as fungi and bacteria break down dead organisms and return nutrients to the soil for producers to use."
+    },
+    {
+      "id": "gs-014",
+      "lesson": "gs-1",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "About how much of the energy at one level of a food chain passes on to the next level?",
+      "options": [
+        "1 percent",
+        "10 percent",
+        "50 percent",
+        "90 percent"
+      ],
+      "answer": 1,
+      "explanation": "Roughly 10 percent of the energy is transferred. The rest is lost mainly as heat, which limits food chains to a few links."
+    },
+    {
+      "id": "gs-015",
+      "lesson": "gs-2",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Which layer of Earth is liquid?",
+      "options": [
+        "Crust",
+        "Mantle",
+        "Outer core",
+        "Inner core"
+      ],
+      "answer": 2,
+      "explanation": "The outer core is molten iron and nickel. The inner core is solid because pressure there is far greater."
+    },
+    {
+      "id": "gs-016",
+      "lesson": "gs-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "At which type of plate boundary do two plates move apart and new crust form?",
+      "options": [
+        "Convergent",
+        "Transform",
+        "Fold",
+        "Divergent"
+      ],
+      "answer": 3,
+      "explanation": "At a divergent boundary, plates separate and magma rises to create new crust, as at mid-ocean ridges."
+    },
+    {
+      "id": "gs-017",
+      "lesson": "gs-2",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Which rock type forms when melted rock cools and hardens?",
+      "options": [
+        "Igneous",
+        "Sedimentary",
+        "Metamorphic",
+        "Fossil"
+      ],
+      "answer": 0,
+      "explanation": "Igneous rock forms from cooling magma or lava. Basalt and granite are common examples."
+    },
+    {
+      "id": "gs-018",
+      "lesson": "gs-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Limestone that is changed by heat and pressure becomes which rock?",
+      "options": [
+        "Slate",
+        "Marble",
+        "Basalt",
+        "Granite"
+      ],
+      "answer": 1,
+      "explanation": "Marble is the metamorphic rock made from limestone. Slate forms from shale instead."
+    },
+    {
+      "id": "gs-019",
+      "lesson": "gs-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Which process changes water vapor into liquid droplets?",
+      "options": [
+        "Evaporation",
+        "Sublimation",
+        "Condensation",
+        "Precipitation"
+      ],
+      "answer": 2,
+      "explanation": "Condensation turns vapor into liquid droplets, forming clouds and dew. Evaporation does the reverse."
+    },
+    {
+      "id": "gs-020",
+      "lesson": "gs-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Earth's seasons are mainly caused by what?",
+      "options": [
+        "Distance from the Sun",
+        "Speed of rotation",
+        "Gravity of the Moon",
+        "Tilt of Earth's axis"
+      ],
+      "answer": 3,
+      "explanation": "The 23.5 degree axial tilt changes the angle of sunlight and day length through the year. Distance is not the cause."
+    },
+    {
+      "id": "gs-021",
+      "lesson": "gs-2",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "In which layer of the atmosphere does most weather occur?",
+      "options": [
+        "Troposphere",
+        "Stratosphere",
+        "Mesosphere",
+        "Thermosphere"
+      ],
+      "answer": 0,
+      "explanation": "The troposphere is the lowest layer and holds most of the atmosphere's water vapor, so clouds and storms form there."
+    },
+    {
+      "id": "gs-022",
+      "lesson": "gs-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Which instrument measures air pressure?",
+      "options": [
+        "Anemometer",
+        "Barometer",
+        "Hygrometer",
+        "Thermometer"
+      ],
+      "answer": 1,
+      "explanation": "A barometer measures atmospheric pressure. An anemometer measures wind speed and a hygrometer measures humidity."
+    },
+    {
+      "id": "gs-023",
+      "lesson": "gs-2",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Which planet is closest to the Sun?",
+      "options": [
+        "Venus",
+        "Earth",
+        "Mercury",
+        "Mars"
+      ],
+      "answer": 2,
+      "explanation": "The order from the Sun is Mercury, Venus, Earth, Mars, then the outer planets. Mercury is closest."
+    },
+    {
+      "id": "gs-024",
+      "lesson": "gs-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "What causes the phases of the Moon?",
+      "options": [
+        "Earth's shadow",
+        "Changing distance to Earth",
+        "Cloud cover",
+        "Our view of its sunlit half as it orbits"
+      ],
+      "answer": 3,
+      "explanation": "Half the Moon is always sunlit. As it orbits Earth we see different amounts of that lit half, which produces the phases."
+    },
+    {
+      "id": "gs-025",
+      "lesson": "gs-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A light-year is a unit of what?",
+      "options": [
+        "Distance",
+        "Time",
+        "Brightness",
+        "Mass"
+      ],
+      "answer": 0,
+      "explanation": "A light-year is the distance light travels in one year, about 9.5 trillion kilometers. Despite the name, it measures distance."
+    },
+    {
+      "id": "gs-026",
+      "lesson": "gs-2",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "Which scale is used to measure the magnitude of an earthquake?",
+      "options": [
+        "Beaufort scale",
+        "Richter scale",
+        "Saffir-Simpson scale",
+        "Fujita scale"
+      ],
+      "answer": 1,
+      "explanation": "The Richter scale measures earthquake magnitude. Beaufort measures wind, Saffir-Simpson measures hurricanes, and Fujita measures tornadoes."
+    },
+    {
+      "id": "gs-027",
+      "lesson": "gs-2",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "How does erosion differ from weathering?",
+      "options": [
+        "Erosion breaks rock in place",
+        "Erosion melts rock",
+        "Erosion moves weathered material",
+        "Erosion forms new minerals"
+      ],
+      "answer": 2,
+      "explanation": "Weathering breaks rock where it lies. Erosion then transports the broken material by water, wind or ice."
+    },
+    {
+      "id": "gs-028",
+      "lesson": "gs-3",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "What does an element's atomic number represent?",
+      "options": [
+        "Number of neutrons",
+        "Protons plus neutrons",
+        "Atomic mass",
+        "Number of protons"
+      ],
+      "answer": 3,
+      "explanation": "The atomic number is the proton count, and it determines which element the atom is. Protons plus neutrons gives the mass number."
+    },
+    {
+      "id": "gs-029",
+      "lesson": "gs-3",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Which particle in an atom has no electric charge?",
+      "options": [
+        "Neutron",
+        "Proton",
+        "Electron",
+        "Ion"
+      ],
+      "answer": 0,
+      "explanation": "Neutrons are neutral. Protons are positive and electrons are negative."
+    },
+    {
+      "id": "gs-030",
+      "lesson": "gs-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Which of these is a chemical change?",
+      "options": [
+        "Ice melting",
+        "Iron rusting",
+        "Glass breaking",
+        "Sugar dissolving"
+      ],
+      "answer": 1,
+      "explanation": "Rusting creates a new substance, iron oxide. Melting, breaking and dissolving change form or mixture but not identity."
+    },
+    {
+      "id": "gs-031",
+      "lesson": "gs-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Which change of state goes directly from a solid to a gas?",
+      "options": [
+        "Melting",
+        "Condensation",
+        "Sublimation",
+        "Deposition"
+      ],
+      "answer": 2,
+      "explanation": "Sublimation skips the liquid state, as when dry ice turns into carbon dioxide gas. Deposition is gas to solid."
+    },
+    {
+      "id": "gs-032",
+      "lesson": "gs-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A solution with a pH of 3 is best described as what?",
+      "options": [
+        "Strongly basic",
+        "Neutral",
+        "Salty",
+        "Acidic"
+      ],
+      "answer": 3,
+      "explanation": "Anything below pH 7 is acidic, and 3 is ten times more acidic than 4. Values above 7 are basic."
+    },
+    {
+      "id": "gs-033",
+      "lesson": "gs-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "In a closed chemical reaction, the total mass of the products compared with the reactants is what?",
+      "options": [
+        "The same",
+        "Greater",
+        "Less",
+        "Always doubled"
+      ],
+      "answer": 0,
+      "explanation": "The law of conservation of mass says atoms are rearranged, never created or destroyed, so total mass stays the same."
+    },
+    {
+      "id": "gs-034",
+      "lesson": "gs-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A 10 kg cart accelerates at 2 m/s². What net force acts on it?",
+      "options": [
+        "5 N",
+        "20 N",
+        "12 N",
+        "100 N"
+      ],
+      "answer": 1,
+      "explanation": "Use F = m × a, so 10 × 2 = 20 newtons. Dividing mass by acceleration is the usual wrong move."
+    },
+    {
+      "id": "gs-035",
+      "lesson": "gs-3",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Which law explains why a passenger lurches forward when a bus stops suddenly?",
+      "options": [
+        "Newton's second law",
+        "Newton's third law",
+        "Newton's first law",
+        "Law of conservation of energy"
+      ],
+      "answer": 2,
+      "explanation": "Inertia, Newton's first law, keeps the passenger moving when the bus decelerates. The passenger's body keeps its forward motion."
+    },
+    {
+      "id": "gs-036",
+      "lesson": "gs-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "The unit of electrical resistance is the what?",
+      "options": [
+        "Volt",
+        "Ampere",
+        "Watt",
+        "Ohm"
+      ],
+      "answer": 3,
+      "explanation": "Resistance is measured in ohms. Volts measure voltage, amperes measure current, and watts measure power."
+    },
+    {
+      "id": "gs-037",
+      "lesson": "gs-3",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "In a series circuit, what happens to the other bulbs if one bulb is removed?",
+      "options": [
+        "All go out",
+        "They stay lit",
+        "They get brighter",
+        "Current doubles"
+      ],
+      "answer": 0,
+      "explanation": "A series circuit has only one path. Removing one bulb breaks that path, so no current flows and every bulb goes dark."
+    },
+    {
+      "id": "gs-038",
+      "lesson": "gs-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Sound travels fastest through which medium?",
+      "options": [
+        "Air",
+        "Steel",
+        "Water",
+        "A vacuum"
+      ],
+      "answer": 1,
+      "explanation": "Sound is a mechanical wave, so it moves fastest where particles are packed closest, as in steel. It cannot travel in a vacuum."
+    },
+    {
+      "id": "gs-039",
+      "lesson": "gs-3",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "Light bending as it passes from air into water is called what?",
+      "options": [
+        "Reflection",
+        "Diffraction",
+        "Refraction",
+        "Absorption"
+      ],
+      "answer": 2,
+      "explanation": "Refraction is the bending of light when it changes speed entering a new medium. Reflection is bouncing off a surface."
+    },
+    {
+      "id": "gs-040",
+      "lesson": "gs-3",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "A car travels 240 kilometers in 3 hours. What is its average speed?",
+      "options": [
+        "60 km/h",
+        "72 km/h",
+        "120 km/h",
+        "80 km/h"
+      ],
+      "answer": 3,
+      "explanation": "Speed equals distance divided by time, so 240 ÷ 3 = 80 kilometers per hour."
+    },
+    {
+      "id": "gs-c-01",
+      "lesson": "gs-1",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "Which organelle controls the cell and holds its DNA?",
+      "options": [
+        "Nucleus",
+        "Mitochondrion",
+        "Vacuole",
+        "Cell wall"
+      ],
+      "answer": 0,
+      "explanation": "The nucleus contains the DNA and directs the cell's activities. The mitochondrion releases energy instead."
+    },
+    {
+      "id": "gs-c-02",
+      "lesson": "gs-1",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "A human sperm cell contains how many chromosomes?",
+      "options": [
+        "46",
+        "23",
+        "47",
+        "92"
+      ],
+      "answer": 1,
+      "explanation": "Sex cells are made by meiosis, which halves the body-cell count of 46 to 23. Fertilization restores 46."
+    },
+    {
+      "id": "gs-c-03",
+      "lesson": "gs-1",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "What do chloroplasts do in a plant cell?",
+      "options": [
+        "Store water",
+        "Break down waste",
+        "Convert sunlight into food",
+        "Copy DNA"
+      ],
+      "answer": 2,
+      "explanation": "Chloroplasts carry out photosynthesis, using sunlight to make sugars. Storage and DNA copying belong to the vacuole and nucleus."
+    },
+    {
+      "id": "gs-c-04",
+      "lesson": "gs-1",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "Which system carries blood through the body?",
+      "options": [
+        "Nervous",
+        "Skeletal",
+        "Respiratory",
+        "Circulatory"
+      ],
+      "answer": 3,
+      "explanation": "The circulatory system includes the heart, blood vessels and blood, which transport oxygen and nutrients."
+    },
+    {
+      "id": "gs-c-05",
+      "lesson": "gs-2",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "What is the thin, rocky outer layer of Earth called?",
+      "options": [
+        "Crust",
+        "Mantle",
+        "Outer core",
+        "Inner core"
+      ],
+      "answer": 0,
+      "explanation": "The crust is the thin outer shell of rock. The mantle beneath it is much thicker and hotter."
+    },
+    {
+      "id": "gs-c-06",
+      "lesson": "gs-2",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "Which rock type forms from layers of sand and mud pressed together?",
+      "options": [
+        "Igneous",
+        "Sedimentary",
+        "Metamorphic",
+        "Volcanic"
+      ],
+      "answer": 1,
+      "explanation": "Sedimentary rock forms when sediment is deposited, buried, compressed and cemented into layers."
+    },
+    {
+      "id": "gs-c-07",
+      "lesson": "gs-2",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "Which planet is best known for its bright system of rings?",
+      "options": [
+        "Mars",
+        "Jupiter",
+        "Saturn",
+        "Neptune"
+      ],
+      "answer": 2,
+      "explanation": "Saturn's rings are the largest and most visible. Jupiter, Uranus and Neptune also have faint rings."
+    },
+    {
+      "id": "gs-c-08",
+      "lesson": "gs-2",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "Which process turns liquid water into water vapor?",
+      "options": [
+        "Condensation",
+        "Deposition",
+        "Freezing",
+        "Evaporation"
+      ],
+      "answer": 3,
+      "explanation": "Evaporation adds energy to liquid water so it becomes vapor. Condensation is vapor turning back into liquid."
+    },
+    {
+      "id": "gs-c-09",
+      "lesson": "gs-3",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "Which subatomic particle carries a negative charge?",
+      "options": [
+        "Electron",
+        "Proton",
+        "Neutron",
+        "Nucleus"
+      ],
+      "answer": 0,
+      "explanation": "Electrons are negative, protons are positive, and neutrons are neutral. The nucleus is a structure, not a particle."
+    },
+    {
+      "id": "gs-c-10",
+      "lesson": "gs-3",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "Which state of matter has a fixed volume but no fixed shape?",
+      "options": [
+        "Solid",
+        "Liquid",
+        "Gas",
+        "Plasma"
+      ],
+      "answer": 1,
+      "explanation": "Liquid particles stay close enough to keep volume constant but slide past each other, so the liquid takes the shape of its container."
+    },
+    {
+      "id": "gs-c-11",
+      "lesson": "gs-3",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "Which simple machine is a sloping surface used to raise objects?",
+      "options": [
+        "Lever",
+        "Pulley",
+        "Inclined plane",
+        "Screw"
+      ],
+      "answer": 2,
+      "explanation": "An inclined plane trades a longer distance for a smaller force. A screw is an inclined plane wrapped around a cylinder, but the sloping surface itself is the plane."
+    },
+    {
+      "id": "gs-c-12",
+      "lesson": "gs-3",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "If the voltage is 12 V and the resistance is 4 ohms, what is the current?",
+      "options": [
+        "2 A",
+        "4 A",
+        "48 A",
+        "3 A"
+      ],
+      "answer": 3,
+      "explanation": "Ohm's law rearranges to I = V ÷ R, so 12 ÷ 4 = 3 amperes. Multiplying 12 by 4 is the common error."
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "subtest": "ar",
+  "lessons": [
+    {
+      "id": "ar-1",
+      "title": "Rates, Ratios and Proportions",
+      "summary": "Turn per, each and for into one clean division, and split totals by the number of parts instead of guessing.",
+      "minutes": 13,
+      "plainEnglish": "A rate is one amount split by another, like miles split by gallons. A ratio splits a total into equal parts. If you can write the numbers as a fraction with their labels attached, you already know what to divide.",
+      "analogy": "Think of a speed limit sign: 60 miles per hour is 60 miles divided by 1 hour.",
+      "visual": {
+        "kind": "fraction",
+        "title": "240 miles ÷ 8 gallons = 30 miles per gallon",
+        "values": [240, 8],
+        "labels": ["240 miles", "8 gallons"]
+      },
+      "commonMistakes": [
+        "Dividing by one side of a ratio instead of the total. For 3 to 5, divide by 8, not by 5.",
+        "Writing a proportion with gallons on top on one side and on the bottom on the other.",
+        "Comparing package totals instead of the price per ounce."
+      ],
+      "sections": [
+        {
+          "heading": "Read the word per as a division bar",
+          "body": "When you see miles per gallon, write miles over gallons. For 240 miles and 8 gallons: 240 ÷ 8 = 30. The word per is the fraction bar. Look for per, each, or a for b, and you have found the division. Almost every rate question is this one move."
+        },
+        {
+          "heading": "Keep the labels attached",
+          "body": "Write the units next to the numbers while you work: 240 miles over 8 gallons. Gallons cancel out and miles stay on top, so the answer is miles. If the question asks for gallons and your answer is in miles, you flipped the fraction. Labels catch that before you pick a wrong choice."
+        },
+        {
+          "heading": "A ratio splits a total into parts",
+          "body": "A ratio of 3 to 5 means 3 + 5 = 8 parts in total. For 64 dollars: 64 ÷ 8 = 8 dollars per part. The shares are 3 × 8 = 24 and 5 × 8 = 40. Check that 24 + 40 = 64. Dividing 64 by 5 is the trap, and it gives an answer bigger than one share."
+        },
+        {
+          "heading": "Proportions: three known, one missing",
+          "body": "If 2 cups of flour make 3 dozen cookies, how many dozen do 8 cups make? Write 2/3 = 8/x, with cups on top both times. Cross multiply: 2x = 24, so x = 12. The only rule is that the same unit sits in the same place on both sides."
+        },
+        {
+          "heading": "Scale drawings are ratios too",
+          "body": "A map that says 1 inch represents 25 miles turns 3.5 inches into 25 × 3.5 = 87.5 miles. Multiply when the drawing is smaller than the real thing. A 1 to 24 scale model of a 6-inch part is 24 × 6 = 144 inches, or 12 feet."
+        },
+        {
+          "heading": "Unit price picks the better buy",
+          "body": "Divide each price by its ounces. Twelve ounces for 3.60 dollars is 0.30 an ounce. Twenty ounces for 5.60 dollars is 0.28 an ounce. The bigger box wins because 0.28 is less than 0.30. Compare the per-ounce numbers, never the totals."
+        },
+        {
+          "heading": "Work rates count worker-days",
+          "body": "Four workers for 9 days is 4 × 9 = 36 worker-days of labor. Spread that over 6 workers and you get 36 ÷ 6 = 6 days. More workers means fewer days, so if your answer is larger than the original time, you multiplied when you should have divided."
+        }
+      ],
+      "keyFacts": [
+        "Per means divide: miles per gallon is miles ÷ gallons.",
+        "A 3 to 5 ratio means 8 total parts, not 5.",
+        "In a proportion, the same unit goes in the same place on both sides.",
+        "Cross multiply to solve a/b = c/d: a × d = b × c.",
+        "Compare unit prices, not package totals."
+      ],
+      "formula": "rate = amount ÷ time",
+      "example": {
+        "prompt": "A car travels 240 miles on 8 gallons of gas. What is its fuel economy?",
+        "steps": [
+          "Write the two numbers with their units: 240 miles over 8 gallons.",
+          "Divide: 240 ÷ 8 = 30.",
+          "The units left are miles per gallon, so the answer is 30 miles per gallon."
+        ],
+        "answer": "30 miles per gallon"
+      },
+      "checkIds": ["ar-c-01", "ar-c-02", "ar-c-03", "ar-c-04"]
+    },
+    {
+      "id": "ar-2",
+      "title": "Percentages, Averages and Interest",
+      "summary": "One decimal multiplication answers most percent questions, and one division undoes them when you work backward.",
+      "minutes": 14,
+      "plainEnglish": "Percent means out of 100, so 25% is 25 out of 100, or 0.25. Once a percent is a decimal, the word of means multiply. When the question gives you the final number and asks for the start, divide instead.",
+      "analogy": "A 25% discount is a pie with one quarter of it taken away.",
+      "visual": {
+        "kind": "percentBar",
+        "title": "25% off $80 leaves 75%, which is $60",
+        "values": [75],
+        "labels": ["75% of the price is left"]
+      },
+      "commonMistakes": [
+        "Adding the percent back instead of dividing: $64 after 20% off is $80, not $76.80.",
+        "Dividing percent change by the new value instead of the original.",
+        "Averaging two prices instead of dividing total cost by total weight."
+      ],
+      "sections": [
+        {
+          "heading": "Percent is a fraction out of 100",
+          "body": "15% means 15 out of 100, which is 0.15. To find 15% of 240, multiply 0.15 × 240 = 36. Shortcut: 10% of 240 is 24, and 5% is half of that, 12. Add them for 36. Use the shortcut to check your multiplication."
+        },
+        {
+          "heading": "Discounts remove, markups add",
+          "body": "25% off 80 dollars removes 0.25 × 80 = 20, leaving 60. A 20% markup on a 20-dollar cost adds 4, giving 24. The percent always applies to the starting price. Read the direction first: off means subtract, markup means add."
+        },
+        {
+          "heading": "Work backward by dividing",
+          "body": "If 64 dollars is the price after 20% off, then 64 is 80% of the original. Divide: 64 ÷ 0.80 = 80. If 24 dollars is the price after a 20% markup, it is 120% of cost, so 24 ÷ 1.20 = 20. Never add 20% to the sale price; that is the trap answer."
+        },
+        {
+          "heading": "Percent change starts from the old value",
+          "body": "A town grows from 2,500 to 3,000. The change is 500. Divide by the original: 500 ÷ 2,500 = 0.20, a 20% increase. Dividing by 3,000 gives 16.7%, which is wrong because you must divide by the number you started with."
+        },
+        {
+          "heading": "Averages: total divided by count",
+          "body": "Five tests averaging 12 points total 5 × 12 = 60 points. If four are known, subtract them to get the fifth. For a target average of 88 across five tests, the required total is 5 × 88 = 440. A student with 340 needs 100 on the last test."
+        },
+        {
+          "heading": "Simple interest is one multiplication",
+          "body": "Interest = principal × rate × years. On 2,000 dollars at 4% for 3 years: 2,000 × 0.04 = 80, then 80 × 3 = 240 dollars. Read whether the question wants the interest alone or the balance, which is 2,240. Both numbers appear as choices."
+        },
+        {
+          "heading": "Mixtures use weighted averages",
+          "body": "Twelve liters at 25% holds 3 liters of solute; eight liters at 50% holds 4. Together that is 7 liters out of 20, or 35%. For a blend, total the cost and divide by total pounds: 76 dollars over 8 pounds is 9.50 a pound. Equal amounts can be averaged; unequal amounts cannot."
+        }
+      ],
+      "keyFacts": [
+        "Percent means out of 100: 15% = 0.15.",
+        "Of means multiply: 0.15 × 240 = 36.",
+        "Undo a discount by dividing: 64 ÷ 0.80 = 80.",
+        "Percent change = change ÷ original value.",
+        "Required total = target average × number of items."
+      ],
+      "formula": "percent change = (new − old) ÷ old × 100",
+      "example": {
+        "prompt": "An 80-dollar jacket is discounted 25 percent. What is the sale price?",
+        "steps": [
+          "Find the discount: 0.25 × 80 = 20 dollars.",
+          "Subtract from the original price: 80 − 20 = 60 dollars.",
+          "Check the other way: 75% of 80 is 0.75 × 80 = 60."
+        ],
+        "answer": "60 dollars"
+      },
+      "checkIds": ["ar-c-05", "ar-c-06", "ar-c-07", "ar-c-08"]
+    },
+    {
+      "id": "ar-3",
+      "title": "Multi-Step Word Problems",
+      "summary": "Find the middle number first, write it down, then use it in the next step so you never lose your place.",
+      "minutes": 15,
+      "plainEnglish": "Hard questions are easy questions stacked. Find the value you need first, give it a name, then use it in the next step. If you can say what the middle number is, you cannot lose your place.",
+      "analogy": "Like following a recipe: measure the flour before you mix the batter.",
+      "visual": {
+        "kind": "areaGrid",
+        "title": "Area first: 12 × 15 = 180 sq ft, then × $3 = $540",
+        "values": [12, 15],
+        "labels": ["12 ft", "15 ft"]
+      },
+      "commonMistakes": [
+        "Stopping at the middle answer, like reporting area when the question asked for cost.",
+        "Adding work times instead of rates: 4 hours and 6 hours together is 2.4 hours, not 10.",
+        "Using perimeter when the question needs area, or the reverse."
+      ],
+      "sections": [
+        {
+          "heading": "Name the missing piece first",
+          "body": "A room is 12 by 15 feet and carpet costs 3 dollars a square foot. The cost is not 12 × 15. First find area: 12 × 15 = 180 square feet. Then multiply by price: 180 × 3 = 540 dollars. Write area = 180 on your scratch paper so the second step has something to use."
+        },
+        {
+          "heading": "Work rates: add fractions of the job",
+          "body": "A hose that fills a tank in 4 hours does 1/4 of the tank each hour. A hose that takes 6 hours does 1/6. Together: 1/4 + 1/6 = 3/12 + 2/12 = 5/12 per hour. Flip it: 12/5 = 2.4 hours. Two hoses must beat the faster one, so 2.4 is sensible and 3.5 is not."
+        },
+        {
+          "heading": "Filling and draining subtract",
+          "body": "Filling takes 6 hours, or 1/6 of the tank per hour. The drain empties it in 9 hours, or 1/9 per hour. Subtract: 1/6 − 1/9 = 3/18 − 2/18 = 1/18. The tank fills in 18 hours. That is slower than 6 hours alone, which makes sense because the drain fights the fill."
+        },
+        {
+          "heading": "Two travelers closing a gap",
+          "body": "Two trains 300 miles apart at 50 and 70 mph close at 50 + 70 = 120 mph. They meet in 300 ÷ 120 = 2.5 hours. Moving in the same direction, subtract the speeds instead. Check the units: if a time is in minutes and the answers are in hours, convert first."
+        },
+        {
+          "heading": "Consecutive numbers: the middle is the average",
+          "body": "Three consecutive integers add to 63. Divide by 3: 21 is the middle one. The numbers are 20, 21 and 22. For four consecutive numbers the average sits between the middle two. This one line replaces an equation with x, x + 1 and x + 2."
+        },
+        {
+          "heading": "Bills, tips and overtime",
+          "body": "Build the total, then split. A 96-dollar bill with a 20% tip is 96 + 19.20 = 115.20, so three people pay 38.40 each. Pay: 40 hours at 18.50 is 740. Overtime is 18.50 × 1.5 = 27.75 an hour, so 6 overtime hours add 166.50, for 906.50."
+        },
+        {
+          "heading": "Sanity-check against the story",
+          "body": "A fenced 20 by 30 yard needs 2(20 + 30) = 100 feet of fence, not 600 square feet. Ask three questions: is the unit right, is the size possible, and did I answer what was asked? A negative time or a share bigger than the total means the setup is wrong, so fix it."
+        }
+      ],
+      "keyFacts": [
+        "Find and name the intermediate value before the final one.",
+        "Combined work: add the rates, then flip the total.",
+        "Filling and draining: subtract the rates.",
+        "Moving toward each other: add the speeds.",
+        "Consecutive integers: the middle one is the average."
+      ],
+      "formula": "time together = 1 ÷ (1/a + 1/b)",
+      "example": {
+        "prompt": "One hose fills a tank in 6 hours and another in 3 hours. How long do they take together?",
+        "steps": [
+          "Write each hose as a fraction of the tank per hour: 1/6 and 1/3.",
+          "Add them: 1/6 + 2/6 = 3/6 = 1/2 of the tank per hour.",
+          "Flip the rate: the tank takes 2 hours."
+        ],
+        "answer": "2 hours"
+      },
+      "checkIds": ["ar-c-09", "ar-c-10", "ar-c-11", "ar-c-12"]
+    }
+  ]
+}

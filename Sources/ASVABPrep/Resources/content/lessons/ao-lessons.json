@@ -1,0 +1,195 @@
+{
+  "subtest": "ao",
+  "lessons": [
+    {
+      "id": "ao-1",
+      "title": "How Assembling Objects Works",
+      "summary": "Learn what the four answer pictures are really testing, and the checks that eliminate three of them.",
+      "minutes": 9,
+      "plainEnglish": "Each question gives you separate pieces and four finished pictures. Exactly one picture can be built from those pieces without bending, stretching or adding anything. Find it by eliminating the three pictures that break a rule.",
+      "analogy": "It is like checking a flat-pack furniture drawing: if a panel faces the wrong way, that drawing is not your build.",
+      "visual": {
+        "kind": "areaGrid",
+        "title": "Same pieces and same total area in all four options",
+        "values": [2, 2],
+        "labels": ["large piece + small piece", "only the join changes"]
+      },
+      "commonMistakes": [
+        "Choosing the tidiest outline instead of the picture whose seams actually work.",
+        "Ignoring relative size, so an option that shrinks a piece slips past you.",
+        "Trying to assemble the shape in your head instead of eliminating options."
+      ],
+      "sections": [
+        {
+          "heading": "Two pieces, four pictures",
+          "body": "Every item shows the pieces pulled apart, then four pictures of them joined. All four pictures use the same pieces, so the question is never about what the pieces are. The question is how they are turned and where they touch.\n\nYour job is to find the one picture that keeps both pieces at their original size and joins them along real edges."
+        },
+        {
+          "heading": "Size is the fastest clue",
+          "body": "Pieces keep their proportions. If the question shows one large piece and one small piece, the answer must show a large piece and a small piece. An option with two equal halves is wrong even when it looks neat.\n\nCheck relative size first, because it usually removes one or two answers before you have to think about rotation at all."
+        },
+        {
+          "heading": "Seams have to be possible",
+          "body": "When two pieces meet, the touching edges must be the same length and the same shape. A straight edge meets a straight edge and a curve meets a curve. Two pieces joined once make exactly one seam; three pieces make two.\n\nIf a picture shows three pieces with a seam missing, the artist overlapped them, which is not allowed."
+        },
+        {
+          "heading": "No tabs, no shaved corners",
+          "body": "Wrong answers often add a small tab or shave a corner to tidy the outline. Others slide one piece under another so part of it vanishes. Both are illegal. The assembled figure must contain the area of both pieces and nothing extra.\n\nTrace the outside edge of a candidate and ask whether every corner exists on one of the original pieces."
+        },
+        {
+          "heading": "Eliminate instead of imagine",
+          "body": "Building the shape in your head is slow and easy to get wrong. Read the answers instead. Cross out any picture that mirrors a piece, changes its size, leaves a gap, or overlaps.\n\nMost items lose two answers on the first pass. The last two usually differ in one visible detail, so comparing that single detail finishes the item."
+        },
+        {
+          "heading": "Drawings here, photographs on the test",
+          "body": "The enlistment ASVAB uses photographs of real objects with four drawings of possible assemblies. This app draws simple line shapes instead, because those photographs cannot be reproduced.\n\nThe habit transfers directly: check size, check the distinctive feature, then check the seam. That routine works the same way on a photograph as on a drawing."
+        }
+      ],
+      "keyFacts": [
+        "All four options use the same pieces; only the orientation and join differ.",
+        "Each piece keeps its original size.",
+        "Two pieces make one seam, three pieces make two.",
+        "Curves only meet curves; straight edges only meet straight edges.",
+        "Eliminate mirrored, resized, gapped and overlapped options."
+      ],
+      "example": {
+        "prompt": "Two pieces, a square and a triangle, are shown side by side. Which assembly is correct?",
+        "steps": [
+          "Confirm the triangle's long edge is the same length as one side of the square.",
+          "Reject any option where the triangle is flipped so its point faces the opposite way.",
+          "Reject any option that leaves a visible gap between the two seams.",
+          "The remaining option joins the triangle's long edge to the square with no gap."
+        ],
+        "answer": "A square with the triangle joined flat along one full side"
+      },
+      "checkIds": ["ao-c-01", "ao-c-02", "ao-c-03", "ao-c-04"]
+    },
+    {
+      "id": "ao-2",
+      "title": "Joining Pieces Along an Edge",
+      "summary": "A seam-by-seam check that removes three answers before you commit to one.",
+      "minutes": 10,
+      "plainEnglish": "Most wrong answers fail at the seam. Compare the length and shape of the edges that touch, count the seams, and look for gaps or overlaps. The picture that survives those checks is the answer.",
+      "analogy": "Two puzzle pieces either click flat along matching edges or they do not; pushing harder never helps.",
+      "visual": {
+        "kind": "angles",
+        "title": "A right angle fills a 90° inside corner",
+        "values": [90],
+        "labels": ["inside corner 90°", "outside corner 90°"]
+      },
+      "commonMistakes": [
+        "Joining a long edge to a short one and ignoring the overhang.",
+        "Forgetting that a right angle is needed to fill a right-angle inside corner.",
+        "Trusting an answer because it sits flat and looks stable."
+      ],
+      "sections": [
+        {
+          "heading": "Count the seams first",
+          "body": "Two pieces joined once make one seam. Three pieces make two seams. Count the seams in each option and compare that count with the number of pieces.\n\nA picture with an extra seam invents a join the pieces cannot make. A picture with one seam too few has hidden an overlap, which is just as impossible."
+        },
+        {
+          "heading": "Match the edge lengths",
+          "body": "A long straight edge cannot join a short one without hanging over. An edge in the picture also cannot be longer than any edge on the original pieces. If an answer shows a side longer than the piece has, it is out.\n\nIf it shows a side shorter, part of the piece was cut off, which is also out."
+        },
+        {
+          "heading": "Inside corners",
+          "body": "Some items drop a piece into an inside corner, such as the inner angle of an L shape. The piece that fits must carry an outside corner of the same angle. A right angle fits a right angle.\n\nA sharp point pushed into a square inside corner always leaves a gap, so that picture fails even when the outline looks close."
+        },
+        {
+          "heading": "Ignore which way the figure sits",
+          "body": "Assemblies are drawn resting on a flat base, which tempts you to think the widest piece must be on the bottom. It does not. The base is only the edge the artist chose, and turning the whole picture is legal.\n\nChoose an answer because its seams are possible, not because it looks balanced."
+        },
+        {
+          "heading": "Gaps and overlaps",
+          "body": "A gap is white space where two pieces should touch. An overlap is a region where two pieces share the same space, so the outline loses a notch. Both disqualify an answer.\n\nOn a busy picture, trace the outer boundary once and check that every change of direction matches a real corner on one of the pieces."
+        },
+        {
+          "heading": "The ten second routine",
+          "body": "Ask four questions in order: are the seam lengths possible, is every piece the right relative size, is any piece mirrored, is there a gap or an overlap?\n\nOn the real subtest you have 18 minutes for 15 items, about a minute each. Say the reason an option fails; naming it stops you from second-guessing later."
+        }
+      ],
+      "keyFacts": [
+        "pieces − 1 = number of seams.",
+        "Touching edges must be equal in length and the same in shape.",
+        "A right angle is needed to fill a right-angle inside corner.",
+        "The resting base is arbitrary; turning the whole figure is legal.",
+        "Name the specific reason an option fails."
+      ],
+      "formula": "pieces − 1 = seams",
+      "example": {
+        "prompt": "An L shape and a small triangle are given. Where can the triangle attach?",
+        "steps": [
+          "The L has two outer edges and one inside corner of 90 degrees.",
+          "A right triangle has a 90 degree corner, so it can fill the inside corner.",
+          "The triangle's two short edges then lie flush with the L's arms.",
+          "Any option where the triangle's hypotenuse touches the inside corner is wrong."
+        ],
+        "answer": "The triangle fills the inside corner of the L, flush on both arms"
+      },
+      "checkIds": ["ao-c-05", "ao-c-06", "ao-c-07", "ao-c-08"]
+    },
+    {
+      "id": "ao-3",
+      "title": "Mirror and Rotation Traps",
+      "summary": "Tell a legal turn apart from a mirrored piece, and stop falling for the tidy distractor.",
+      "minutes": 10,
+      "plainEnglish": "You may turn a piece around, but you may not flip it over. A rotation keeps the shape's handedness while a mirror reverses it. Pick one distinctive feature and follow it through each option to spot the flip.",
+      "analogy": "Your right glove turned around is still a right glove, but flipped over it fits the wrong hand.",
+      "visual": {
+        "kind": "angles",
+        "title": "A 90° turn is legal; a mirror is not",
+        "values": [90],
+        "labels": ["90° turn keeps handedness", "a mirror reverses it"]
+      },
+      "commonMistakes": [
+        "Accepting a mirrored piece because a rotation could move the feature to that corner.",
+        "Choosing the most symmetrical option because it looks cleaner.",
+        "Re-solving the whole item after eliminating two answers instead of comparing the one remaining difference."
+      ],
+      "sections": [
+        {
+          "heading": "Turning is legal, flipping is not",
+          "body": "Pieces may rotate in the plane of the page. They may not be picked up and flipped over. A quarter turn rotates the whole shape; a flip reverses it.\n\nThat difference is the most common trap on this subtest, and it is why two answers can look almost identical while only one of them can actually be built."
+        },
+        {
+          "heading": "Track one lopsided feature",
+          "body": "Symmetrical pieces hide their orientation, so choose the least symmetrical feature: a notch, a tail, or a single point. Note which side of the piece it sits on and where it points. Then find that feature in each option.\n\nIf it appears on the opposite side with no rotation that explains the move, the piece was mirrored."
+        },
+        {
+          "heading": "Quarter turns keep handedness",
+          "body": "A 90 degree turn moves a right-facing point so it faces up. A 180 degree turn makes it face left. Neither turn changes whether a curve runs clockwise or counterclockwise.\n\nA mirror does exactly that. Ask about handedness instead of measuring angles; it is faster and far more reliable under time pressure."
+        },
+        {
+          "heading": "Do not reward tidiness",
+          "body": "Test writers build distractors that look cleaner than the correct answer. The real assembly often has an awkward bump because that is what the pieces produce.\n\nIf one option is suspiciously neat and another is slightly lumpy, trust the seams and not the symmetry. Tidiness is a design choice; seam compatibility is geometry."
+        },
+        {
+          "heading": "Three passes, then commit",
+          "body": "Pass one removes mirrored pieces. Pass two removes wrong relative sizes and impossible seam lengths. Pass three removes gaps and overlaps.\n\nIf two answers survive, they differ in one feature, so compare only that feature. This stops you from re-checking work you already did and protects your time on the clock."
+        },
+        {
+          "heading": "Practice the trap you fall for",
+          "body": "After a set of items, write one line for each wrong answer you were drawn to: mirrored notch, hidden overlap, shrunken piece. Most people repeat a single trap.\n\nFixing that one habit usually raises an Assembling Objects score faster than doing many more items, because a routine replaces the guess."
+        }
+      ],
+      "keyFacts": [
+        "Rotation in the page is allowed; flipping a piece over is not.",
+        "Follow one asymmetrical feature through every option.",
+        "Rotations keep handedness; mirrors reverse it.",
+        "Prefer seam compatibility over a tidy outline.",
+        "Three passes: mirror, size and seam, then gaps and overlaps."
+      ],
+      "example": {
+        "prompt": "A square with a notch in its top-right corner is joined to a triangle. Which option is impossible?",
+        "steps": [
+          "Find the notch in each answer.",
+          "Rotation can move the notch to any corner, so position alone proves nothing.",
+          "Mirroring would put the notch on the opposite edge relative to the triangle.",
+          "The option where the notch sits on the wrong side after allowing for rotation is the impossible one."
+        ],
+        "answer": "The option where the notch faces away from the triangle on the mirrored side"
+      },
+      "checkIds": ["ao-c-09", "ao-c-10", "ao-c-11", "ao-c-12"]
+    }
+  ]
+}

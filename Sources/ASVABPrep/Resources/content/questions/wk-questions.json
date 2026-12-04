@@ -1,0 +1,1010 @@
+{
+  "subtest": "wk",
+  "questions": [
+    {
+      "id": "wk-001",
+      "lesson": "wk-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "The sergeant's candid review of the exercise named every mistake.",
+      "options": [
+        "honest",
+        "harsh",
+        "written",
+        "lengthy"
+      ],
+      "answer": 0,
+      "explanation": "Candid means frank and honest, even when the truth is uncomfortable. Harsh and lengthy describe tone or length, which the sentence does not claim."
+    },
+    {
+      "id": "wk-002",
+      "lesson": "wk-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Fallen trees impeded the supply convoy for hours.",
+      "options": [
+        "guided",
+        "delayed",
+        "divided",
+        "watched"
+      ],
+      "answer": 1,
+      "explanation": "To impede is to slow or block progress, so the convoy was delayed. Guided and watched suggest help or observation, the opposite of an obstacle."
+    },
+    {
+      "id": "wk-003",
+      "lesson": "wk-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "She kept meticulous records of every repair, down to the hour.",
+      "options": [
+        "hurried",
+        "secret",
+        "careful",
+        "brief"
+      ],
+      "answer": 2,
+      "explanation": "Meticulous means showing great attention to detail, so the records were careful. Brief and hurried describe the opposite of that thoroughness."
+    },
+    {
+      "id": "wk-004",
+      "lesson": "wk-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "The unit still used obsolete radios that no one could repair.",
+      "options": [
+        "expensive",
+        "heavy",
+        "broken",
+        "outdated"
+      ],
+      "answer": 3,
+      "explanation": "Obsolete means no longer current or no longer in production, which is why parts were unavailable. Broken is a condition, not a measure of age."
+    },
+    {
+      "id": "wk-005",
+      "lesson": "wk-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "It was prudent to check the fuel level before the long drive.",
+      "options": [
+        "sensible",
+        "difficult",
+        "unusual",
+        "required"
+      ],
+      "answer": 0,
+      "explanation": "Prudent means showing good judgment about the future, so checking fuel was sensible. The sentence does not say the check was required or unusual."
+    },
+    {
+      "id": "wk-006",
+      "lesson": "wk-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "The crew was resilient after the delay and still finished on time.",
+      "options": [
+        "hard to train",
+        "quick to recover",
+        "slow to complain",
+        "easy to replace"
+      ],
+      "answer": 1,
+      "explanation": "Resilient means able to recover quickly from difficulty, which is exactly what the crew did. The other choices describe traits the sentence never mentions."
+    },
+    {
+      "id": "wk-007",
+      "lesson": "wk-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Cactus plants are sparse across the dry ridge.",
+      "options": [
+        "densely packed",
+        "widely admired",
+        "thinly spread",
+        "often damaged"
+      ],
+      "answer": 2,
+      "explanation": "Sparse means thinly distributed or occurring at wide intervals. Densely packed is its opposite and contradicts the description of a dry ridge."
+    },
+    {
+      "id": "wk-008",
+      "lesson": "wk-3",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "Constant noise can undermine a sailor's ability to concentrate.",
+      "options": [
+        "measure",
+        "improve",
+        "describe",
+        "weaken"
+      ],
+      "answer": 3,
+      "explanation": "To undermine is to weaken gradually, often from below or out of sight. Improve is the opposite effect of what constant noise does to concentration."
+    },
+    {
+      "id": "wk-009",
+      "lesson": "wk-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Further argument was futile once the decision had been signed.",
+      "options": [
+        "pointless",
+        "loud",
+        "lengthy",
+        "polite"
+      ],
+      "answer": 0,
+      "explanation": "Futile means incapable of producing a useful result, so arguing was pointless. The sentence gives no information about volume, length or manners."
+    },
+    {
+      "id": "wk-010",
+      "lesson": "wk-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Two members chose to abstain from the vote.",
+      "options": [
+        "resign",
+        "refrain",
+        "object",
+        "return"
+      ],
+      "answer": 1,
+      "explanation": "To abstain is to refrain deliberately from doing something, here from voting. Objecting is different, because an objector still takes a position."
+    },
+    {
+      "id": "wk-011",
+      "lesson": "wk-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Fish were abundant in the shallows that morning.",
+      "options": [
+        "scarce",
+        "large",
+        "plentiful",
+        "quick"
+      ],
+      "answer": 2,
+      "explanation": "Abundant means existing in large quantities, so the fish were plentiful. Scarce is the direct opposite."
+    },
+    {
+      "id": "wk-012",
+      "lesson": "wk-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "His terse reply ended the conversation.",
+      "options": [
+        "polite",
+        "angry",
+        "confused",
+        "brief"
+      ],
+      "answer": 3,
+      "explanation": "Terse means using few words, often to the point of abruptness. The sentence establishes shortness, not anger or confusion."
+    },
+    {
+      "id": "wk-013",
+      "lesson": "wk-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "The chief remained composed while the alarms sounded.",
+      "options": [
+        "calm",
+        "silent",
+        "uneasy",
+        "alone"
+      ],
+      "answer": 0,
+      "explanation": "Composed means calm and in control of one's feelings, especially under stress. Silent would mean not speaking, which is a different idea."
+    },
+    {
+      "id": "wk-014",
+      "lesson": "wk-2",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "It became evident that the gasket had failed.",
+      "options": [
+        "unlikely",
+        "clear",
+        "urgent",
+        "dangerous"
+      ],
+      "answer": 1,
+      "explanation": "Evident means plain to see or understand, so the failure was clear. The word makes no claim about danger."
+    },
+    {
+      "id": "wk-015",
+      "lesson": "wk-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "The coating proved durable under constant salt spray.",
+      "options": [
+        "easy to apply",
+        "hard to see",
+        "long lasting",
+        "cheap to replace"
+      ],
+      "answer": 2,
+      "explanation": "Durable means able to withstand wear and decay over time, so the coating lasted. The sentence does not discuss application or cost."
+    },
+    {
+      "id": "wk-016",
+      "lesson": "wk-3",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "The chemical was detrimental to the aluminum frame.",
+      "options": [
+        "attached",
+        "similar",
+        "visible",
+        "harmful"
+      ],
+      "answer": 3,
+      "explanation": "Detrimental means causing damage or harm. Attached and similar describe relationships that the sentence does not support."
+    },
+    {
+      "id": "wk-017",
+      "lesson": "wk-2",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Attendance at the safety briefing was mandatory.",
+      "options": [
+        "required",
+        "optional",
+        "frequent",
+        "brief"
+      ],
+      "answer": 0,
+      "explanation": "Mandatory means required by rule, the opposite of optional. Frequent describes how often, not whether attendance is compulsory."
+    },
+    {
+      "id": "wk-018",
+      "lesson": "wk-3",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "The order was ambiguous, so two shifts read it differently.",
+      "options": [
+        "urgent",
+        "unclear",
+        "outdated",
+        "detailed"
+      ],
+      "answer": 1,
+      "explanation": "Ambiguous means open to more than one interpretation, which is why the shifts disagreed. Detailed and urgent do not explain the disagreement."
+    },
+    {
+      "id": "wk-019",
+      "lesson": "wk-3",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "Which word is most nearly opposite in meaning to reluctant?",
+      "options": [
+        "cautious",
+        "tired",
+        "willing",
+        "silent"
+      ],
+      "answer": 2,
+      "explanation": "Reluctant means hesitant or unwilling, so willing is its opposite. Cautious is a form of hesitation, not its opposite."
+    },
+    {
+      "id": "wk-020",
+      "lesson": "wk-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Water was scarce after the pump failed.",
+      "options": [
+        "unsafe to drink",
+        "easy to store",
+        "warm",
+        "hard to find"
+      ],
+      "answer": 3,
+      "explanation": "Scarce means in short supply, so water became hard to find. The sentence says nothing about safety or temperature."
+    },
+    {
+      "id": "wk-021",
+      "lesson": "wk-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "The supervisor asked for a concise summary of the inspection.",
+      "options": [
+        "brief",
+        "written",
+        "verbal",
+        "detailed"
+      ],
+      "answer": 0,
+      "explanation": "Concise means expressing much in few words, so the summary should be brief. Detailed is the opposite of what was requested."
+    },
+    {
+      "id": "wk-022",
+      "lesson": "wk-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "The team's progress was negligible during the first week.",
+      "options": [
+        "steady",
+        "insignificant",
+        "delayed",
+        "encouraging"
+      ],
+      "answer": 1,
+      "explanation": "Negligible means too small to matter, so the progress was insignificant. Steady and encouraging both imply meaningful movement."
+    },
+    {
+      "id": "wk-023",
+      "lesson": "wk-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A transparent panel lets light pass through it.",
+      "options": [
+        "unbreakable",
+        "flexible",
+        "see-through",
+        "heavy"
+      ],
+      "answer": 2,
+      "explanation": "Transparent means allowing light through so objects behind can be seen. Unbreakable and flexible describe strength or bend, not light."
+    },
+    {
+      "id": "wk-024",
+      "lesson": "wk-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "The report was criticized for its superficial analysis.",
+      "options": [
+        "biased",
+        "lengthy",
+        "technical",
+        "shallow"
+      ],
+      "answer": 3,
+      "explanation": "Superficial means concerned only with the surface, so the analysis was shallow. Biased is a different fault that the sentence does not name."
+    },
+    {
+      "id": "wk-025",
+      "lesson": "wk-1",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "The two accounts were consistent, so the investigator accepted them.",
+      "options": [
+        "in agreement",
+        "unusually short",
+        "written down",
+        "suspicious"
+      ],
+      "answer": 0,
+      "explanation": "Consistent here means agreeing with one another, which is why both were accepted. Short and written are unrelated to the investigator's reasoning."
+    },
+    {
+      "id": "wk-026",
+      "lesson": "wk-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "He was adamant that the schedule would not change.",
+      "options": [
+        "open to ideas",
+        "unwilling to yield",
+        "unsure",
+        "pleased"
+      ],
+      "answer": 1,
+      "explanation": "Adamant means firmly refusing to change a position. Open to ideas and unsure are the opposite of that firmness."
+    },
+    {
+      "id": "wk-027",
+      "lesson": "wk-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "The clerk's negligent record keeping caused the shortage.",
+      "options": [
+        "dishonest",
+        "deliberate",
+        "careless",
+        "hurried"
+      ],
+      "answer": 2,
+      "explanation": "Negligent means failing to take proper care, so the record keeping was careless. Deliberate implies intent, which negligence excludes."
+    },
+    {
+      "id": "wk-028",
+      "lesson": "wk-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "The storm abated before the patrol set out.",
+      "options": [
+        "strengthened",
+        "began",
+        "moved",
+        "lessened"
+      ],
+      "answer": 3,
+      "explanation": "To abate is to become less intense, so the storm weakened before the patrol left. Strengthened would have kept them in shelter."
+    },
+    {
+      "id": "wk-029",
+      "lesson": "wk-3",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "Which word is most nearly opposite in meaning to amplify?",
+      "options": [
+        "reduce",
+        "signal",
+        "record",
+        "repeat"
+      ],
+      "answer": 0,
+      "explanation": "To amplify is to make larger or stronger, so reduce is its opposite. Repeat describes doing something again, not its size."
+    },
+    {
+      "id": "wk-030",
+      "lesson": "wk-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "The remedy alleviated the pain within minutes.",
+      "options": [
+        "worsened",
+        "relieved",
+        "measured",
+        "delayed"
+      ],
+      "answer": 1,
+      "explanation": "To alleviate is to make a burden less severe, so the pain was relieved. Worsened is the opposite result."
+    },
+    {
+      "id": "wk-031",
+      "lesson": "wk-3",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "The critique was blunt but useful.",
+      "options": [
+        "cruel",
+        "vague",
+        "direct",
+        "quiet"
+      ],
+      "answer": 2,
+      "explanation": "Blunt means direct and plain spoken, without softening. Cruel adds an intent to hurt that the sentence does not claim."
+    },
+    {
+      "id": "wk-032",
+      "lesson": "wk-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "The technician had to calibrate the gauge before use.",
+      "options": [
+        "replace",
+        "clean",
+        "read",
+        "adjust"
+      ],
+      "answer": 3,
+      "explanation": "To calibrate is to adjust an instrument so its readings are accurate. Cleaning or replacing might come first, but they are not what calibrate means."
+    },
+    {
+      "id": "wk-033",
+      "lesson": "wk-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Rations were distributed evenly among the four squads.",
+      "options": [
+        "handed out",
+        "cooked",
+        "counted",
+        "stored"
+      ],
+      "answer": 0,
+      "explanation": "To distribute is to give out or spread among recipients, so the rations were handed out. Counting and storing are separate actions."
+    },
+    {
+      "id": "wk-034",
+      "lesson": "wk-3",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "His explanation was plausible but unproven.",
+      "options": [
+        "lengthy",
+        "believable",
+        "hostile",
+        "correct"
+      ],
+      "answer": 1,
+      "explanation": "Plausible means seeming reasonable or probable, which is why it can be believable yet unproven. Correct would contradict unproven."
+    },
+    {
+      "id": "wk-035",
+      "lesson": "wk-2",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "The manual has a diagram of the pump assembly.",
+      "options": [
+        "warning",
+        "chapter",
+        "drawing",
+        "sample"
+      ],
+      "answer": 2,
+      "explanation": "A diagram is a simplified drawing that shows how parts fit together. A warning or sample would be labeled differently."
+    },
+    {
+      "id": "wk-036",
+      "lesson": "wk-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "The village was isolated by the flood for three days.",
+      "options": [
+        "damaged",
+        "awakened",
+        "deserted",
+        "cut off"
+      ],
+      "answer": 3,
+      "explanation": "Isolated means separated from others, so the village was cut off. Deserted would mean everyone had left, which the sentence does not say."
+    },
+    {
+      "id": "wk-037",
+      "lesson": "wk-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Which word is closest in meaning to initiate?",
+      "options": [
+        "begin",
+        "finish",
+        "approve",
+        "delay"
+      ],
+      "answer": 0,
+      "explanation": "To initiate is to start something, so begin is the closest match. Approve is a decision about something, not its start."
+    },
+    {
+      "id": "wk-038",
+      "lesson": "wk-2",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "The machine operated intermittently, stopping every few minutes.",
+      "options": [
+        "without power",
+        "at intervals",
+        "too loudly",
+        "smoothly"
+      ],
+      "answer": 1,
+      "explanation": "Intermittent means happening at irregular intervals, which matches stopping every few minutes. Smoothly would mean without interruption."
+    },
+    {
+      "id": "wk-039",
+      "lesson": "wk-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "The crew's efforts were coordinated by radio.",
+      "options": [
+        "praised",
+        "delayed",
+        "organized",
+        "recorded"
+      ],
+      "answer": 2,
+      "explanation": "To coordinate is to bring separate parts into an effective arrangement, so the efforts were organized. Praised and recorded are different actions entirely."
+    },
+    {
+      "id": "wk-040",
+      "lesson": "wk-3",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "The evidence was sufficient to close the case.",
+      "options": [
+        "unclear",
+        "missing",
+        "disputed",
+        "enough"
+      ],
+      "answer": 3,
+      "explanation": "Sufficient means as much as is needed, so the evidence was enough. Missing and unclear would prevent closing the case."
+    },
+    {
+      "id": "wk-041",
+      "lesson": "wk-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A brittle metal cracks instead of bending.",
+      "options": [
+        "easily broken",
+        "easily bent",
+        "very heavy",
+        "slow to cool"
+      ],
+      "answer": 0,
+      "explanation": "Brittle means hard but liable to break rather than bend. Easily bent is the opposite property."
+    },
+    {
+      "id": "wk-042",
+      "lesson": "wk-1",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "The commander's decision was arbitrary, based on no stated rule.",
+      "options": [
+        "delayed",
+        "random",
+        "popular",
+        "final"
+      ],
+      "answer": 1,
+      "explanation": "Arbitrary means based on personal whim rather than a rule or reason, so random fits. Final describes timing, not the basis of the decision."
+    },
+    {
+      "id": "wk-043",
+      "lesson": "wk-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "The two designs were virtually identical.",
+      "options": [
+        "slightly costly",
+        "clearly different",
+        "almost exactly alike",
+        "poorly drawn"
+      ],
+      "answer": 2,
+      "explanation": "Virtually identical means identical for practical purposes, so almost exactly alike. Clearly different contradicts the sentence."
+    },
+    {
+      "id": "wk-044",
+      "lesson": "wk-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "The paint began to deteriorate after years in the sun.",
+      "options": [
+        "dry faster",
+        "change color",
+        "peel off",
+        "get worse"
+      ],
+      "answer": 3,
+      "explanation": "To deteriorate is to become progressively worse in quality. Peeling is one possible symptom, but the word itself means worsening."
+    },
+    {
+      "id": "wk-045",
+      "lesson": "wk-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "The platoon moved cautiously through the dense brush.",
+      "options": [
+        "carefully",
+        "rapidly",
+        "silently",
+        "together"
+      ],
+      "answer": 0,
+      "explanation": "Cautiously means with care to avoid danger or mistakes. Silently and together may also be true, but they are not what cautiously means."
+    },
+    {
+      "id": "wk-046",
+      "lesson": "wk-3",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "The supervisor's remarks were tactful, sparing the new airman's feelings.",
+      "options": [
+        "brief",
+        "considerate",
+        "confusing",
+        "insincere"
+      ],
+      "answer": 1,
+      "explanation": "Tactful means showing care not to offend, so the remarks were considerate. Brief concerns length, not sensitivity."
+    },
+    {
+      "id": "wk-047",
+      "lesson": "wk-2",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "Which word is most nearly opposite in meaning to expand?",
+      "options": [
+        "extend",
+        "measure",
+        "contract",
+        "repeat"
+      ],
+      "answer": 2,
+      "explanation": "To expand is to grow larger, so contract, meaning to become smaller, is the opposite. Extend is an synonym of expand."
+    },
+    {
+      "id": "wk-048",
+      "lesson": "wk-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "The two units operate independently and report to no shared commander.",
+      "options": [
+        "by radio",
+        "within hours",
+        "at a loss",
+        "on their own"
+      ],
+      "answer": 3,
+      "explanation": "Independently means without relying on or being controlled by another, so on their own. By radio describes a method of communication, not autonomy."
+    },
+    {
+      "id": "wk-049",
+      "lesson": "wk-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "The instruction was explicit, leaving no room for interpretation.",
+      "options": [
+        "clearly stated",
+        "badly written",
+        "partly true",
+        "out of date"
+      ],
+      "answer": 0,
+      "explanation": "Explicit means stated clearly and in detail, leaving no doubt. Badly written or out of date would create the confusion the sentence denies."
+    },
+    {
+      "id": "wk-050",
+      "lesson": "wk-2",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "The technician wore protective gear to avoid injury.",
+      "options": [
+        "clothing style",
+        "equipment",
+        "permission",
+        "training"
+      ],
+      "answer": 1,
+      "explanation": "Gear in this context means equipment or kit worn for a purpose. Permission and training are not things a person wears."
+    },
+    {
+      "id": "wk-051",
+      "lesson": "wk-1",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "The proposal was rejected because its cost was prohibitive.",
+      "options": [
+        "uncertain",
+        "unpopular",
+        "too high",
+        "inaccurate"
+      ],
+      "answer": 2,
+      "explanation": "Prohibitive describes a cost so high that it prevents the action, so too high fits. Uncertain or unpopular would not by themselves block a proposal."
+    },
+    {
+      "id": "wk-052",
+      "lesson": "wk-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "The sailor's account was forthright, admitting his own error.",
+      "options": [
+        "hesitant",
+        "detailed",
+        "cheerful",
+        "direct"
+      ],
+      "answer": 3,
+      "explanation": "Forthright means going straight to the point in an honest way, so direct. Hesitant is the opposite of that frankness."
+    },
+    {
+      "id": "wk-053",
+      "lesson": "wk-2",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "The aircraft was deemed serviceable after the inspection.",
+      "options": [
+        "usable",
+        "repairable",
+        "grounded",
+        "inspected"
+      ],
+      "answer": 0,
+      "explanation": "Serviceable means fit for use, so the aircraft was usable. Repairable would mean it still needed work."
+    },
+    {
+      "id": "wk-054",
+      "lesson": "wk-1",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "The rumor circulated rapidly through the barracks.",
+      "options": [
+        "stopped",
+        "spread",
+        "echoed",
+        "changed"
+      ],
+      "answer": 1,
+      "explanation": "To circulate is to move or pass from person to person, so the rumor spread. Echoed describes sound bouncing back, not people repeating news."
+    },
+    {
+      "id": "wk-055",
+      "lesson": "wk-3",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Which word is closest in meaning to vital?",
+      "options": [
+        "optional",
+        "visible",
+        "essential",
+        "difficult"
+      ],
+      "answer": 2,
+      "explanation": "Vital means absolutely necessary, so essential is the closest match. Optional is its opposite."
+    },
+    {
+      "id": "wk-c-01",
+      "lesson": "wk-1",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "The storm abated just before dawn.",
+      "options": [
+        "lessened",
+        "intensified",
+        "arrived",
+        "returned"
+      ],
+      "answer": 0,
+      "explanation": "Abated means became less severe. The word contrasts with a storm growing stronger."
+    },
+    {
+      "id": "wk-c-02",
+      "lesson": "wk-1",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "Although the instructions were concise, every step was covered.",
+      "options": [
+        "confusing",
+        "brief",
+        "lengthy",
+        "incorrect"
+      ],
+      "answer": 1,
+      "explanation": "The contrast with every step was covered tells you concise means short. Lengthy would make the although meaningless."
+    },
+    {
+      "id": "wk-c-03",
+      "lesson": "wk-1",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "The sergeant's laconic report left the commander asking for details.",
+      "options": [
+        "unclear",
+        "rude",
+        "brief",
+        "delayed"
+      ],
+      "answer": 2,
+      "explanation": "Laconic means using very few words. Unclear and rude describe different problems."
+    },
+    {
+      "id": "wk-c-04",
+      "lesson": "wk-1",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "The two proposals were virtually identical.",
+      "options": [
+        "clearly different",
+        "poorly funded",
+        "quickly written",
+        "nearly the same"
+      ],
+      "answer": 3,
+      "explanation": "Virtually means almost, so virtually identical means nearly the same. Clearly different contradicts the sentence."
+    },
+    {
+      "id": "wk-c-05",
+      "lesson": "wk-2",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "The word audiophile combines aud, meaning hear, with phile, meaning love. An audiophile is most nearly a person who",
+      "options": [
+        "loves recorded sound",
+        "fears loud noise",
+        "repairs hearing aids",
+        "studies ocean life"
+      ],
+      "answer": 0,
+      "explanation": "Aud means hear and phile means love, so an audiophile loves sound and audio equipment. The other options ignore both word parts."
+    },
+    {
+      "id": "wk-c-06",
+      "lesson": "wk-2",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "The manuscript was illegible after the spill.",
+      "options": [
+        "wet",
+        "unreadable",
+        "incomplete",
+        "valuable"
+      ],
+      "answer": 1,
+      "explanation": "The negating prefix il- plus legible, meaning readable, gives not readable. Wet is a possible cause, not the meaning."
+    },
+    {
+      "id": "wk-c-07",
+      "lesson": "wk-2",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "A benevolent donor paid for the clinic's new equipment.",
+      "options": [
+        "wealthy",
+        "elderly",
+        "generous",
+        "anonymous"
+      ],
+      "answer": 2,
+      "explanation": "Bene- means good, so benevolent means wishing well and acting generously. Wealthy describes means, not character."
+    },
+    {
+      "id": "wk-c-08",
+      "lesson": "wk-2",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "A malfunction in the cooling system forced the shutdown.",
+      "options": [
+        "loud noise",
+        "missing part",
+        "sudden change",
+        "failure to work"
+      ],
+      "answer": 3,
+      "explanation": "Mal- means bad and function means work, so a malfunction is a failure to work properly. A missing part is only one possible cause."
+    },
+    {
+      "id": "wk-c-09",
+      "lesson": "wk-3",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "She was loath to sign the agreement without reading every page.",
+      "options": [
+        "unwilling",
+        "eager",
+        "careful",
+        "ready"
+      ],
+      "answer": 0,
+      "explanation": "Loath means reluctant or unwilling. Careful describes how she reads, not her willingness."
+    },
+    {
+      "id": "wk-c-10",
+      "lesson": "wk-3",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "The inspection was perfunctory, with nobody checking the records.",
+      "options": [
+        "thorough",
+        "done without care",
+        "delayed",
+        "illegal"
+      ],
+      "answer": 1,
+      "explanation": "Perfunctory means carried out as a routine duty without real attention, the opposite of thorough."
+    },
+    {
+      "id": "wk-c-11",
+      "lesson": "wk-3",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "The quartermaster was steadfast in refusing the damaged shipment.",
+      "options": [
+        "unsure",
+        "pleased",
+        "firm",
+        "hopeful"
+      ],
+      "answer": 2,
+      "explanation": "Steadfast means firm and unchanging, so the refusal held."
+    },
+    {
+      "id": "wk-c-12",
+      "lesson": "wk-3",
+      "difficulty": 3,
+      "check": true,
+      "prompt": "Which word is closest in meaning to frugal?",
+      "options": [
+        "wealthy",
+        "generous",
+        "wasteful",
+        "thrifty"
+      ],
+      "answer": 3,
+      "explanation": "Frugal means careful with money and resources, so thrifty. Wasteful is the opposite, and wealthy is not a habit."
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "subtest": "gs",
+  "lessons": [
+    {
+      "id": "gs-1",
+      "title": "Life Science: Cells, DNA and Body Systems",
+      "summary": "How a cell is built, how traits get copied, and which body systems the test keeps asking about.",
+      "minutes": 14,
+      "plainEnglish": "A cell is the smallest unit that counts as alive, and it works like a tiny factory with departments. Bacteria are simple cells with no nucleus, while plants, animals and fungi keep their DNA in a nucleus. Once you know those parts and how cells copy themselves, most life science questions answer themselves.",
+      "analogy": "Think of a cell as a factory: the nucleus is the manager's office holding the plans, mitochondria are the power plant, and the membrane is the security door.",
+      "visual": {
+        "kind": "cell",
+        "title": "One human cell, 46 chromosomes inside the nucleus",
+        "labels": ["nucleus: 46 chromosomes", "membrane: controls entry"]
+      },
+      "commonMistakes": [
+        "Calling the cell wall part of an animal cell. Animals have a membrane, not a wall.",
+        "Mixing up mitosis and meiosis: mitosis keeps 46, meiosis halves it to 23.",
+        "Assuming bacteria have a nucleus because they still have DNA."
+      ],
+      "sections": [
+        {
+          "heading": "A cell is the smallest living unit",
+          "body": "Every living thing is built from cells, and every new cell comes from an existing one. That single idea answers a surprising number of questions.\n\nCells come in two types. A prokaryote is a bacterium: its DNA floats loose, with no nucleus around it. A eukaryote covers plants, animals and fungi, and keeps its DNA inside a nucleus. When a question contrasts the two, the answer is almost always about the nucleus."
+        },
+        {
+          "heading": "Seven parts worth memorizing",
+          "body": "The nucleus holds DNA and runs the cell. Mitochondria turn food into usable energy, called ATP. Ribosomes build proteins. Chloroplasts run photosynthesis, and only plants and algae have them. The membrane decides what gets in and out. A cell wall adds support, found in plants, fungi and bacteria but never in animal cells. A vacuole stores water, and it is huge in plant cells."
+        },
+        {
+          "heading": "DNA is a set of instructions",
+          "body": "DNA is shaped like a twisted ladder, which is why it is called a double helix. Its four bases always pair the same way: adenine with thymine, cytosine with guanine. A gene is a stretch of DNA that codes for one protein, and genes are stored on chromosomes. One human body cell carries 46 chromosomes, sorted into 23 pairs."
+        },
+        {
+          "heading": "Mitosis copies, meiosis halves",
+          "body": "Mitosis is for growth and repair. The cell copies its DNA, then splits into two cells with the same 46 chromosomes. Meiosis is for reproduction: it makes eggs and sperm with 23 chromosomes each, half the full set. When an egg and a sperm join at fertilization, the count returns to 46. Same starting cell, two different jobs."
+        },
+        {
+          "heading": "Naming living things",
+          "body": "Living things are grouped from broad to narrow: domain, kingdom, phylum, class, order, family, genus, species. The scientific name uses the last two levels, genus then species, with the genus capitalized, as in Homo sapiens. You do not need to recite the whole ladder, but know that genus and species form the two-part name."
+        },
+        {
+          "heading": "Body systems the test likes",
+          "body": "The circulatory system moves blood with a four-chambered heart, and red blood cells carry oxygen. The respiratory system swaps oxygen for carbon dioxide in the lungs. The digestive system absorbs most nutrients in the small intestine. The nervous system sends electrical signals. The endocrine system releases hormones, and the pancreas makes insulin. White blood cells run the immune defense."
+        },
+        {
+          "heading": "Energy moves one direction",
+          "body": "Producers make their own food by photosynthesis. Consumers eat other organisms. Decomposers break down dead material and return nutrients to the soil. At each step up a food chain, only about 10 percent of the energy moves on, and the rest escapes as heat. That is why food chains are short and plants must greatly outnumber the predators above them."
+        },
+        {
+          "heading": "The body keeps itself steady",
+          "body": "Homeostasis means holding internal conditions steady: temperature, pH and blood sugar. Most of it works by negative feedback, where a change triggers a response that pushes back toward normal. Too warm and you sweat, too cold and you shiver, blood sugar high and insulin brings it down. If a response opposes the change, the answer is negative feedback."
+        }
+      ],
+      "keyFacts": [
+        "Prokaryote means no nucleus, as in bacteria. Eukaryote means a nucleus, as in plants, animals and fungi.",
+        "Mitochondria release energy as ATP; chloroplasts carry out photosynthesis and appear only in plants and algae.",
+        "A human body cell has 46 chromosomes; an egg or sperm cell has 23.",
+        "About 10 percent of energy passes from one level of a food chain to the next.",
+        "The scientific name of an organism is its genus and species.",
+        "Negative feedback opposes a change, which is how the body holds conditions steady."
+      ],
+      "example": {
+        "prompt": "A human skin cell divides by mitosis. How many chromosomes does each new cell have, and why?",
+        "steps": [
+          "A skin cell is a body cell, so it starts with 46 chromosomes.",
+          "Before dividing, the cell copies its DNA so both new cells can get a full set.",
+          "Mitosis pulls the two copies apart into two identical cells.",
+          "Meiosis is the opposite case: it halves the count to 23 in sex cells."
+        ],
+        "answer": "46 chromosomes each, identical to the parent cell, because mitosis copies the full set before dividing."
+      },
+      "checkIds": ["gs-c-01", "gs-c-02", "gs-c-03", "gs-c-04"]
+    },
+    {
+      "id": "gs-2",
+      "title": "Earth and Space Science: Layers, Plates, Weather and the Solar System",
+      "summary": "What is under your feet, why mountains and earthquakes happen, and why summer is not about distance from the Sun.",
+      "minutes": 14,
+      "plainEnglish": "Earth is layered, with a thin rocky crust over hot rock and a metal core. That heat moves giant plates, which build mountains, open oceans and cause earthquakes. Weather and seasons come from air, water and the 23.5 degree tilt of the planet, not from how close Earth is to the Sun.",
+      "analogy": "Think of Earth as a hard-boiled egg: a thin shell, a thick layer underneath, and a dense core in the middle.",
+      "visual": {
+        "kind": "angles",
+        "title": "The 23.5 degree tilt is what makes seasons",
+        "values": [23.5],
+        "labels": ["23.5° tilt"]
+      },
+      "commonMistakes": [
+        "Saying summer happens because Earth is closer to the Sun. It is the tilt, and Earth is actually closest in Northern winter.",
+        "Thinking the deepest layer is liquid. The outer core is liquid, the inner core is solid.",
+        "Confusing weathering, which breaks rock in place, with erosion, which carries it away."
+      ],
+      "sections": [
+        {
+          "heading": "Inside the Earth",
+          "body": "Earth has four layers. The crust is the thin rocky shell we live on. The mantle is hot rock that flows slowly and drives plate motion. The outer core is liquid iron and nickel, and its movement creates the magnetic field. The inner core is solid iron and nickel because the pressure there is crushing. The deepest layer is solid, not liquid."
+        },
+        {
+          "heading": "Plates explain the map",
+          "body": "The lithosphere is cracked into plates that ride on the mantle. Where plates pull apart, at a divergent boundary, new crust forms, as at mid-ocean ridges. Where they collide, at a convergent boundary, one plate can slide under the other, making trenches, volcanoes and mountain ranges. Where they slide past each other, at a transform boundary, stress releases as earthquakes."
+        },
+        {
+          "heading": "Three rock types, one cycle",
+          "body": "Igneous rock forms when magma or lava cools, like basalt and granite. Sedimentary rock forms when sand, mud or shells settle in layers, get compressed and cemented, like sandstone and limestone. Metamorphic rock is existing rock changed by heat and pressure without melting, like marble from limestone. Any rock can become another type, which is the rock cycle."
+        },
+        {
+          "heading": "Breaking rock down and moving it",
+          "body": "Weathering breaks rock where it sits, through freezing water, roots or chemical action. Erosion carries the pieces away with water, wind or ice. Deposition drops them somewhere new. Water itself cycles: evaporation lifts it as vapor, condensation forms cloud droplets, precipitation returns it as rain or snow, and runoff collects it again. None of that changes water into a new substance."
+        },
+        {
+          "heading": "Air, pressure and fronts",
+          "body": "The troposphere is the lowest layer and holds nearly all weather. Above it, the stratosphere carries the ozone layer that blocks ultraviolet light. Air pressure drops as you climb, because less air sits above you. High pressure usually means clear, calm weather, and low pressure means clouds and storms. A cold front often brings short heavy storms; a warm front tends to bring steady rain."
+        },
+        {
+          "heading": "Why there are seasons",
+          "body": "Earth spins once about every 24 hours, making day and night. It circles the Sun once in about 365 and a quarter days. Its axis leans about 23.5 degrees, so each hemisphere takes turns leaning toward the Sun. That changes the angle of sunlight and the length of the day, which is what makes seasons. Distance from the Sun is not the cause."
+        },
+        {
+          "heading": "The solar system and distance",
+          "body": "Out from the Sun: Mercury, Venus, Earth, Mars, then Jupiter, Saturn, Uranus and Neptune. The first four are small and rocky; the next four are gas and ice giants. Moon phases come from our changing view of its sunlit half. A light-year measures distance, not time: it is how far light travels in a year, about 9.5 trillion kilometers."
+        }
+      ],
+      "keyFacts": [
+        "The outer core is liquid and the inner core is solid; the moving liquid core creates the magnetic field.",
+        "Divergent boundaries make new crust, convergent boundaries make mountains and trenches, transform boundaries make earthquakes.",
+        "Igneous cooled from magma, sedimentary is compacted layers, metamorphic was changed by heat and pressure.",
+        "Seasons come from the 23.5 degree axial tilt, not from distance to the Sun.",
+        "A light-year is a distance of about 9.5 trillion kilometers.",
+        "Sound and weather aside, the troposphere is where nearly all weather happens."
+      ],
+      "example": {
+        "prompt": "Rock A hardened from lava that cooled quickly at the surface. Rock B shows layers of compressed sand. Classify each rock and explain your reasoning.",
+        "steps": [
+          "Ask where each rock came from. Rock A came from molten material, so it is igneous.",
+          "Rock A cooled at the surface, so it is extrusive igneous rock with small crystals.",
+          "Rock B formed from deposited sediment that was buried and cemented, so it is sedimentary.",
+          "Neither rock was transformed by heat and pressure while solid, so neither is metamorphic."
+        ],
+        "answer": "Rock A is extrusive igneous rock and Rock B is sedimentary rock."
+      },
+      "checkIds": ["gs-c-05", "gs-c-06", "gs-c-07", "gs-c-08"]
+    },
+    {
+      "id": "gs-3",
+      "title": "Chemistry and Physics: Atoms, Reactions, Motion and Energy",
+      "summary": "Atoms, bonds, chemical versus physical change, Newton's laws, and the electricity and waves questions that appear every year.",
+      "minutes": 16,
+      "plainEnglish": "Atoms are built from protons, neutrons and electrons, and the number of protons decides which element you have. Atoms join by transferring or sharing electrons, and in a reaction they rearrange but never disappear. Physics questions mostly ask you to apply a short formula like F = ma or V = I × R.",
+      "analogy": "Atoms are like Lego bricks: the same few pieces combine in different ways, and taking a model apart and rebuilding it never destroys the bricks.",
+      "visual": {
+        "kind": "atom",
+        "title": "Carbon: 6 protons and 6 neutrons, with electrons outside",
+        "values": [6, 6],
+        "labels": ["6 protons, 6 neutrons", "electrons outside"]
+      },
+      "commonMistakes": [
+        "Calling melting or dissolving a chemical change. If the substance is still the same substance, it is physical.",
+        "Forgetting that mass is conserved in a reaction, so equations must balance.",
+        "Using the wrong formula: F = ma is force, V = I × R is voltage, and work = force × distance."
+      ],
+      "sections": [
+        {
+          "heading": "What an atom is made of",
+          "body": "An atom has protons and neutrons packed in a nucleus, with electrons moving outside. Protons carry positive charge, electrons carry negative charge, and neutrons carry none. The atomic number is the number of protons, and it defines the element: carbon always has 6, gold always has 79. Atomic mass is roughly protons plus neutrons."
+        },
+        {
+          "heading": "Reading the periodic table",
+          "body": "Rows are periods and columns are groups, and a group shares similar chemical behavior. Metals sit on the left and center, conduct heat and electricity, and bend without breaking. Nonmetals sit toward the upper right and conduct poorly. The far-right column holds the noble gases, which barely react because their outer shell is full. Some symbols come from Latin: Fe iron, Na sodium, K potassium, Au gold, Pb lead."
+        },
+        {
+          "heading": "Bonds, compounds and mixtures",
+          "body": "An ionic bond transfers electrons, usually from a metal to a nonmetal, as in table salt, NaCl. A covalent bond shares electrons, usually between nonmetals, as in water, H2O. A compound is chemically joined in a fixed ratio and needs a reaction to separate. A mixture is only physically combined: salt water can be separated by boiling, and the salt is unchanged."
+        },
+        {
+          "heading": "States and types of change",
+          "body": "Solids keep a fixed shape and volume, liquids keep volume but take the container's shape, and gases fill whatever holds them. Melting, freezing, evaporation and condensation are changes of state, so they are physical. A physical change alters form but not identity: ice melting, glass breaking, sugar dissolving. A chemical change makes a new substance: iron rusting, wood burning, milk souring."
+        },
+        {
+          "heading": "Reactions, acids and bases",
+          "body": "Reactants turn into products, and atoms are rearranged, never created or destroyed, so total mass stays the same. Exothermic reactions release heat, like burning; endothermic reactions absorb it. The pH scale runs 0 to 14: below 7 is acidic, 7 is neutral, above 7 is basic. Each step is ten times stronger, so pH 3 is far more acidic than pH 5. Acid plus base gives salt and water."
+        },
+        {
+          "heading": "Newton's laws and motion",
+          "body": "The first law is inertia: an object keeps doing what it was doing until a net force acts. The second law is F = ma, so more force means more acceleration and more mass means less. The third law says every action has an equal and opposite reaction. Speed is distance divided by time, velocity adds direction, and acceleration is the change in velocity divided by time. Mass is matter; weight is gravity pulling on it."
+        },
+        {
+          "heading": "Energy, work and machines",
+          "body": "Kinetic energy is energy of motion, and potential energy is stored by position, like a raised weight or a stretched spring. Energy changes form but is not lost, and friction turns motion into heat. Work equals force times distance, and power is work divided by time. Levers, pulleys, inclined planes and screws do not reduce the work; they trade force for distance, which is mechanical advantage."
+        },
+        {
+          "heading": "Electricity, magnetism and waves",
+          "body": "Voltage pushes current, and resistance opposes it, which is Ohm's law: V = I × R. In a series circuit there is one path, so one break stops everything. In a parallel circuit there are several paths, so the other branches keep working. Sound is a mechanical wave that needs a medium, so it cannot cross a vacuum, and it travels fastest in solids. Light reflects off surfaces and refracts when it changes medium."
+        }
+      ],
+      "keyFacts": [
+        "Atomic number equals the number of protons and defines the element.",
+        "Ionic bonds transfer electrons; covalent bonds share them.",
+        "Mass is conserved in a reaction because atoms are only rearranged.",
+        "F = ma, and force is measured in newtons.",
+        "V = I × R, and a series circuit fails completely at one break.",
+        "Sound needs a medium; light does not."
+      ],
+      "formula": "F = m × a    V = I × R    work = force × distance    speed = distance ÷ time",
+      "example": {
+        "prompt": "A 10 kg cart is pushed with a net force of 20 N. What is its acceleration?",
+        "steps": [
+          "Start with Newton's second law: F = m × a.",
+          "Rearrange it for acceleration: a = F ÷ m.",
+          "Substitute the values: a = 20 ÷ 10.",
+          "The answer is 2, and acceleration is measured in meters per second squared."
+        ],
+        "answer": "2 m/s²"
+      },
+      "checkIds": ["gs-c-09", "gs-c-10", "gs-c-11", "gs-c-12"]
+    }
+  ]
+}

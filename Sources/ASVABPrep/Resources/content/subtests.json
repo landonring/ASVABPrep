@@ -1,0 +1,96 @@
+{
+  "source": "https://www.officialasvab.com/applicants/what-to-expect/",
+  "order": ["gs", "ar", "wk", "pc", "mk", "ei", "ai", "si", "mc", "ao"],
+  "subtests": [
+    {
+      "id": "gs",
+      "abbr": "GS",
+      "name": "General Science",
+      "blurb": "Life science, earth science, chemistry and physics fundamentals.",
+      "count": 15,
+      "minutes": 12,
+      "afqt": false
+    },
+    {
+      "id": "ar",
+      "abbr": "AR",
+      "name": "Arithmetic Reasoning",
+      "blurb": "Word problems solved with arithmetic, one step at a time.",
+      "count": 15,
+      "minutes": 55,
+      "afqt": true
+    },
+    {
+      "id": "wk",
+      "abbr": "WK",
+      "name": "Word Knowledge",
+      "blurb": "Vocabulary in context, synonyms and precise word meaning.",
+      "count": 15,
+      "minutes": 9,
+      "afqt": true
+    },
+    {
+      "id": "pc",
+      "abbr": "PC",
+      "name": "Paragraph Comprehension",
+      "blurb": "Read a short passage, then answer what it actually says.",
+      "count": 10,
+      "minutes": 27,
+      "afqt": true
+    },
+    {
+      "id": "mk",
+      "abbr": "MK",
+      "name": "Mathematics Knowledge",
+      "blurb": "Algebra, geometry and number properties without a calculator.",
+      "count": 15,
+      "minutes": 31,
+      "afqt": true
+    },
+    {
+      "id": "ei",
+      "abbr": "EI",
+      "name": "Electronics Information",
+      "blurb": "Circuits, current, components and electrical safety.",
+      "count": 15,
+      "minutes": 10,
+      "afqt": false
+    },
+    {
+      "id": "ai",
+      "abbr": "AI",
+      "name": "Auto Information",
+      "blurb": "How engines, drivetrains and vehicle systems work.",
+      "count": 10,
+      "minutes": 7,
+      "afqt": false
+    },
+    {
+      "id": "si",
+      "abbr": "SI",
+      "name": "Shop Information",
+      "blurb": "Tools, materials and shop practice.",
+      "count": 10,
+      "minutes": 6,
+      "afqt": false
+    },
+    {
+      "id": "mc",
+      "abbr": "MC",
+      "name": "Mechanical Comprehension",
+      "blurb": "Levers, gears, pressure and mechanical advantage.",
+      "count": 15,
+      "minutes": 22,
+      "afqt": false
+    },
+    {
+      "id": "ao",
+      "abbr": "AO",
+      "name": "Assembling Objects",
+      "blurb": "Mental rotation and spatial assembly of simple shapes.",
+      "count": 15,
+      "minutes": 18,
+      "afqt": false
+    }
+  ]
+}

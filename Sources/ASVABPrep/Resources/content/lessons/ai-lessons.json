@@ -1,0 +1,198 @@
+{
+  "subtest": "ai",
+  "lessons": [
+    {
+      "id": "ai-1",
+      "title": "How a Four-Stroke Engine Makes Power",
+      "summary": "Follow one piston through four strokes and learn why the camshaft, the spark and the cooling system have to stay in step.",
+      "minutes": 12,
+      "plainEnglish": "An engine makes power by pushing a piston four times in a repeating cycle. Air and fuel come in, get squeezed, get burned, and then the burned gas leaves. Every part in this lesson exists to keep that cycle timed and cool.",
+      "analogy": "It is like breathing in, holding your breath, pushing hard, and breathing out, over and over, two turns of the crank for every full breath.",
+      "visual": {
+        "kind": "gear",
+        "title": "Two crank turns for one cam turn",
+        "values": [18, 36],
+        "labels": ["crank gear 18 teeth", "cam gear 36 teeth"]
+      },
+      "commonMistakes": [
+        "Thinking the camshaft turns at the same speed as the crankshaft. It turns half as fast.",
+        "Calling the power stroke the compression stroke because both happen with the valves closed.",
+        "Believing a diesel engine has a spark plug."
+      ],
+      "sections": [
+        {
+          "heading": "Four pushes, two turns",
+          "body": "An engine turns fuel into push. A piston slides up and down in a cylinder. Each push turns the crankshaft, the shaft that carries power out. One full cycle needs four piston strokes: intake, compression, power, exhaust. That takes two turns of the crankshaft. The order never changes, and every cylinder follows it."
+        },
+        {
+          "heading": "Valves are doors",
+          "body": "Valves are doors on the cylinder. The intake valve opens so the piston can pull in air and fuel. The exhaust valve opens so burned gas can leave. Both doors stay shut during compression and power, or pressure would escape. A valve that opens at the wrong moment costs power and can bend if it meets a piston."
+        },
+        {
+          "heading": "The camshaft keeps the beat",
+          "body": "Egg-shaped lobes on the camshaft push the valves open, and springs push them shut. Because one cycle takes two crank turns, the camshaft turns only once for every two crank turns. A timing belt or chain locks the two shafts together. Let that belt jump one tooth and the valves open late, so the engine misfires."
+        },
+        {
+          "heading": "Squeezing makes heat",
+          "body": "On the compression stroke the piston squeezes the air and fuel into a smaller space. Squeezing a gas raises its temperature. The spark plug then lights the mixture, and the burning gas drives the piston down. A diesel engine squeezes only air, and squeezes much harder, so the fuel ignites from heat. Diesel has no spark plug."
+        },
+        {
+          "heading": "Mixing air and fuel",
+          "body": "A carburetor uses fast-moving air to pull fuel into the engine. Fuel injection sprays a measured amount through a nozzle controlled by a computer. Injection keeps the mixture steady when the weather or load changes, so it starts easier and idles smoother. Gasoline burns most completely at about 14.7 parts air to 1 part fuel."
+        },
+        {
+          "heading": "Cooling and oil do different jobs",
+          "body": "Burning fuel makes heat that could seize the engine. Coolant carries that heat to the radiator, where moving air takes it away. A thermostat stays closed while the engine warms, then opens to hold the right temperature. Oil is a separate job: the pump pushes it to bearings and cylinder walls to reduce friction, and the filter traps dirt."
+        },
+        {
+          "heading": "What the smoke tells you",
+          "body": "Blue-gray smoke means the engine is burning oil. White, sweet-smelling smoke means coolant is getting into the cylinder, often past a bad head gasket. Black smoke means there is too much fuel. A steady check-engine light means a fault was found. A flashing light means a misfire is dumping fuel into the exhaust, so stop driving."
+        }
+      ],
+      "keyFacts": [
+        "A full cycle is intake, compression, power, exhaust.",
+        "One cycle takes two crankshaft turns.",
+        "The camshaft turns once for every two crank turns.",
+        "Diesel fuel ignites from compression heat, not a spark.",
+        "Blue smoke is oil, white is coolant, black is extra fuel."
+      ],
+      "formula": "camshaft speed = crankshaft speed ÷ 2",
+      "example": {
+        "prompt": "A technician says the piston is moving up with both valves closed and the spark has not fired yet. Which stroke is this, and what happens next?",
+        "steps": [
+          "Intake pulls air in and exhaust pushes gas out, so both valves are open at some point during those strokes.",
+          "Both valves closed and the piston rising means the mixture is being squeezed: compression.",
+          "Combustion has not started, so the next event is the spark, then the power stroke."
+        ],
+        "answer": "Compression. The spark plug fires next and the burning gas pushes the piston down."
+      },
+      "checkIds": ["ai-c-01", "ai-c-02", "ai-c-03", "ai-c-04"]
+    },
+    {
+      "id": "ai-2",
+      "title": "Drivetrain, Steering, Brakes and Tires",
+      "summary": "How engine spin reaches the road through gears, and how tire wear and brake feel point to the part that is wrong.",
+      "minutes": 11,
+      "plainEnglish": "The engine spins fast and weak, while the wheels turn slowly and need force, so gears trade one for the other. A clutch or torque converter lets the engine run while the car is stopped, and the differential lets the two wheels turn at different speeds in a turn.",
+      "analogy": "Gears on a bicycle work exactly the same way: a small gear is easy to pedal but slow, a big gear is fast but hard to push.",
+      "visual": {
+        "kind": "gear",
+        "title": "Three times slower, three times the turning force",
+        "values": [12, 36],
+        "labels": ["12-tooth gear on the engine", "36-tooth gear on the output"]
+      },
+      "commonMistakes": [
+        "Saying a low gear makes the car faster. It makes it stronger and slower.",
+        "Thinking both drive wheels must always turn at the same speed.",
+        "Mixing up the two wear patterns: edge wear is low pressure, center wear is high pressure."
+      ],
+      "sections": [
+        {
+          "heading": "The engine cannot always be connected",
+          "body": "A manual car uses a clutch. The clutch is a friction disc clamped between the flywheel and a pressure plate. Pressing the pedal releases the clamp so the engine can spin while you shift. An automatic uses a torque converter instead: two fans inside a fluid-filled housing. Moving oil carries force from one fan to the other, so the car can idle in gear without stalling."
+        },
+        {
+          "heading": "Gears trade speed for force",
+          "body": "An engine only pulls well in a narrow speed range, so gears trade speed for force. A low gear turns the output slowly but multiplies torque, which is what moves a loaded truck from a stop. A high gear turns the output fast for cruising. Overdrive has a ratio below 1 to 1, so the output spins faster than the engine and saves fuel."
+        },
+        {
+          "heading": "The differential lets the wheels disagree",
+          "body": "In a turn the outside wheel travels farther than the inside wheel. A solid axle would drag one tire and fight the corner. The differential splits power through a ring gear and side gears so each wheel can turn at its own speed. Front-wheel-drive cars use a transaxle, which puts the gearbox and differential in one housing."
+        },
+        {
+          "heading": "Springs hold the car up, dampers settle it",
+          "body": "Springs carry the weight and absorb bumps. A spring alone would keep bouncing, so dampers control it. Shock absorbers and struts turn that motion into heat, which lets the body settle and keeps the tires on the road. Steering uses a rack and pinion: a small gear on the steering shaft moves a toothed bar left and right."
+        },
+        {
+          "heading": "Brakes turn motion into heat",
+          "body": "Brakes turn motion into heat. The master cylinder pushes hydraulic fluid, and that pressure squeezes pads against a spinning disc rotor. Drum brakes push shoes outward against a drum instead. Discs shed heat better, so they resist fade when you brake hard or repeatedly. Antilock braking releases and reapplies pressure to keep a wheel rolling instead of skidding."
+        },
+        {
+          "heading": "Tire wear is a clue",
+          "body": "Tread wear tells a story. Wear on both outer edges means the tires are underinflated, because the middle of the tread lifts away. Wear down the center means overinflation. Cupped or scalloped spots point to worn dampers or a balance problem. Uneven inner-edge wear usually means the alignment is off. Rotating tires front to back evens out wear."
+        }
+      ],
+      "keyFacts": [
+        "Manual uses a clutch; automatic uses a torque converter.",
+        "A lower gear is slower but stronger.",
+        "The differential lets each wheel turn at its own speed.",
+        "Disc brakes shed heat better than drum brakes.",
+        "Edge wear means low pressure; center wear means high pressure."
+      ],
+      "formula": "gear ratio = driven teeth ÷ driving teeth",
+      "example": {
+        "prompt": "A front-wheel-drive car clicks rhythmically while turning at low speed. Which drivetrain part is the likely cause?",
+        "steps": [
+          "The noise appears only while turning, so it follows a part that flexes with steering angle.",
+          "Front-wheel-drive axles use constant-velocity joints at each end.",
+          "A worn outer CV joint clicks as it turns under load."
+        ],
+        "answer": "A worn CV joint on the front axle."
+      },
+      "checkIds": ["ai-c-05", "ai-c-06", "ai-c-07", "ai-c-08"]
+    },
+    {
+      "id": "ai-3",
+      "title": "Electrical Systems and Routine Maintenance",
+      "summary": "Where the electricity comes from, where it goes, and which warning light means stop right now.",
+      "minutes": 10,
+      "plainEnglish": "The battery supplies a big burst of current to start the engine, then the alternator refills it while you drive. Fuses protect the wiring, fluids carry heat and pressure, and warning lights tell you which system needs attention.",
+      "analogy": "The battery is a water tank that starts the pump, and the alternator is the pump refilling the tank while the tap is open.",
+      "visual": {
+        "kind": "circuit",
+        "title": "Every load sees the same 12 volts in parallel",
+        "values": [],
+        "labels": ["parallel"]
+      },
+      "commonMistakes": [
+        "Believing the battery powers the car while the engine runs. The alternator does.",
+        "Replacing a blown fuse without finding why it blew.",
+        "Ignoring a flashing check-engine light because the car still drives."
+      ],
+      "sections": [
+        {
+          "heading": "The battery starts the engine",
+          "body": "The battery stores chemical energy and releases it as current. Starting takes a huge burst of current, which is why the battery is rated in cold cranking amps. Turning the key closes a circuit to the starter solenoid. The solenoid pushes the starter gear into the flywheel and spins the engine. Once the engine runs, the battery smooths power for lights and accessories."
+        },
+        {
+          "heading": "The alternator refills the battery",
+          "body": "The alternator is spun by a belt and makes electricity. To push current back into the battery it must produce a higher voltage than the battery at rest. A healthy battery rests near 12.6 volts, and a running charging system sits in the mid-14s. If the battery light stays on, the car is running on stored power and will stop once that is gone."
+        },
+        {
+          "heading": "Fuses, relays and grounds",
+          "body": "A fuse is a deliberate weak link. Too much current melts its element and opens the circuit before the wiring overheats. A relay lets a small control current switch a big load current, which is why you hear a click under the dash. The ground path matters as much as the live wire. A corroded ground causes dim lights, slow cranking and faults that seem unrelated."
+        },
+        {
+          "heading": "Every fluid has one job",
+          "body": "Every fluid has one job. Engine oil lubricates and carries heat away. Coolant moves heat and raises the boiling point. Brake fluid transmits pressure, and it absorbs water over time. Transmission fluid carries pressure and lubricates. Air, oil and cabin filters keep grit out of the engine and the cabin. A clogged air filter costs both power and fuel."
+        },
+        {
+          "heading": "Codes and warning lights",
+          "body": "Since the mid-1990s, cars use OBD-II, a standard diagnostic port and code set. The computer watches sensors and sets a code when a reading leaves its expected range, then turns on the check-engine light. A steady light means a fault was stored. A flashing light means a misfire is sending raw fuel into the exhaust, so stop driving. A scan tool reads codes, but testing finds the cause."
+        },
+        {
+          "heading": "Checks that prevent breakdowns",
+          "body": "Check tire pressure when the tires are cold, because driving raises it. Tread depth is measured in the grooves, and the wear bars show the legal limit. The serpentine belt drives the alternator, water pump and often the power steering pump. Cracks, glazing or a squeal mean it is worn or loose. Checking fluids, belts and pressures on a schedule prevents most breakdowns."
+        }
+      ],
+      "keyFacts": [
+        "A resting battery reads about 12.6 volts; charging runs in the mid-14s.",
+        "The alternator charges the battery while the engine runs.",
+        "A fuse melts to protect the wiring.",
+        "A flashing check-engine light means stop driving.",
+        "Check tire pressure cold."
+      ],
+      "formula": "charging voltage must be higher than battery voltage",
+      "example": {
+        "prompt": "A car cranks slowly and the dash lights dim when the key is turned. What should be checked first?",
+        "steps": [
+          "Slow cranking with dim lights points to low current, not a fuel or ignition fault.",
+          "Check the battery's state of charge and the condition of its terminals.",
+          "Then check the charging system and the ground connections."
+        ],
+        "answer": "Battery charge and connections first, then the charging system and grounds."
+      },
+      "checkIds": ["ai-c-09", "ai-c-10", "ai-c-11", "ai-c-12"]
+    }
+  ]
+}

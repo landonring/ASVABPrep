@@ -1,0 +1,635 @@
+{
+  "subtest": "ai",
+  "questions": [
+    {
+      "id": "ai-001",
+      "lesson": "ai-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "In a four-stroke engine, which stroke follows the intake stroke?",
+      "options": [
+        "Compression",
+        "Power",
+        "Exhaust",
+        "Valve overlap"
+      ],
+      "answer": 0,
+      "explanation": "The cycle is intake, compression, power, exhaust. Air and fuel are drawn in, then squeezed before ignition."
+    },
+    {
+      "id": "ai-002",
+      "lesson": "ai-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Which part converts the piston's up-and-down motion into rotation?",
+      "options": [
+        "Camshaft",
+        "Crankshaft",
+        "Flywheel",
+        "Rocker arm"
+      ],
+      "answer": 1,
+      "explanation": "The connecting rod links the piston to the crankshaft, whose offset journals turn reciprocating motion into rotation."
+    },
+    {
+      "id": "ai-003",
+      "lesson": "ai-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "The camshaft in a four-stroke engine turns at what speed relative to the crankshaft?",
+      "options": [
+        "Twice crankshaft speed",
+        "The same speed",
+        "Half crankshaft speed",
+        "One quarter speed"
+      ],
+      "answer": 2,
+      "explanation": "A four-stroke cycle takes two crankshaft turns, so the camshaft completes one turn in that time: half crank speed."
+    },
+    {
+      "id": "ai-004",
+      "lesson": "ai-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "What does the camshaft control?",
+      "options": [
+        "Fuel pressure",
+        "Ignition timing only",
+        "Oil flow to the filter",
+        "When the intake and exhaust valves open"
+      ],
+      "answer": 3,
+      "explanation": "Cam lobes push the valves open at the right moment in the cycle. Ignition timing is handled by the ignition system, not the camshaft."
+    },
+    {
+      "id": "ai-005",
+      "lesson": "ai-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "In a gasoline engine, what ignites the compressed air-fuel mixture?",
+      "options": [
+        "A spark plug",
+        "A glow plug",
+        "The injector nozzle",
+        "Compression alone"
+      ],
+      "answer": 0,
+      "explanation": "A gasoline engine uses a spark to start combustion. Compression heat alone ignites the fuel in a diesel engine."
+    },
+    {
+      "id": "ai-006",
+      "lesson": "ai-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A diesel engine ignites its fuel mainly by...",
+      "options": [
+        "A spark plug",
+        "The heat of high compression",
+        "A glow plug on every stroke",
+        "An electric arc"
+      ],
+      "answer": 1,
+      "explanation": "Diesel air is squeezed so hard it becomes hot enough to ignite injected fuel. Glow plugs only help cold starts."
+    },
+    {
+      "id": "ai-007",
+      "lesson": "ai-1",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "The stoichiometric air-fuel ratio for gasoline is closest to...",
+      "options": [
+        "9 to 1",
+        "25 to 1",
+        "14.7 to 1",
+        "1 to 1"
+      ],
+      "answer": 2,
+      "explanation": "About 14.7 parts air to one part fuel burns gasoline most completely, which is why fuel injection targets that ratio."
+    },
+    {
+      "id": "ai-008",
+      "lesson": "ai-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Compared with a carburetor, fuel injection meters fuel...",
+      "options": [
+        "By engine vacuum alone",
+        "With a float bowl",
+        "Only at idle",
+        "More precisely, using sensors and a computer"
+      ],
+      "answer": 3,
+      "explanation": "Injection uses sensors and a computer to hold a target air-fuel ratio. A carburetor relies on vacuum and a float bowl."
+    },
+    {
+      "id": "ai-009",
+      "lesson": "ai-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Blue-gray smoke from the exhaust most often means...",
+      "options": [
+        "Oil is being burned",
+        "Coolant is burning",
+        "The air filter is clogged",
+        "The battery is weak"
+      ],
+      "answer": 0,
+      "explanation": "Blue-gray smoke is oil entering the combustion chamber, commonly past worn rings or valve guides. White smoke points to coolant."
+    },
+    {
+      "id": "ai-010",
+      "lesson": "ai-1",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "White, sweet-smelling exhaust smoke suggests...",
+      "options": [
+        "A rich fuel mixture",
+        "Coolant entering the combustion chamber",
+        "Worn brake pads",
+        "Low tire pressure"
+      ],
+      "answer": 1,
+      "explanation": "Coolant burning in the cylinder produces white, sweet-smelling vapor, often from a failed head gasket. Black smoke means excess fuel."
+    },
+    {
+      "id": "ai-011",
+      "lesson": "ai-2",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "A manual transmission connects the engine to the gearbox with a...",
+      "options": [
+        "Torque converter",
+        "Differential",
+        "Clutch",
+        "CV joint"
+      ],
+      "answer": 2,
+      "explanation": "The clutch is a friction disc that can be clamped or released. A torque converter does the same job with fluid in an automatic."
+    },
+    {
+      "id": "ai-012",
+      "lesson": "ai-2",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "An automatic transmission couples the engine to the gearbox with a...",
+      "options": [
+        "Clutch disc",
+        "Pilot bearing",
+        "Universal joint",
+        "Torque converter"
+      ],
+      "answer": 3,
+      "explanation": "A torque converter uses moving fluid between two fan-like members, letting the car idle in gear without stalling."
+    },
+    {
+      "id": "ai-013",
+      "lesson": "ai-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "The main job of the differential is to...",
+      "options": [
+        "Let the drive wheels turn at different speeds in a turn",
+        "Reduce engine noise",
+        "Change the oil",
+        "Lock the brakes"
+      ],
+      "answer": 0,
+      "explanation": "The outside wheel travels farther in a corner. The differential lets each wheel turn at its own rate instead of scrubbing."
+    },
+    {
+      "id": "ai-014",
+      "lesson": "ai-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A lower gear ratio generally provides...",
+      "options": [
+        "Higher top speed",
+        "More torque at the wheels",
+        "Less engine braking",
+        "Lower highway fuel use"
+      ],
+      "answer": 1,
+      "explanation": "A low gear trades speed for force, multiplying torque to move a heavy load from a stop. High gears favor cruising speed."
+    },
+    {
+      "id": "ai-015",
+      "lesson": "ai-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Shock absorbers and struts mainly...",
+      "options": [
+        "Support the vehicle's weight alone",
+        "Steer the front wheels",
+        "Control spring oscillation and keep tires on the road",
+        "Send power to the wheels"
+      ],
+      "answer": 2,
+      "explanation": "Springs carry weight; dampers turn bounce into heat so the body settles and the tires keep contact with the road."
+    },
+    {
+      "id": "ai-016",
+      "lesson": "ai-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Rack-and-pinion steering turns the steering wheel's rotation into...",
+      "options": [
+        "Up-and-down wheel motion",
+        "Brake pressure",
+        "Engine torque",
+        "Side-to-side movement of the steering linkage"
+      ],
+      "answer": 3,
+      "explanation": "A pinion gear on the steering shaft drives a toothed rack sideways, moving the linkage that aims the wheels."
+    },
+    {
+      "id": "ai-017",
+      "lesson": "ai-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Compared with drum brakes, disc brakes generally...",
+      "options": [
+        "Dissipate heat better",
+        "Need no hydraulic pressure",
+        "Use brake shoes",
+        "Wear faster when cold"
+      ],
+      "answer": 0,
+      "explanation": "An exposed rotor sheds heat faster than an enclosed drum, so discs resist fade during repeated hard stops."
+    },
+    {
+      "id": "ai-018",
+      "lesson": "ai-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "ABS prevents wheel lockup by...",
+      "options": [
+        "Applying the parking brake",
+        "Rapidly modulating brake pressure",
+        "Cutting engine power",
+        "Adding brake fluid"
+      ],
+      "answer": 1,
+      "explanation": "The system releases and reapplies pressure many times per second so the tire keeps rolling and steering control is retained."
+    },
+    {
+      "id": "ai-019",
+      "lesson": "ai-2",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "A tire worn on both outer edges most likely has...",
+      "options": [
+        "Too much air pressure",
+        "A bent wheel",
+        "Too little air pressure",
+        "Worn shocks"
+      ],
+      "answer": 2,
+      "explanation": "Low pressure lets the center of the tread lift, loading the edges. Overinflation does the opposite and wears the center."
+    },
+    {
+      "id": "ai-020",
+      "lesson": "ai-2",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "Brake fade during hard use is mainly caused by...",
+      "options": [
+        "Air in the tires",
+        "Low coolant",
+        "Worn spark plugs",
+        "Heat reducing friction"
+      ],
+      "answer": 3,
+      "explanation": "Repeated stops heat the pads and rotor until friction drops. Disc brakes resist this better than drums because they cool faster."
+    },
+    {
+      "id": "ai-021",
+      "lesson": "ai-3",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "What does the alternator do while the engine runs?",
+      "options": [
+        "Charges the battery and powers electrical loads",
+        "Starts the engine",
+        "Filters the oil",
+        "Cools the coolant"
+      ],
+      "answer": 0,
+      "explanation": "The alternator converts belt-driven rotation into current, replacing what the starter used and running accessories."
+    },
+    {
+      "id": "ai-022",
+      "lesson": "ai-3",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "The starter motor turns the...",
+      "options": [
+        "Alternator",
+        "Flywheel or flexplate to crank the engine",
+        "Water pump",
+        "Camshaft directly"
+      ],
+      "answer": 1,
+      "explanation": "The starter's gear engages the ring gear on the flywheel or flexplate and spins the whole engine until it fires."
+    },
+    {
+      "id": "ai-023",
+      "lesson": "ai-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A fully charged, resting 12-volt battery reads about...",
+      "options": [
+        "10.5 volts",
+        "14.8 volts",
+        "12.6 volts",
+        "6.2 volts"
+      ],
+      "answer": 2,
+      "explanation": "About 12.6 volts at rest indicates a full charge. Mid-14 volts appears only while the charging system is running."
+    },
+    {
+      "id": "ai-024",
+      "lesson": "ai-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "If the battery warning light stays on while driving, the likely cause is...",
+      "options": [
+        "Low tire pressure",
+        "Worn brake pads",
+        "A dirty air filter",
+        "A charging system fault"
+      ],
+      "answer": 3,
+      "explanation": "The light reports that the alternator is not keeping up, so the car is draining the battery and will eventually stall."
+    },
+    {
+      "id": "ai-025",
+      "lesson": "ai-3",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "A fuse protects a circuit by...",
+      "options": [
+        "Melting to break the circuit when current is too high",
+        "Reducing voltage",
+        "Storing charge",
+        "Rectifying current"
+      ],
+      "answer": 0,
+      "explanation": "The fuse element is the weakest link. Excess current melts it and opens the circuit before the wiring overheats."
+    },
+    {
+      "id": "ai-026",
+      "lesson": "ai-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A flashing check-engine light usually means...",
+      "options": [
+        "Routine service is due",
+        "A misfire severe enough to damage the catalytic converter",
+        "The oil is low",
+        "The battery is weak"
+      ],
+      "answer": 1,
+      "explanation": "A flashing light signals an active misfire sending unburned fuel into the exhaust, which can overheat and destroy the converter."
+    },
+    {
+      "id": "ai-027",
+      "lesson": "ai-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Besides lubricating, engine oil also cleans, cools and...",
+      "options": [
+        "Increases compression ratio",
+        "Filters the intake air",
+        "Seals and protects against corrosion",
+        "Charges the battery"
+      ],
+      "answer": 2,
+      "explanation": "Oil film seals small gaps between rings and cylinders and carries additives that fight corrosion, while also moving heat away."
+    },
+    {
+      "id": "ai-028",
+      "lesson": "ai-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "The thermostat in the cooling system...",
+      "options": [
+        "Circulates coolant",
+        "Cools the air conditioning",
+        "Filters coolant",
+        "Regulates coolant flow to hold operating temperature"
+      ],
+      "answer": 3,
+      "explanation": "The thermostat stays closed during warm-up and opens at its rated temperature. The water pump is what circulates coolant."
+    },
+    {
+      "id": "ai-029",
+      "lesson": "ai-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "When jump-starting, the final connection should be...",
+      "options": [
+        "The negative cable to a bare metal ground on the dead car",
+        "Positive to positive",
+        "Negative to the dead battery's negative post",
+        "Positive to the frame"
+      ],
+      "answer": 0,
+      "explanation": "Grounding the last clamp away from the battery keeps any spark away from hydrogen gas the battery may be venting."
+    },
+    {
+      "id": "ai-030",
+      "lesson": "ai-3",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "Tire rotation is done mainly to...",
+      "options": [
+        "Increase tire pressure",
+        "Even out wear between front and rear tires",
+        "Improve alignment",
+        "Balance the wheels"
+      ],
+      "answer": 1,
+      "explanation": "Driven and steering positions wear differently, so moving tires between positions evens the wear and extends tread life."
+    },
+    {
+      "id": "ai-c-01",
+      "lesson": "ai-1",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "The power stroke begins when...",
+      "options": [
+        "The spark ignites the compressed mixture and pressure drives the piston down",
+        "The exhaust valve opens",
+        "The intake valve opens",
+        "The piston reaches bottom dead center"
+      ],
+      "answer": 0,
+      "explanation": "Combustion raises pressure sharply above the piston, and that pressure is what pushes the piston down to make power."
+    },
+    {
+      "id": "ai-c-02",
+      "lesson": "ai-1",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "A timing belt keeps the...",
+      "options": [
+        "Alternator spinning",
+        "Crankshaft and camshaft rotating in sync",
+        "Coolant flowing",
+        "Oil filtered"
+      ],
+      "answer": 1,
+      "explanation": "The belt or chain ties crank and cam together so valves open at the correct point in each piston's cycle."
+    },
+    {
+      "id": "ai-c-03",
+      "lesson": "ai-1",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "Which stroke has both valves closed and the piston moving up?",
+      "options": [
+        "Intake",
+        "Power",
+        "Compression",
+        "Exhaust"
+      ],
+      "answer": 2,
+      "explanation": "Both valves are shut so the rising piston can squeeze the trapped mixture. This is the compression stroke."
+    },
+    {
+      "id": "ai-c-04",
+      "lesson": "ai-1",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "Low oil pressure is dangerous because...",
+      "options": [
+        "The engine runs too cool",
+        "Fuel economy improves",
+        "The battery drains",
+        "Oil may not reach bearings and parts wear rapidly"
+      ],
+      "answer": 3,
+      "explanation": "Without pressure the oil film that separates moving metal surfaces breaks down, and bearings can be destroyed in minutes."
+    },
+    {
+      "id": "ai-c-05",
+      "lesson": "ai-2",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "In a turn, the outside drive wheel must travel farther, so the differential...",
+      "options": [
+        "Lets the outside wheel spin faster",
+        "Locks both wheels together",
+        "Stops the inside wheel",
+        "Disconnects the axle"
+      ],
+      "answer": 0,
+      "explanation": "Side gears let the two wheels turn at different rates, so the outside wheel can cover the longer path without scrubbing."
+    },
+    {
+      "id": "ai-c-06",
+      "lesson": "ai-2",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "A clutch pedal is released slowly to...",
+      "options": [
+        "Raise engine RPM",
+        "Let the disc engage smoothly without stalling",
+        "Engage the brakes",
+        "Change the final drive ratio"
+      ],
+      "answer": 1,
+      "explanation": "Easing the pedal applies clamp force gradually so the disc slips briefly and then locks, letting the car move off smoothly."
+    },
+    {
+      "id": "ai-c-07",
+      "lesson": "ai-2",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "Worn shock absorbers most often cause...",
+      "options": [
+        "Brighter headlights",
+        "Faster acceleration",
+        "A bouncing ride and longer stopping distances",
+        "Quieter tires"
+      ],
+      "answer": 2,
+      "explanation": "Weak damping lets the body keep moving after a bump, so the tires skip and lose grip under braking."
+    },
+    {
+      "id": "ai-c-08",
+      "lesson": "ai-2",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "Disc brake pads squeeze against the...",
+      "options": [
+        "Drum",
+        "Wheel cylinder",
+        "Caliper bracket",
+        "Rotor"
+      ],
+      "answer": 3,
+      "explanation": "Pads clamp a spinning disc rotor. Drums and wheel cylinders belong to drum brake systems."
+    },
+    {
+      "id": "ai-c-09",
+      "lesson": "ai-3",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "A battery that keeps going dead can often be traced to...",
+      "options": [
+        "A charging or parasitic drain fault",
+        "Low tire pressure",
+        "Worn brake pads",
+        "A clogged air filter"
+      ],
+      "answer": 0,
+      "explanation": "Either the alternator is not recharging it or something keeps drawing current with the key off, draining it overnight."
+    },
+    {
+      "id": "ai-c-10",
+      "lesson": "ai-3",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "An OBD-II scan tool is used to...",
+      "options": [
+        "Balance wheels",
+        "Read diagnostic trouble codes",
+        "Measure tread depth",
+        "Test coolant strength"
+      ],
+      "answer": 1,
+      "explanation": "It plugs into the standard diagnostic port and reads codes the vehicle's computers stored when a reading went out of range."
+    },
+    {
+      "id": "ai-c-11",
+      "lesson": "ai-3",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "Coolant level should be checked...",
+      "options": [
+        "Right after a long drive",
+        "At full throttle",
+        "Only when the engine is cool",
+        "With the cap off while hot"
+      ],
+      "answer": 2,
+      "explanation": "A hot cooling system is pressurized and can spray scalding coolant. Let it cool, then open the cap slowly."
+    },
+    {
+      "id": "ai-c-12",
+      "lesson": "ai-3",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "A squealing serpentine belt is likely...",
+      "options": [
+        "Overfilled with oil",
+        "Electrically grounded",
+        "Too cold",
+        "Loose or worn"
+      ],
+      "answer": 3,
+      "explanation": "A loose or glazed belt slips on its pulleys and squeals, especially under load at startup. Check tension and condition."
+    }
+  ]
+}

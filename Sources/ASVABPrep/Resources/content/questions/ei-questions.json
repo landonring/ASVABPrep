@@ -1,0 +1,785 @@
+{
+  "subtest": "ei",
+  "questions": [
+    {
+      "id": "ei-001",
+      "lesson": "ei-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Which unit measures electrical current?",
+      "options": [
+        "Ampere",
+        "Volt",
+        "Ohm",
+        "Watt"
+      ],
+      "answer": 0,
+      "explanation": "Current is the flow of charge and is measured in amperes. Volts measure pressure, ohms measure resistance, and watts measure power."
+    },
+    {
+      "id": "ei-002",
+      "lesson": "ei-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Which unit measures resistance?",
+      "options": [
+        "Ampere",
+        "Ohm",
+        "Watt",
+        "Farad"
+      ],
+      "answer": 1,
+      "explanation": "Resistance is measured in ohms. A farad measures capacitance, a watt measures power, and an ampere measures current."
+    },
+    {
+      "id": "ei-003",
+      "lesson": "ei-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Which equation states Ohm's law correctly?",
+      "options": [
+        "I = V x R",
+        "R = V x I",
+        "V = I x R",
+        "V = I / R"
+      ],
+      "answer": 2,
+      "explanation": "Ohm's law is V = I x R. The other forms are I = V / R and R = V / I, so multiplying current and resistance gives voltage."
+    },
+    {
+      "id": "ei-004",
+      "lesson": "ei-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "A 12 V source is connected across a 4 ohm resistor. What current flows?",
+      "options": [
+        "0.33 A",
+        "48 A",
+        "8 A",
+        "3 A"
+      ],
+      "answer": 3,
+      "explanation": "I = V / R = 12 / 4 = 3 A. Dividing by resistance tells you how much current the voltage can push through."
+    },
+    {
+      "id": "ei-005",
+      "lesson": "ei-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "A 9 V battery is connected to a 3 ohm resistor. What current flows?",
+      "options": [
+        "3 A",
+        "0.33 A",
+        "27 A",
+        "6 A"
+      ],
+      "answer": 0,
+      "explanation": "I = V / R = 9 / 3 = 3 A. Multiplying 9 by 3 would be the mistake that gives 27."
+    },
+    {
+      "id": "ei-006",
+      "lesson": "ei-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A current of 0.5 A flows through a 20 ohm resistor. What voltage is across it?",
+      "options": [
+        "40 V",
+        "10 V",
+        "0.025 V",
+        "20.5 V"
+      ],
+      "answer": 1,
+      "explanation": "V = I x R = 0.5 x 20 = 10 V. The voltage needed is the current multiplied by the resistance."
+    },
+    {
+      "id": "ei-007",
+      "lesson": "ei-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A device draws 2 A at 12 V. How much power does it use?",
+      "options": [
+        "6 W",
+        "14 W",
+        "24 W",
+        "0.17 W"
+      ],
+      "answer": 2,
+      "explanation": "P = V x I = 12 x 2 = 24 W. Power is the product of voltage and current, not their sum."
+    },
+    {
+      "id": "ei-008",
+      "lesson": "ei-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A lamp draws 0.5 A from a 120 V outlet. What is its power?",
+      "options": [
+        "240 W",
+        "120.5 W",
+        "0.004 W",
+        "60 W"
+      ],
+      "answer": 3,
+      "explanation": "P = V x I = 120 x 0.5 = 60 W. Halving the current halves the power at the same voltage."
+    },
+    {
+      "id": "ei-009",
+      "lesson": "ei-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "A 5 ohm resistor and a 7 ohm resistor are in series. What is the total resistance?",
+      "options": [
+        "12 ohms",
+        "2 ohms",
+        "1.2 ohms",
+        "35 ohms"
+      ],
+      "answer": 0,
+      "explanation": "Series resistances add: 5 + 7 = 12 ohms. The 35 ohm option comes from multiplying instead of adding."
+    },
+    {
+      "id": "ei-010",
+      "lesson": "ei-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Resistors of 3, 6 and 9 ohms are connected in series. What is the total resistance?",
+      "options": [
+        "2 ohms",
+        "18 ohms",
+        "6 ohms",
+        "3 ohms"
+      ],
+      "answer": 1,
+      "explanation": "In series the resistances simply add: 3 + 6 + 9 = 18 ohms. Every resistor in the path contributes."
+    },
+    {
+      "id": "ei-011",
+      "lesson": "ei-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Two 6 ohm resistors are connected in parallel. What is the total resistance?",
+      "options": [
+        "12 ohms",
+        "6 ohms",
+        "3 ohms",
+        "1.5 ohms"
+      ],
+      "answer": 2,
+      "explanation": "Two equal resistors in parallel give half of one value: (6 x 6) / (6 + 6) = 36 / 12 = 3 ohms. Parallel resistance is always below the smallest branch."
+    },
+    {
+      "id": "ei-012",
+      "lesson": "ei-1",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "A 4 ohm resistor and a 12 ohm resistor are in parallel. What is the total resistance?",
+      "options": [
+        "8 ohms",
+        "16 ohms",
+        "48 ohms",
+        "3 ohms"
+      ],
+      "answer": 3,
+      "explanation": "R = (R1 x R2) / (R1 + R2) = (4 x 12) / (4 + 12) = 48 / 16 = 3 ohms. The result must be less than 4 ohms."
+    },
+    {
+      "id": "ei-013",
+      "lesson": "ei-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "In a series circuit with three resistors, which quantity is the same through every resistor?",
+      "options": [
+        "Current",
+        "Voltage",
+        "Resistance",
+        "Power"
+      ],
+      "answer": 0,
+      "explanation": "A series circuit has only one path, so the same current must pass through each resistor. Voltage and power differ if the resistances differ."
+    },
+    {
+      "id": "ei-014",
+      "lesson": "ei-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "In a parallel circuit, which quantity is the same across every branch?",
+      "options": [
+        "Current",
+        "Voltage",
+        "Power",
+        "Resistance"
+      ],
+      "answer": 1,
+      "explanation": "Parallel branches connect to the same two points, so each sees the same voltage. The current splits according to each branch's resistance."
+    },
+    {
+      "id": "ei-015",
+      "lesson": "ei-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "U.S. household electrical power is best described as which of the following?",
+      "options": [
+        "120 V direct current",
+        "12 V alternating current at 60 Hz",
+        "120 V alternating current at 60 Hz",
+        "240 V direct current"
+      ],
+      "answer": 2,
+      "explanation": "Wall outlets supply about 120 V alternating current that reverses 60 times per second. Batteries, not outlets, supply direct current."
+    },
+    {
+      "id": "ei-016",
+      "lesson": "ei-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A 120 V device uses 240 W. What current does it draw?",
+      "options": [
+        "0.5 A",
+        "120 A",
+        "240 A",
+        "2 A"
+      ],
+      "answer": 3,
+      "explanation": "From P = V x I, I = P / V = 240 / 120 = 2 A. A 240 W device on a 120 V line draws twice the current of a 120 W device."
+    },
+    {
+      "id": "ei-017",
+      "lesson": "ei-2",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "What do the colored bands on a resistor indicate?",
+      "options": [
+        "Its resistance and tolerance",
+        "Its voltage rating",
+        "Its power output",
+        "Its temperature limit"
+      ],
+      "answer": 0,
+      "explanation": "The bands encode the resistance digits, the multiplier and the tolerance. Two digits, a multiplier and an optional tolerance band are the standard reading."
+    },
+    {
+      "id": "ei-018",
+      "lesson": "ei-2",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "A capacitor stores energy in which form?",
+      "options": [
+        "A magnetic field",
+        "An electric field",
+        "A chemical reaction",
+        "A thermal mass"
+      ],
+      "answer": 1,
+      "explanation": "A capacitor holds charge on two plates separated by an insulator, storing energy in the electric field between them. Magnetic storage belongs to inductors."
+    },
+    {
+      "id": "ei-019",
+      "lesson": "ei-2",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Inductance is measured in which unit?",
+      "options": [
+        "Farad",
+        "Ohm",
+        "Henry",
+        "Tesla"
+      ],
+      "answer": 2,
+      "explanation": "Inductance is measured in henries. The farad measures capacitance, the ohm measures resistance and the tesla measures magnetic flux density."
+    },
+    {
+      "id": "ei-020",
+      "lesson": "ei-2",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "A diode allows current to flow in which way?",
+      "options": [
+        "In both directions",
+        "Only when heated",
+        "Only above 12 V",
+        "Only in one direction"
+      ],
+      "answer": 3,
+      "explanation": "A diode conducts from anode to cathode and blocks the reverse direction, which is what makes it useful as a rectifier and as protection against reversed polarity."
+    },
+    {
+      "id": "ei-021",
+      "lesson": "ei-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A transistor is most often used to do which job?",
+      "options": [
+        "Switch or amplify a signal",
+        "Store large amounts of charge",
+        "Convert AC to DC by itself",
+        "Measure resistance"
+      ],
+      "answer": 0,
+      "explanation": "A transistor uses a small control current to control a larger current, which makes it an amplifier or an electronic switch. Rectification is a diode's job."
+    },
+    {
+      "id": "ei-022",
+      "lesson": "ei-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "What operates the contacts inside a relay?",
+      "options": [
+        "A spring and a lever",
+        "An electromagnet coil",
+        "A bimetallic strip",
+        "A vacuum tube"
+      ],
+      "answer": 1,
+      "explanation": "Current through the relay coil creates a magnetic field that pulls the movable contact. That lets a small control current switch a much heavier circuit."
+    },
+    {
+      "id": "ei-023",
+      "lesson": "ei-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "The purpose of a fuse is to do which of the following?",
+      "options": [
+        "Raise circuit voltage",
+        "Convert AC to DC",
+        "Open the circuit when current is too high",
+        "Store energy for later use"
+      ],
+      "answer": 2,
+      "explanation": "The fuse element melts on excessive current, breaking the circuit before the wiring overheats. A circuit breaker does the same job and can be reset."
+    },
+    {
+      "id": "ei-024",
+      "lesson": "ei-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A transformer changes voltage only when its input is which of the following?",
+      "options": [
+        "Direct current",
+        "Pulsed direct current only",
+        "Grounded",
+        "Alternating current"
+      ],
+      "answer": 3,
+      "explanation": "A transformer transfers energy through a changing magnetic field. Alternating current produces that change; steady direct current does not, so no voltage is induced."
+    },
+    {
+      "id": "ei-025",
+      "lesson": "ei-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A battery converts which forms of energy?",
+      "options": [
+        "Chemical energy to electrical energy",
+        "Electrical energy to heat",
+        "Light to electricity",
+        "Mechanical energy to chemical energy"
+      ],
+      "answer": 0,
+      "explanation": "A battery uses a chemical reaction to push charge through a circuit, converting chemical energy into electrical energy. Recharging reverses the reaction."
+    },
+    {
+      "id": "ei-026",
+      "lesson": "ei-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A potentiometer is best described as which of the following?",
+      "options": [
+        "A fixed resistor",
+        "An adjustable resistor",
+        "A capacitor with two plates",
+        "A voltage source"
+      ],
+      "answer": 1,
+      "explanation": "A potentiometer has a wiper that moves along a resistive element, so its resistance can be varied. Volume and sensitivity controls are common uses."
+    },
+    {
+      "id": "ei-027",
+      "lesson": "ei-2",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Capacitance is measured in which unit?",
+      "options": [
+        "Henry",
+        "Watt",
+        "Farad",
+        "Coulomb per second"
+      ],
+      "answer": 2,
+      "explanation": "Capacitance is measured in farads. A coulomb per second is an ampere, a henry measures inductance and a watt measures power."
+    },
+    {
+      "id": "ei-028",
+      "lesson": "ei-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "In wire gauge sizing, a lower gauge number means which of the following?",
+      "options": [
+        "Thinner wire",
+        "Better insulation",
+        "A higher voltage rating",
+        "Thicker wire"
+      ],
+      "answer": 3,
+      "explanation": "Gauge numbers run opposite to size: 10 gauge is thicker than 18 gauge and carries more current. Insulation rating is a separate specification."
+    },
+    {
+      "id": "ei-029",
+      "lesson": "ei-2",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "A resistor is banded red, red, brown. What is its value?",
+      "options": [
+        "220 ohms",
+        "22 ohms",
+        "2200 ohms",
+        "22000 ohms"
+      ],
+      "answer": 0,
+      "explanation": "Red is 2 for both digit bands, giving 22. Brown multiplies by 10, so the value is 220 ohms."
+    },
+    {
+      "id": "ei-030",
+      "lesson": "ei-2",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "Two identical 1.5 V cells are connected in parallel. What does that connection produce?",
+      "options": [
+        "3.0 V with half the capacity",
+        "1.5 V with roughly twice the capacity",
+        "0 V",
+        "4.5 V with the same capacity"
+      ],
+      "answer": 1,
+      "explanation": "Parallel cells share the load, so voltage stays at 1.5 V while the available current and capacity roughly double. Series connection would add the voltages."
+    },
+    {
+      "id": "ei-031",
+      "lesson": "ei-3",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "To measure the voltage across a resistor, a voltmeter is connected in which way?",
+      "options": [
+        "In series with the resistor",
+        "Across the power source only",
+        "In parallel across the resistor",
+        "Between the frame and ground"
+      ],
+      "answer": 2,
+      "explanation": "A voltmeter compares the potential at two points, so its leads go across the part being measured. Connecting it in series would block the circuit."
+    },
+    {
+      "id": "ei-032",
+      "lesson": "ei-3",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "To measure current, an ammeter is connected in which way?",
+      "options": [
+        "In parallel with the load",
+        "Across the fuse",
+        "To earth ground",
+        "In series with the circuit"
+      ],
+      "answer": 3,
+      "explanation": "The current to be measured must pass through the meter, so the circuit is opened and the ammeter inserted in series. A parallel connection would bypass the load."
+    },
+    {
+      "id": "ei-033",
+      "lesson": "ei-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "With power removed, a good conductor shows a continuity reading of which value?",
+      "options": [
+        "Near zero ohms",
+        "Near infinite ohms",
+        "Exactly 120 ohms",
+        "Negative resistance"
+      ],
+      "answer": 0,
+      "explanation": "A complete path has very little resistance, so continuity reads close to zero. A reading near infinity means the circuit is open."
+    },
+    {
+      "id": "ei-034",
+      "lesson": "ei-3",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "A short circuit is which of the following?",
+      "options": [
+        "A break in a conductor",
+        "An unintended low-resistance path",
+        "A reversed battery",
+        "A loose fuse holder"
+      ],
+      "answer": 1,
+      "explanation": "A short bypasses the intended load with a low-resistance path, so current rises sharply and protection should trip. A break is an open circuit instead."
+    },
+    {
+      "id": "ei-035",
+      "lesson": "ei-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "What is the main safety purpose of grounding a metal chassis?",
+      "options": [
+        "Reduce radio noise only",
+        "Raise the circuit voltage",
+        "Give fault current a path that trips the breaker",
+        "Improve operating efficiency"
+      ],
+      "answer": 2,
+      "explanation": "A ground connection lets fault current flow back to the source and open the breaker, rather than leaving the case energized for the next person who touches it."
+    },
+    {
+      "id": "ei-036",
+      "lesson": "ei-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "What is the correct way to solder a wire joint?",
+      "options": [
+        "Melt solder on the iron tip and flick it onto the joint",
+        "Use a flame instead of an iron",
+        "Apply solder before heating the parts",
+        "Heat the joint, then feed solder into it"
+      ],
+      "answer": 3,
+      "explanation": "The joint itself must reach soldering temperature so the solder wets both parts. Solder melted on the tip alone gives a cold, unreliable joint."
+    },
+    {
+      "id": "ei-037",
+      "lesson": "ei-3",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Which of these materials is a good conductor?",
+      "options": [
+        "Copper",
+        "Rubber",
+        "Glass",
+        "Dry wood"
+      ],
+      "answer": 0,
+      "explanation": "Copper has many free electrons and conducts well, which is why it is used for wire. Rubber, glass and dry wood are insulators."
+    },
+    {
+      "id": "ei-038",
+      "lesson": "ei-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Before measuring resistance with an ohmmeter, you must do which of the following?",
+      "options": [
+        "Turn the circuit on",
+        "Make sure the circuit is unpowered",
+        "Set the meter to volts",
+        "Short the probes together"
+      ],
+      "answer": 1,
+      "explanation": "An ohmmeter supplies its own small test current, so any external voltage corrupts the reading and can damage the meter. Remove power first."
+    },
+    {
+      "id": "ei-039",
+      "lesson": "ei-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "On a schematic, a zigzag line represents which component?",
+      "options": [
+        "A capacitor",
+        "A diode",
+        "A resistor",
+        "A battery"
+      ],
+      "answer": 2,
+      "explanation": "The zigzag is the standard resistor symbol. Two parallel plates are a capacitor, a triangle against a bar is a diode and long and short parallel lines are a cell."
+    },
+    {
+      "id": "ei-040",
+      "lesson": "ei-3",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "Household outlets are wired in parallel mainly so that which of the following is true?",
+      "options": [
+        "Total resistance increases",
+        "One switch controls every outlet",
+        "Current is shared equally with the lights",
+        "Each outlet gets full voltage and works independently"
+      ],
+      "answer": 3,
+      "explanation": "Parallel wiring gives every outlet the full source voltage, and one device switching off does not break the path for the others."
+    },
+    {
+      "id": "ei-c-01",
+      "lesson": "ei-1",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "A 9 V battery is connected across a 3 ohm resistor. What current flows?",
+      "options": [
+        "3 A",
+        "27 A",
+        "0.33 A",
+        "6 A"
+      ],
+      "answer": 0,
+      "explanation": "I = V / R = 9 / 3 = 3 A. Dividing voltage by resistance gives the current the source can push through that load."
+    },
+    {
+      "id": "ei-c-02",
+      "lesson": "ei-1",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "A current of 2 A flows through a resistor of 8 ohms. What voltage is across it?",
+      "options": [
+        "4 V",
+        "16 V",
+        "10 V",
+        "0.25 V"
+      ],
+      "answer": 1,
+      "explanation": "V = I x R = 2 x 8 = 16 V. The 4 V option comes from dividing instead of multiplying."
+    },
+    {
+      "id": "ei-c-03",
+      "lesson": "ei-1",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "A 4 ohm resistor and a 6 ohm resistor are connected in series. What is the total resistance?",
+      "options": [
+        "2.4 ohms",
+        "24 ohms",
+        "10 ohms",
+        "1.5 ohms"
+      ],
+      "answer": 2,
+      "explanation": "Series resistance adds: 4 + 6 = 10 ohms. The 2.4 ohm option is the parallel result, which is a different circuit."
+    },
+    {
+      "id": "ei-c-04",
+      "lesson": "ei-1",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "Two 8 ohm resistors are connected in parallel. What is the total resistance?",
+      "options": [
+        "16 ohms",
+        "8 ohms",
+        "2 ohms",
+        "4 ohms"
+      ],
+      "answer": 3,
+      "explanation": "Two equal resistors in parallel give half of one value, so 8 / 2 = 4 ohms. Total parallel resistance is always below the smallest branch."
+    },
+    {
+      "id": "ei-c-05",
+      "lesson": "ei-2",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "Capacitance is measured in which unit?",
+      "options": [
+        "Farads",
+        "Henries",
+        "Ohms",
+        "Watts"
+      ],
+      "answer": 0,
+      "explanation": "A capacitor's value is given in farads. Henries measure inductance, ohms measure resistance and watts measure power."
+    },
+    {
+      "id": "ei-c-06",
+      "lesson": "ei-2",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "The key property of a diode is that it does which of the following?",
+      "options": [
+        "Stores charge",
+        "Conducts in one direction",
+        "Measures current",
+        "Changes AC frequency"
+      ],
+      "answer": 1,
+      "explanation": "A diode conducts from anode to cathode and blocks reverse current, which is why it can rectify alternating current and protect against reversed polarity."
+    },
+    {
+      "id": "ei-c-07",
+      "lesson": "ei-2",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "A transformer cannot change the voltage of a steady DC input because of which reason?",
+      "options": [
+        "DC voltage is too low",
+        "The core would melt",
+        "A steady current produces no changing magnetic field",
+        "DC is always grounded"
+      ],
+      "answer": 2,
+      "explanation": "Transformer action depends on a changing magnetic field inducing voltage in the second coil. A steady direct current gives a steady field, so nothing is induced."
+    },
+    {
+      "id": "ei-c-08",
+      "lesson": "ei-2",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "A relay lets a small current do which of the following?",
+      "options": [
+        "Directly power a large motor",
+        "Convert AC to DC",
+        "Store mechanical energy",
+        "Control a separate, heavier circuit"
+      ],
+      "answer": 3,
+      "explanation": "The small current energizes the relay coil, which closes contacts in another circuit. That separation is why relays are used to switch heavy loads from light control wiring."
+    },
+    {
+      "id": "ei-c-09",
+      "lesson": "ei-3",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "A voltmeter is connected in which way?",
+      "options": [
+        "In parallel across the part being measured",
+        "In series with the load",
+        "Between two grounds",
+        "Through the fuse"
+      ],
+      "answer": 0,
+      "explanation": "A voltmeter measures the difference in potential between two points, so its leads go across the component. In series it would interrupt the circuit."
+    },
+    {
+      "id": "ei-c-10",
+      "lesson": "ei-3",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "Which of these conditions is a short circuit?",
+      "options": [
+        "A broken wire end",
+        "A conductor touching the frame and bypassing the load",
+        "A fuse with the correct rating",
+        "A switch left open"
+      ],
+      "answer": 1,
+      "explanation": "A short is an unintended low-resistance path around the load, which causes high current and blown protection. A broken wire or open switch is an open circuit."
+    },
+    {
+      "id": "ei-c-11",
+      "lesson": "ei-3",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "Which of these materials is an insulator?",
+      "options": [
+        "Aluminum",
+        "Copper",
+        "Rubber",
+        "Steel"
+      ],
+      "answer": 2,
+      "explanation": "Rubber has almost no free electrons, so it resists current flow and is used to insulate conductors. Aluminum, copper and steel all conduct."
+    },
+    {
+      "id": "ei-c-12",
+      "lesson": "ei-3",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "A 12 A load on a 15 A circuit keeps tripping the breaker. What is the most likely cause?",
+      "options": [
+        "The breaker is too large",
+        "The supply voltage is too low",
+        "The wire gauge is too heavy",
+        "An overload or a fault in the circuit"
+      ],
+      "answer": 3,
+      "explanation": "A breaker trips because current exceeds its rating, either from an overload or a fault such as a short. Increasing the breaker size would remove the protection the circuit needs."
+    }
+  ]
+}

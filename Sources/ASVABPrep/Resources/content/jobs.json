@@ -1,0 +1,1415 @@
+{
+  "asOf": "2026-12-04",
+  "note": "Each service publishes its own minimums and changes them with recruiting conditions. A qualifying score is a floor, not an offer: medical, security, citizenship, prior-service and vacancy rules also decide. Confirm with a recruiter.",
+  "jobs": [
+    {
+      "id": "army-13b",
+      "branch": "army",
+      "title": "Cannon Crewmember",
+      "code": "13B",
+      "category": "Field Artillery",
+      "requirementText": "GT 87 or higher",
+      "requirements": [
+        {
+          "composite": "GT",
+          "minimum": 87
+        }
+      ],
+      "sourceURL": "https://asvabscores.org/army-jobs/13b/",
+      "note": null
+    },
+    {
+      "id": "army-13f",
+      "branch": "army",
+      "title": "Joint Fire Support Specialist",
+      "code": "13F",
+      "category": "Field Artillery",
+      "requirementText": "GT 87 or higher",
+      "requirements": [
+        {
+          "composite": "GT",
+          "minimum": 87
+        }
+      ],
+      "sourceURL": "https://asvabscores.org/army-jobs/13f/",
+      "note": null
+    },
+    {
+      "id": "army-13j",
+      "branch": "army",
+      "title": "Fire Control Specialist",
+      "code": "13J",
+      "category": "Field Artillery",
+      "requirementText": "GT 87 or higher",
+      "requirements": [
+        {
+          "composite": "GT",
+          "minimum": 87
+        }
+      ],
+      "sourceURL": "https://asvabscores.org/army-jobs/13j/",
+      "note": null
+    },
+    {
+      "id": "army-13m",
+      "branch": "army",
+      "title": "MLRS/HIMARS Crewmember",
+      "code": "13M",
+      "category": "Field Artillery",
+      "requirementText": "GT 87 or higher",
+      "requirements": [
+        {
+          "composite": "GT",
+          "minimum": 87
+        }
+      ],
+      "sourceURL": "https://asvabscores.org/army-jobs/13m/",
+      "note": null
+    },
+    {
+      "id": "army-13r",
+      "branch": "army",
+      "title": "Field Artillery Firefinder Radar Operator",
+      "code": "13R",
+      "category": "Field Artillery",
+      "requirementText": "GT 87 or higher",
+      "requirements": [
+        {
+          "composite": "GT",
+          "minimum": 87
+        }
+      ],
+      "sourceURL": "https://asvabscores.org/army-jobs/13r/",
+      "note": null
+    },
+    {
+      "id": "army-37f",
+      "branch": "army",
+      "title": "Psychological Operations Specialist",
+      "code": "37F",
+      "category": "Special Operations",
+      "requirementText": "GT 105 or higher",
+      "requirements": [
+        {
+          "composite": "GT",
+          "minimum": 105
+        }
+      ],
+      "sourceURL": "https://asvabscores.org/army-jobs/37f/",
+      "note": null
+    },
+    {
+      "id": "army-46s",
+      "branch": "army",
+      "title": "Public Affairs Specialist",
+      "code": "46S",
+      "category": "Media and Public Affairs",
+      "requirementText": "GT 105 or higher",
+      "requirements": [
+        {
+          "composite": "GT",
+          "minimum": 105
+        }
+      ],
+      "sourceURL": "https://asvabscores.org/army-jobs/46s/",
+      "note": null
+    },
+    {
+      "id": "army-38b",
+      "branch": "army",
+      "title": "Civil Affairs Specialist",
+      "code": "38B",
+      "category": "Special Operations",
+      "requirementText": "GT 107 or higher",
+      "requirements": [
+        {
+          "composite": "GT",
+          "minimum": 107
+        }
+      ],
+      "sourceURL": "https://asvabscores.org/army-jobs/38b/",
+      "note": null
+    },
+    {
+      "id": "army-42t",
+      "branch": "army",
+      "title": "Talent Acquisition Specialist",
+      "code": "42T",
+      "category": "Recruiting",
+      "requirementText": "GT 110 or higher",
+      "requirements": [
+        {
+          "composite": "GT",
+          "minimum": 110
+        }
+      ],
+      "sourceURL": "https://asvabscores.org/army-jobs/42t/",
+      "note": null
+    },
+    {
+      "id": "navy-cs",
+      "branch": "navy",
+      "title": "Culinary Specialist",
+      "code": "CS",
+      "category": "Admin and Support",
+      "requirementText": "VE + AR 76 or higher",
+      "requirements": [
+        {
+          "composite": "GT",
+          "minimum": 76
+        }
+      ],
+      "sourceURL": "https://asvabtutor.com/blog/navy-asvab-scores",
+      "note": null
+    },
+    {
+      "id": "navy-az",
+      "branch": "navy",
+      "title": "Aviation Maintenance Administrationman",
+      "code": "AZ",
+      "category": "Aviation",
+      "requirementText": "VE + AR 102 or higher",
+      "requirements": [
+        {
+          "composite": "GT",
+          "minimum": 102
+        }
+      ],
+      "sourceURL": "https://test-ninjas.com/navy-jobs-by-asvab-score",
+      "note": null
+    },
+    {
+      "id": "navy-yn",
+      "branch": "navy",
+      "title": "Yeoman",
+      "code": "YN",
+      "category": "Admin and Support",
+      "requirementText": "VE + MK 99 or higher",
+      "requirements": [
+        {
+          "composite": "ADM",
+          "minimum": 99
+        }
+      ],
+      "sourceURL": "https://www.mynavyhr.navy.mil/Portals/55/Career/CareerCounseling/CWAY/1%20OCT%202026%201306%20618%20RATING%20LIST%20w%20CWAY%20and%20CNRC%20%20ECM.pdf",
+      "note": "An alternate score path is also accepted; ask a recruiter about it."
+    },
+    {
+      "id": "navy-ps",
+      "branch": "navy",
+      "title": "Personnel Specialist",
+      "code": "PS",
+      "category": "Admin and Support",
+      "requirementText": "VE + MK 103 or higher",
+      "requirements": [
+        {
+          "composite": "ADM",
+          "minimum": 103
+        }
+      ],
+      "sourceURL": "https://www.mynavyhr.navy.mil/Portals/55/Career/CareerCounseling/CWAY/1%20OCT%202026%201306%20618%20RATING%20LIST%20w%20CWAY%20and%20CNRC%20%20ECM.pdf",
+      "note": "An alternate score path is also accepted; ask a recruiter about it."
+    },
+    {
+      "id": "navy-rp",
+      "branch": "navy",
+      "title": "Religious Program Specialist",
+      "code": "RP",
+      "category": "Admin and Support",
+      "requirementText": "VE + MK 105 or higher",
+      "requirements": [
+        {
+          "composite": "ADM",
+          "minimum": 105
+        }
+      ],
+      "sourceURL": "https://www.mynavyhr.navy.mil/Portals/55/Career/CareerCounseling/CWAY/1%20OCT%202026%201306%20618%20RATING%20LIST%20w%20CWAY%20and%20CNRC%20%20ECM.pdf",
+      "note": "A chaplain interview and screening are also required."
+    },
+    {
+      "id": "navy-ac",
+      "branch": "navy",
+      "title": "Air Traffic Controller",
+      "code": "AC",
+      "category": "Aviation",
+      "requirementText": "VE + AR + MK + MC 220 or higher",
+      "requirements": [
+        {
+          "composite": "NUC",
+          "minimum": 220
+        }
+      ],
+      "sourceURL": "https://asvabtutor.com/blog/navy-asvab-scores",
+      "note": "An alternate PC + AR + MK path also qualifies."
+    },
+    {
+      "id": "navy-at",
+      "branch": "navy",
+      "title": "Aviation Electronics Technician",
+      "code": "AT",
+      "category": "Aviation",
+      "requirementText": "VE + AR + MK + MC 217 or higher",
+      "requirements": [
+        {
+          "composite": "NUC",
+          "minimum": 217
+        }
+      ],
+      "sourceURL": "https://asvabtutor.com/blog/navy-asvab-scores",
+      "note": "An alternate VE + AR + MK + AO path also qualifies."
+    },
+    {
+      "id": "navy-ae",
+      "branch": "navy",
+      "title": "Aviation Electronics Mate",
+      "code": "AE",
+      "category": "Aviation",
+      "requirementText": "AR + MK + EI + GS 210 or higher",
+      "requirements": [
+        {
+          "composite": "EL",
+          "minimum": 210
+        }
+      ],
+      "sourceURL": "https://asvabtutor.com/blog/navy-asvab-scores",
+      "note": "An alternate VE + AR + MK + MC path also qualifies."
+    },
+    {
+      "id": "navy-ce",
+      "branch": "navy",
+      "title": "Construction Electrician",
+      "code": "CE",
+      "category": "Construction",
+      "requirementText": "AR + MK + EI + GS 201 or higher",
+      "requirements": [
+        {
+          "composite": "EL",
+          "minimum": 201
+        }
+      ],
+      "sourceURL": "https://asvabtutor.com/blog/navy-asvab-scores",
+      "note": null
+    },
+    {
+      "id": "navy-ea",
+      "branch": "navy",
+      "title": "Engineering Aid",
+      "code": "EA",
+      "category": "Construction",
+      "requirementText": "AR + 2MK + GS 207 or higher",
+      "requirements": [
+        {
+          "composite": "BEE",
+          "minimum": 207
+        }
+      ],
+      "sourceURL": "https://asvabtutor.com/blog/navy-asvab-scores",
+      "note": null
+    },
+    {
+      "id": "navy-eo",
+      "branch": "navy",
+      "title": "Equipment Operator",
+      "code": "EO",
+      "category": "Construction",
+      "requirementText": "AR + MC + AS 145 or higher",
+      "requirements": [
+        {
+          "composite": "MEC",
+          "minimum": 145
+        }
+      ],
+      "sourceURL": "https://asvabtutor.com/blog/navy-asvab-scores",
+      "note": null
+    },
+    {
+      "id": "navy-cm",
+      "branch": "navy",
+      "title": "Construction Mechanic",
+      "code": "CM",
+      "category": "Construction",
+      "requirementText": "AR + MC + AS 162 or higher",
+      "requirements": [
+        {
+          "composite": "MEC",
+          "minimum": 162
+        }
+      ],
+      "sourceURL": "https://asvabtutor.com/blog/navy-asvab-scores",
+      "note": null
+    },
+    {
+      "id": "navy-em",
+      "branch": "navy",
+      "title": "Electrician's Mate",
+      "code": "EM",
+      "category": "Engineering",
+      "requirementText": "AR + MK + EI + GS 210 or higher",
+      "requirements": [
+        {
+          "composite": "EL",
+          "minimum": 210
+        }
+      ],
+      "sourceURL": "https://asvabtutor.com/blog/navy-asvab-scores",
+      "note": "An alternate VE + AR + MK + MC path also qualifies."
+    },
+    {
+      "id": "navy-dc",
+      "branch": "navy",
+      "title": "Damage Controlman",
+      "code": "DC",
+      "category": "Engineering",
+      "requirementText": "VE + AR + MK + MC 193 or higher",
+      "requirements": [
+        {
+          "composite": "NUC",
+          "minimum": 193
+        }
+      ],
+      "sourceURL": "https://asvabtutor.com/blog/navy-asvab-scores",
+      "note": "An alternate VE + AR + MK + AS path also qualifies."
+    },
+    {
+      "id": "navy-en",
+      "branch": "navy",
+      "title": "Engineman",
+      "code": "EN",
+      "category": "Engineering",
+      "requirementText": "VE + AR + MK + AO 193 or higher",
+      "requirements": [
+        {
+          "composite": "OPS",
+          "minimum": 193
+        }
+      ],
+      "sourceURL": "https://asvabtutor.com/blog/navy-asvab-scores",
+      "note": "An alternate VE + AR + MK + AS path also qualifies."
+    },
+    {
+      "id": "airforce-3p0x1",
+      "branch": "airForce",
+      "title": "Security Forces",
+      "code": "3P0X1",
+      "category": "Security",
+      "requirementText": "General (G) 33 or higher",
+      "requirements": [
+        {
+          "composite": "G",
+          "minimum": 33
+        }
+      ],
+      "sourceURL": "https://asvabdrill.com/posts/air-force-jobs-asvab-scores",
+      "note": null
+    },
+    {
+      "id": "airforce-3e7x1",
+      "branch": "airForce",
+      "title": "Fire Protection",
+      "code": "3E7X1",
+      "category": "Emergency Services",
+      "requirementText": "General (G) 38 or higher",
+      "requirements": [
+        {
+          "composite": "G",
+          "minimum": 38
+        }
+      ],
+      "sourceURL": "https://asvabdrill.com/posts/air-force-jobs-asvab-scores",
+      "note": null
+    },
+    {
+      "id": "airforce-2t1x1",
+      "branch": "airForce",
+      "title": "Vehicle Operations",
+      "code": "2T1X1",
+      "category": "Logistics",
+      "requirementText": "Mechanical (M) 40 or higher",
+      "requirements": [
+        {
+          "composite": "M",
+          "minimum": 40
+        }
+      ],
+      "sourceURL": "https://asvabdrill.com/posts/air-force-jobs-asvab-scores",
+      "note": null
+    },
+    {
+      "id": "airforce-2a7x2",
+      "branch": "airForce",
+      "title": "Nondestructive Inspection",
+      "code": "2A7X2",
+      "category": "Aircraft Maintenance",
+      "requirementText": "Mechanical (M) 42 or higher",
+      "requirements": [
+        {
+          "composite": "M",
+          "minimum": 42
+        }
+      ],
+      "sourceURL": "https://test-ninjas.com/air-force-jobs-by-asvab-score",
+      "note": null
+    },
+    {
+      "id": "airforce-3e0x1",
+      "branch": "airForce",
+      "title": "Electrical Systems",
+      "code": "3E0X1",
+      "category": "Electrical",
+      "requirementText": "Mechanical (M) 43 and Electronics (E) 45",
+      "requirements": [
+        {
+          "composite": "M",
+          "minimum": 43
+        },
+        {
+          "composite": "E",
+          "minimum": 45
+        }
+      ],
+      "sourceURL": "https://test-ninjas.com/air-force-jobs-by-asvab-score",
+      "note": "Both minimums apply."
+    },
+    {
+      "id": "airforce-3f5x1",
+      "branch": "airForce",
+      "title": "Administration",
+      "code": "3F5X1",
+      "category": "Administration",
+      "requirementText": "Administrative (A) 47 or higher",
+      "requirements": [
+        {
+          "composite": "A",
+          "minimum": 47
+        }
+      ],
+      "sourceURL": "https://asvabdrill.com/posts/air-force-jobs-asvab-scores",
+      "note": null
+    },
+    {
+      "id": "airforce-2a5x1",
+      "branch": "airForce",
+      "title": "Airlift/Special Mission Aircraft Maintenance",
+      "code": "2A5X1",
+      "category": "Aircraft Maintenance",
+      "requirementText": "Mechanical (M) 47 or higher",
+      "requirements": [
+        {
+          "composite": "M",
+          "minimum": 47
+        }
+      ],
+      "sourceURL": "https://test-ninjas.com/air-force-jobs-by-asvab-score",
+      "note": null
+    },
+    {
+      "id": "airforce-2a3x3",
+      "branch": "airForce",
+      "title": "Tactical Aircraft Maintenance",
+      "code": "2A3X3",
+      "category": "Aircraft Maintenance",
+      "requirementText": "Mechanical (M) 47 or higher",
+      "requirements": [
+        {
+          "composite": "M",
+          "minimum": 47
+        }
+      ],
+      "sourceURL": "https://asvabdrill.com/posts/air-force-jobs-asvab-scores",
+      "note": null
+    },
+    {
+      "id": "airforce-2a6x2",
+      "branch": "airForce",
+      "title": "Aerospace Ground Equipment",
+      "code": "2A6X2",
+      "category": "Aircraft Maintenance",
+      "requirementText": "Mechanical (M) 47 and Electronics (E) 46",
+      "requirements": [
+        {
+          "composite": "M",
+          "minimum": 47
+        },
+        {
+          "composite": "E",
+          "minimum": 46
+        }
+      ],
+      "sourceURL": "https://learningforadults.com/asvab-scores-for-air-force-jobs/",
+      "note": "Both minimums apply."
+    },
+    {
+      "id": "airforce-4n031",
+      "branch": "airForce",
+      "title": "Aerospace Medical Service",
+      "code": "4N031",
+      "category": "Medical",
+      "requirementText": "General (G) 50 or higher",
+      "requirements": [
+        {
+          "composite": "G",
+          "minimum": 50
+        }
+      ],
+      "sourceURL": "https://learningforadults.com/asvab-scores-for-air-force-jobs/",
+      "note": null
+    },
+    {
+      "id": "airforce-1h0x1",
+      "branch": "airForce",
+      "title": "Aerospace Physiology Technician",
+      "code": "1H0X1",
+      "category": "Medical",
+      "requirementText": "General (G) 50 or higher",
+      "requirements": [
+        {
+          "composite": "G",
+          "minimum": 50
+        }
+      ],
+      "sourceURL": "https://learningforadults.com/asvab-scores-for-air-force-jobs/",
+      "note": null
+    },
+    {
+      "id": "airforce-1c1x1",
+      "branch": "airForce",
+      "title": "Air Traffic Control Specialist",
+      "code": "1C1X1",
+      "category": "Operations",
+      "requirementText": "General (G) 55 or higher",
+      "requirements": [
+        {
+          "composite": "G",
+          "minimum": 55
+        }
+      ],
+      "sourceURL": "https://learningforadults.com/asvab-scores-for-air-force-jobs/",
+      "note": null
+    },
+    {
+      "id": "airforce-2a6x1",
+      "branch": "airForce",
+      "title": "Aerospace Propulsion",
+      "code": "2A6X1",
+      "category": "Aircraft Maintenance",
+      "requirementText": "Mechanical (M) 56 or higher",
+      "requirements": [
+        {
+          "composite": "M",
+          "minimum": 56
+        }
+      ],
+      "sourceURL": "https://learningforadults.com/asvab-scores-for-air-force-jobs/",
+      "note": null
+    },
+    {
+      "id": "airforce-2a3x4",
+      "branch": "airForce",
+      "title": "Fighter Aircraft Integrated Avionics",
+      "code": "2A3X4",
+      "category": "Avionics",
+      "requirementText": "Electronics (E) 70 or higher",
+      "requirements": [
+        {
+          "composite": "E",
+          "minimum": 70
+        }
+      ],
+      "sourceURL": "https://test-ninjas.com/air-force-jobs-by-asvab-score",
+      "note": null
+    },
+    {
+      "id": "airforce-2a6x6",
+      "branch": "airForce",
+      "title": "Aircraft Electrical Systems",
+      "code": "2A6X6",
+      "category": "Avionics",
+      "requirementText": "Mechanical (M) 41 and Electronics (E) 61",
+      "requirements": [
+        {
+          "composite": "M",
+          "minimum": 41
+        },
+        {
+          "composite": "E",
+          "minimum": 61
+        }
+      ],
+      "sourceURL": "https://test-ninjas.com/air-force-jobs-by-asvab-score",
+      "note": "Both minimums apply."
+    },
+    {
+      "id": "airforce-2w2x1",
+      "branch": "airForce",
+      "title": "Nuclear Weapons",
+      "code": "2W2X1",
+      "category": "Munitions",
+      "requirementText": "Mechanical (M) 60 or higher",
+      "requirements": [
+        {
+          "composite": "M",
+          "minimum": 60
+        }
+      ],
+      "sourceURL": "https://test-ninjas.com/air-force-jobs-by-asvab-score",
+      "note": null
+    },
+    {
+      "id": "airforce-4a2x1",
+      "branch": "airForce",
+      "title": "Biomedical Equipment Specialist",
+      "code": "4A2X1",
+      "category": "Medical",
+      "requirementText": "Mechanical (M) 60 and Electronics (E) 70",
+      "requirements": [
+        {
+          "composite": "M",
+          "minimum": 60
+        },
+        {
+          "composite": "E",
+          "minimum": 70
+        }
+      ],
+      "sourceURL": "https://learningforadults.com/asvab-scores-for-air-force-jobs/",
+      "note": "Both minimums apply."
+    },
+    {
+      "id": "airforce-1n0x1",
+      "branch": "airForce",
+      "title": "All Source Intelligence Analyst",
+      "code": "1N0X1",
+      "category": "Intelligence",
+      "requirementText": "General (G) 64 or higher",
+      "requirements": [
+        {
+          "composite": "G",
+          "minimum": 64
+        }
+      ],
+      "sourceURL": "https://asvabdrill.com/posts/air-force-jobs-asvab-scores",
+      "note": null
+    },
+    {
+      "id": "airforce-1w0x1",
+      "branch": "airForce",
+      "title": "Weather",
+      "code": "1W0X1",
+      "category": "Operations",
+      "requirementText": "General (G) 66 and Electronics (E) 50",
+      "requirements": [
+        {
+          "composite": "G",
+          "minimum": 66
+        },
+        {
+          "composite": "E",
+          "minimum": 50
+        }
+      ],
+      "sourceURL": "https://asvabdrill.com/posts/air-force-jobs-asvab-scores",
+      "note": "Both minimums apply."
+    },
+    {
+      "id": "airforce-2p0x1",
+      "branch": "airForce",
+      "title": "Precision Measurement Equipment Laboratory",
+      "code": "2P0X1",
+      "category": "Technical",
+      "requirementText": "Electronics (E) 70 or higher",
+      "requirements": [
+        {
+          "composite": "E",
+          "minimum": 70
+        }
+      ],
+      "sourceURL": "https://asvabdrill.com/posts/air-force-jobs-asvab-scores",
+      "note": null
+    },
+    {
+      "id": "airforce-1d7x3",
+      "branch": "airForce",
+      "title": "Cable and Antenna Operations",
+      "code": "1D7X3",
+      "category": "Cyber and IT",
+      "requirementText": "Mechanical (M) 45 and Electronics (E) 60",
+      "requirements": [
+        {
+          "composite": "M",
+          "minimum": 45
+        },
+        {
+          "composite": "E",
+          "minimum": 60
+        }
+      ],
+      "sourceURL": "https://learningforadults.com/asvab-scores-for-air-force-jobs/",
+      "note": "Both minimums apply."
+    },
+    {
+      "id": "airforce-6c0x1",
+      "branch": "airForce",
+      "title": "Contracting Specialist",
+      "code": "6C0X1",
+      "category": "Administration",
+      "requirementText": "General (G) 72 or higher",
+      "requirements": [
+        {
+          "composite": "G",
+          "minimum": 72
+        }
+      ],
+      "sourceURL": "https://learningforadults.com/asvab-scores-for-air-force-jobs/",
+      "note": null
+    },
+    {
+      "id": "marines-0241",
+      "branch": "marines",
+      "title": "Imagery Analysis Specialist",
+      "code": "0241",
+      "category": "Intelligence",
+      "requirementText": "GT 110 or higher",
+      "requirements": [
+        {
+          "composite": "GT",
+          "minimum": 110
+        }
+      ],
+      "sourceURL": "https://asvabtutor.com/blog/marine-asvab-scores",
+      "note": "Security clearance eligibility also required."
+    },
+    {
+      "id": "marines-0411",
+      "branch": "marines",
+      "title": "Maintenance Management Analyst",
+      "code": "0411",
+      "category": "Logistics",
+      "requirementText": "GT 95 or higher",
+      "requirements": [
+        {
+          "composite": "GT",
+          "minimum": 95
+        }
+      ],
+      "sourceURL": "https://asvabtutor.com/blog/marine-asvab-scores",
+      "note": null
+    },
+    {
+      "id": "marines-0431",
+      "branch": "marines",
+      "title": "Logistics/Embarkation Specialist",
+      "code": "0431",
+      "category": "Logistics",
+      "requirementText": "GT 90 or higher",
+      "requirements": [
+        {
+          "composite": "GT",
+          "minimum": 90
+        }
+      ],
+      "sourceURL": "https://asvabtutor.com/blog/marine-asvab-scores",
+      "note": null
+    },
+    {
+      "id": "marines-0441",
+      "branch": "marines",
+      "title": "Logistics Specialist",
+      "code": "0441",
+      "category": "Logistics",
+      "requirementText": "GT 100 or higher",
+      "requirements": [
+        {
+          "composite": "GT",
+          "minimum": 100
+        }
+      ],
+      "sourceURL": "https://asvabtutor.com/blog/marine-asvab-scores",
+      "note": null
+    },
+    {
+      "id": "marines-0681",
+      "branch": "marines",
+      "title": "Information Security Technician",
+      "code": "0681",
+      "category": "Cyber and IT",
+      "requirementText": "GT 100 or higher",
+      "requirements": [
+        {
+          "composite": "GT",
+          "minimum": 100
+        }
+      ],
+      "sourceURL": "https://asvabtutor.com/blog/marine-asvab-scores",
+      "note": null
+    },
+    {
+      "id": "marines-0842",
+      "branch": "marines",
+      "title": "Field Artillery Radar Operator",
+      "code": "0842",
+      "category": "Field Artillery",
+      "requirementText": "GT 105 or higher",
+      "requirements": [
+        {
+          "composite": "GT",
+          "minimum": 105
+        }
+      ],
+      "sourceURL": "https://asvabtutor.com/blog/marine-asvab-scores",
+      "note": null
+    },
+    {
+      "id": "marines-1141",
+      "branch": "marines",
+      "title": "Electrician",
+      "code": "1141",
+      "category": "Engineering",
+      "requirementText": "EL 90 or higher",
+      "requirements": [
+        {
+          "composite": "EL",
+          "minimum": 90
+        }
+      ],
+      "sourceURL": "https://asvabtutor.com/blog/marine-asvab-scores",
+      "note": null
+    },
+    {
+      "id": "marines-1345",
+      "branch": "marines",
+      "title": "Engineer Equipment Operator",
+      "code": "1345",
+      "category": "Engineering",
+      "requirementText": "MM 95 or higher",
+      "requirements": [
+        {
+          "composite": "MM",
+          "minimum": 95
+        }
+      ],
+      "sourceURL": "https://asvabtutor.com/blog/marine-asvab-scores",
+      "note": null
+    },
+    {
+      "id": "marines-1371",
+      "branch": "marines",
+      "title": "Combat Engineer",
+      "code": "1371",
+      "category": "Engineering",
+      "requirementText": "MM 95 or higher",
+      "requirements": [
+        {
+          "composite": "MM",
+          "minimum": 95
+        }
+      ],
+      "sourceURL": "https://asvabtutor.com/blog/marine-asvab-scores",
+      "note": null
+    },
+    {
+      "id": "marines-1812",
+      "branch": "marines",
+      "title": "Armor Marine",
+      "code": "1812",
+      "category": "Armor",
+      "requirementText": "GT 90 or higher",
+      "requirements": [
+        {
+          "composite": "GT",
+          "minimum": 90
+        }
+      ],
+      "sourceURL": "https://asvabtutor.com/blog/marine-asvab-scores",
+      "note": null
+    },
+    {
+      "id": "marines-2111",
+      "branch": "marines",
+      "title": "Small Arms Repairer/Technician",
+      "code": "2111",
+      "category": "Ordnance",
+      "requirementText": "MM 100 or higher",
+      "requirements": [
+        {
+          "composite": "MM",
+          "minimum": 100
+        }
+      ],
+      "sourceURL": "https://asvabtutor.com/blog/marine-asvab-scores",
+      "note": null
+    },
+    {
+      "id": "marines-2336",
+      "branch": "marines",
+      "title": "Explosive Ordnance Disposal",
+      "code": "2336",
+      "category": "Ordnance",
+      "requirementText": "GT 110 or higher",
+      "requirements": [
+        {
+          "composite": "GT",
+          "minimum": 110
+        }
+      ],
+      "sourceURL": "https://asvabtutor.com/blog/marine-asvab-scores",
+      "note": "Volunteer and physical screening required."
+    },
+    {
+      "id": "marines-2831",
+      "branch": "marines",
+      "title": "Digital Wideband Systems Maintainer",
+      "code": "2831",
+      "category": "Communications",
+      "requirementText": "EL 110 or higher",
+      "requirements": [
+        {
+          "composite": "EL",
+          "minimum": 110
+        }
+      ],
+      "sourceURL": "https://asvabtutor.com/blog/marine-asvab-scores",
+      "note": null
+    },
+    {
+      "id": "marines-3152",
+      "branch": "marines",
+      "title": "Distribution Specialist",
+      "code": "3152",
+      "category": "Logistics",
+      "requirementText": "GT 85 or higher",
+      "requirements": [
+        {
+          "composite": "GT",
+          "minimum": 85
+        }
+      ],
+      "sourceURL": "https://asvabtutor.com/blog/marine-asvab-scores",
+      "note": null
+    },
+    {
+      "id": "marines-3432",
+      "branch": "marines",
+      "title": "Finance Technician",
+      "code": "3432",
+      "category": "Administration",
+      "requirementText": "CL 100 or higher",
+      "requirements": [
+        {
+          "composite": "CL",
+          "minimum": 100
+        }
+      ],
+      "sourceURL": "https://asvabtutor.com/blog/marine-asvab-scores",
+      "note": null
+    },
+    {
+      "id": "marines-5811",
+      "branch": "marines",
+      "title": "Military Police",
+      "code": "5811",
+      "category": "Law Enforcement",
+      "requirementText": "GT 95 or higher",
+      "requirements": [
+        {
+          "composite": "GT",
+          "minimum": 95
+        }
+      ],
+      "sourceURL": "https://asvabtutor.com/blog/marine-asvab-scores",
+      "note": null
+    },
+    {
+      "id": "marines-6048",
+      "branch": "marines",
+      "title": "Flight Equipment Technician",
+      "code": "6048",
+      "category": "Aviation",
+      "requirementText": "MM 105 or higher",
+      "requirements": [
+        {
+          "composite": "MM",
+          "minimum": 105
+        }
+      ],
+      "sourceURL": "https://asvabtutor.com/blog/marine-asvab-scores",
+      "note": null
+    },
+    {
+      "id": "marines-6492",
+      "branch": "marines",
+      "title": "Aviation Precision Measurement Equipment",
+      "code": "6492",
+      "category": "Avionics",
+      "requirementText": "EL 110 or higher",
+      "requirements": [
+        {
+          "composite": "EL",
+          "minimum": 110
+        }
+      ],
+      "sourceURL": "https://asvabtutor.com/blog/marine-asvab-scores",
+      "note": null
+    },
+    {
+      "id": "marines-7212",
+      "branch": "marines",
+      "title": "Low Altitude Air Defense",
+      "code": "7212",
+      "category": "Air Defense",
+      "requirementText": "GT 90 or higher",
+      "requirements": [
+        {
+          "composite": "GT",
+          "minimum": 90
+        }
+      ],
+      "sourceURL": "https://asvabtutor.com/blog/marine-asvab-scores",
+      "note": null
+    },
+    {
+      "id": "marines-7314",
+      "branch": "marines",
+      "title": "Sensor Operator",
+      "code": "7314",
+      "category": "Aviation",
+      "requirementText": "GT 110 or higher",
+      "requirements": [
+        {
+          "composite": "GT",
+          "minimum": 110
+        }
+      ],
+      "sourceURL": "https://asvabtutor.com/blog/marine-asvab-scores",
+      "note": null
+    },
+    {
+      "id": "marines-0311",
+      "branch": "marines",
+      "title": "Rifleman",
+      "code": "0311",
+      "category": "Infantry",
+      "requirementText": "CL 90 or GT 90 (either one)",
+      "requirements": [],
+      "sourceURL": "https://asvabtutor.com/blog/marine-asvab-scores",
+      "note": "The published rule accepts either composite, so this app shows it as unverified rather than guessing."
+    },
+    {
+      "id": "coastguard-bm",
+      "branch": "coastGuard",
+      "title": "Boatswain's Mate",
+      "code": "BM",
+      "category": "Deck and Operations",
+      "requirementText": "VE + AR 90 or higher (shown as BM/ME)",
+      "requirements": [
+        {
+          "composite": "BM/ME",
+          "minimum": 90
+        }
+      ],
+      "sourceURL": "https://www.missionasvab.org/coast-guard-asvab-scores.html",
+      "note": "Normal color vision and normal hearing also required."
+    },
+    {
+      "id": "coastguard-me",
+      "branch": "coastGuard",
+      "title": "Maritime Enforcement Specialist",
+      "code": "ME",
+      "category": "Law Enforcement",
+      "requirementText": "VE + AR 90 or higher",
+      "requirements": [
+        {
+          "composite": "BM/ME",
+          "minimum": 90
+        }
+      ],
+      "sourceURL": "https://www.missionasvab.org/coast-guard-asvab-scores.html",
+      "note": "Secret clearance eligibility and normal color vision required."
+    },
+    {
+      "id": "coastguard-ps",
+      "branch": "coastGuard",
+      "title": "Port Securityman",
+      "code": "PS",
+      "category": "Law Enforcement",
+      "requirementText": "VE + AR 90 or higher",
+      "requirements": [
+        {
+          "composite": "BM/ME",
+          "minimum": 90
+        }
+      ],
+      "sourceURL": "https://www.missionasvab.org/coast-guard-asvab-scores.html",
+      "note": "Reserve only."
+    },
+    {
+      "id": "coastguard-cs",
+      "branch": "coastGuard",
+      "title": "Culinary Specialist",
+      "code": "CS",
+      "category": "Admin and Support",
+      "requirementText": "VE + AR 95 or higher",
+      "requirements": [
+        {
+          "composite": "BM/ME",
+          "minimum": 95
+        }
+      ],
+      "sourceURL": "https://www.missionasvab.org/coast-guard-asvab-scores.html",
+      "note": null
+    },
+    {
+      "id": "coastguard-yn",
+      "branch": "coastGuard",
+      "title": "Yeoman",
+      "code": "YN",
+      "category": "Admin and Support",
+      "requirementText": "VE + AR 95 or higher",
+      "requirements": [
+        {
+          "composite": "BM/ME",
+          "minimum": 95
+        }
+      ],
+      "sourceURL": "https://www.missionasvab.org/coast-guard-asvab-scores.html",
+      "note": null
+    },
+    {
+      "id": "coastguard-sk",
+      "branch": "coastGuard",
+      "title": "Storekeeper",
+      "code": "SK",
+      "category": "Admin and Support",
+      "requirementText": "VE + AR 95 or higher",
+      "requirements": [
+        {
+          "composite": "BM/ME",
+          "minimum": 95
+        }
+      ],
+      "sourceURL": "https://www.missionasvab.org/coast-guard-asvab-scores.html",
+      "note": null
+    },
+    {
+      "id": "coastguard-pa",
+      "branch": "coastGuard",
+      "title": "Public Affairs Specialist",
+      "code": "PA",
+      "category": "Admin and Support",
+      "requirementText": "VE + AR 99 with VE 54",
+      "requirements": [],
+      "sourceURL": "https://www.missionasvab.org/coast-guard-asvab-scores.html",
+      "note": "Needs a VE of 54 as well, which the app cannot separate from the sum, so it does not check this one."
+    },
+    {
+      "id": "coastguard-et",
+      "branch": "coastGuard",
+      "title": "Electronics Technician",
+      "code": "ET",
+      "category": "Electronics",
+      "requirementText": "MK + EI + GS 162 with AR 52, or AFQT 65",
+      "requirements": [
+        {
+          "composite": "ET",
+          "minimum": 162
+        }
+      ],
+      "sourceURL": "https://www.missionasvab.org/coast-guard-asvab-scores.html",
+      "note": "An AR of 52 or an AFQT of 65 is also required."
+    },
+    {
+      "id": "coastguard-it",
+      "branch": "coastGuard",
+      "title": "Information Systems Technician",
+      "code": "IT",
+      "category": "Cyber and IT",
+      "requirementText": "MK + EI + GS 162 with AR 52, or AFQT 65",
+      "requirements": [],
+      "sourceURL": "https://www.missionasvab.org/coast-guard-asvab-scores.html",
+      "note": "Same sum as the ET check, but the app labels that figure ET, so this one is shown unverified to avoid confusion."
+    },
+    {
+      "id": "coastguard-aet",
+      "branch": "coastGuard",
+      "title": "Avionics Electrical Technician",
+      "code": "AET",
+      "category": "Aviation",
+      "requirementText": "MK + EI + GS 162 with AR 52, or AFQT 65",
+      "requirements": [],
+      "sourceURL": "https://www.missionasvab.org/coast-guard-asvab-scores.html",
+      "note": "Aircrew flight physical and normal color vision also required; the app does not map this sum to a rating label."
+    },
+    {
+      "id": "coastguard-em",
+      "branch": "coastGuard",
+      "title": "Electrician's Mate",
+      "code": "EM",
+      "category": "Engineering",
+      "requirementText": "MK + EI + GS 143 with AR 52",
+      "requirements": [],
+      "sourceURL": "https://www.missionasvab.org/coast-guard-asvab-scores.html",
+      "note": "Normal color vision required; the app does not map this sum to a rating label."
+    },
+    {
+      "id": "coastguard-hs",
+      "branch": "coastGuard",
+      "title": "Health Services Technician",
+      "code": "HS",
+      "category": "Medical",
+      "requirementText": "VE + MK + GS + AR 197 with AR 50",
+      "requirements": [],
+      "sourceURL": "https://www.missionasvab.org/coast-guard-asvab-scores.html",
+      "note": "This sum is not one of the composites the app computes, so it cannot check it."
+    },
+    {
+      "id": "coastguard-gm",
+      "branch": "coastGuard",
+      "title": "Gunner's Mate",
+      "code": "GM",
+      "category": "Weapons",
+      "requirementText": "AR + MK + EI + GS 199",
+      "requirements": [],
+      "sourceURL": "https://www.missionasvab.org/coast-guard-asvab-scores.html",
+      "note": "This sum is not one of the composites the app computes, so it cannot check it."
+    },
+    {
+      "id": "coastguard-dc",
+      "branch": "coastGuard",
+      "title": "Damage Controlman",
+      "code": "DC",
+      "category": "Engineering",
+      "requirementText": "VE + MC + AS 145",
+      "requirements": [],
+      "sourceURL": "https://www.missionasvab.org/coast-guard-asvab-scores.html",
+      "note": "This sum is not one of the composites the app computes, so it cannot check it."
+    },
+    {
+      "id": "coastguard-amt",
+      "branch": "coastGuard",
+      "title": "Aviation Maintenance Technician",
+      "code": "AMT",
+      "category": "Aviation",
+      "requirementText": "AR + MC + AS + EI 210 with AR 52, or AFQT 65",
+      "requirements": [],
+      "sourceURL": "https://www.missionasvab.org/coast-guard-asvab-scores.html",
+      "note": "This sum is not one of the composites the app computes, so it cannot check it."
+    },
+    {
+      "id": "coastguard-ast",
+      "branch": "coastGuard",
+      "title": "Aviation Survival Technician",
+      "code": "AST",
+      "category": "Aviation",
+      "requirementText": "VE + MC + AS 152 with AR 52, or AFQT 65",
+      "requirements": [],
+      "sourceURL": "https://www.missionasvab.org/coast-guard-asvab-scores.html",
+      "note": "Physically demanding; swim qualification required."
+    },
+    {
+      "id": "spaceforce-1c6x1",
+      "branch": "spaceForce",
+      "title": "Space Systems Operations",
+      "code": "1C6X1",
+      "category": "Space Operations",
+      "requirementText": "Electronics (E) 60 or higher",
+      "requirements": [
+        {
+          "composite": "E",
+          "minimum": 60
+        }
+      ],
+      "sourceURL": "https://test-ninjas.com/space-force-jobs-by-asvab-score",
+      "note": "Space Force also screens with a Predictive Success Model score."
+    },
+    {
+      "id": "spaceforce-1n2x1",
+      "branch": "spaceForce",
+      "title": "Signals Intelligence Analyst",
+      "code": "1N2X1",
+      "category": "Intelligence",
+      "requirementText": "General (G) 72 or higher",
+      "requirements": [
+        {
+          "composite": "G",
+          "minimum": 72
+        }
+      ],
+      "sourceURL": "https://www.prepterminal.com/space-force-asvab",
+      "note": "Single Scope Background Investigation required."
+    },
+    {
+      "id": "spaceforce-1n1x1",
+      "branch": "spaceForce",
+      "title": "Geospatial Intelligence Analyst",
+      "code": "1N1X1",
+      "category": "Intelligence",
+      "requirementText": "General (G) 66 or higher",
+      "requirements": [
+        {
+          "composite": "G",
+          "minimum": 66
+        }
+      ],
+      "sourceURL": "https://www.prepterminal.com/space-force-asvab",
+      "note": "Space Force also screens with a Predictive Success Model score."
+    },
+    {
+      "id": "spaceforce-1n4x1",
+      "branch": "spaceForce",
+      "title": "Fusion Analyst",
+      "code": "1N4X1",
+      "category": "Intelligence",
+      "requirementText": "General (G) 62 or higher",
+      "requirements": [
+        {
+          "composite": "G",
+          "minimum": 62
+        }
+      ],
+      "sourceURL": "https://asvabhero.com/space-force-asvab-calculator",
+      "note": "Space Force also screens with a Predictive Success Model score."
+    },
+    {
+      "id": "spaceforce-5c0x1",
+      "branch": "spaceForce",
+      "title": "Cyber Operations",
+      "code": "5C0X1",
+      "category": "Cyber and IT",
+      "requirementText": "General (G) 60 to 64 by specialty",
+      "requirements": [
+        {
+          "composite": "G",
+          "minimum": 60
+        }
+      ],
+      "sourceURL": "https://www.prepterminal.com/space-force-asvab",
+      "note": "The exact minimum depends on the cyber specialty you are classified into."
+    },
+    {
+      "id": "spaceforce-1n0x1",
+      "branch": "spaceForce",
+      "title": "All Source Intelligence Analyst",
+      "code": "1N0X1",
+      "category": "Intelligence",
+      "requirementText": "General (G) 57 or higher",
+      "requirements": [
+        {
+          "composite": "G",
+          "minimum": 57
+        }
+      ],
+      "sourceURL": "https://asvabhero.com/space-force-asvab-calculator",
+      "note": "Space Force also screens with a Predictive Success Model score."
+    },
+    {
+      "id": "spaceforce-1d7x1",
+      "branch": "spaceForce",
+      "title": "Cyber Defense Operations",
+      "code": "1D7X1",
+      "category": "Cyber and IT",
+      "requirementText": "General (G) 64 or Electronics (E) 60",
+      "requirements": [],
+      "sourceURL": "https://asvabhero.com/space-force-asvab-calculator",
+      "note": "Either composite qualifies, so the app does not guess between them."
+    }
+  ]
+}

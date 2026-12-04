@@ -1,0 +1,211 @@
+{
+  "subtest": "mk",
+  "lessons": [
+    {
+      "id": "mk-1",
+      "title": "Numbers, Fractions and Percents",
+      "summary": "Pick the form that makes the question easy, then convert once at the end instead of guessing.",
+      "minutes": 14,
+      "plainEnglish": "A fraction, a decimal and a percent are three ways to write the same amount. Pick the form that makes the question easy, then convert only at the end. Nothing here is new math; it is the same number wearing different clothes.",
+      "analogy": "1/2, 0.5 and 50% are the same slice of pizza described three ways.",
+      "visual": {
+        "kind": "fraction",
+        "title": "3/5 = 0.6 = 60%",
+        "values": [3, 5],
+        "labels": ["3 shaded", "5 equal parts"]
+      },
+      "commonMistakes": [
+        "Adding denominators: 1/2 + 1/3 is not 2/5.",
+        "Moving the decimal point the wrong way when converting a percent.",
+        "Forgetting to flip the second fraction when dividing fractions."
+      ],
+      "sections": [
+        {
+          "heading": "Order of operations in one line",
+          "body": "Parentheses first, then exponents, then multiply and divide left to right, then add and subtract left to right. In 8 + 2 × 5, multiply first: 2 × 5 = 10, then add 8 for 18. Adding first gives 50, which is always a wrong choice. A fraction bar acts like parentheses around the top and bottom."
+        },
+        {
+          "heading": "Adding fractions needs matching bottoms",
+          "body": "You cannot add 1/2 and 1/3 until the denominators match. The least common denominator is 6: 1/2 = 3/6 and 1/3 = 2/6. Add the tops: 3 + 2 = 5, so the answer is 5/6. For 3/4 + 5/8, use 8: 6/8 + 5/8 = 11/8. Never add the denominators."
+        },
+        {
+          "heading": "Multiplying is direct, dividing flips",
+          "body": "Multiply tops and bottoms: 2/3 × 3/5 = 6/15 = 2/5. To divide, keep the first fraction, change ÷ to ×, and flip the second: 1/2 ÷ 1/4 becomes 1/2 × 4/1 = 2. Turn mixed numbers into improper fractions first: 2 1/3 becomes 7/3."
+        },
+        {
+          "heading": "Decimals and percents are a point apart",
+          "body": "Percent to decimal: move the point two places left, so 35% = 0.35. Decimal to percent: two places right, so 0.07 = 7%. To find 35% of 80, multiply 0.35 × 80 = 28. To find what percent 28 is of 80, divide 28 ÷ 80 = 0.35, which is 35%."
+        },
+        {
+          "heading": "Ratios split into equal parts",
+          "body": "3 to 5 means 8 parts in total. For 64 items: 64 ÷ 8 = 8 per part, then 3 × 8 = 24 and 5 × 8 = 40. Proportions cross multiply: if a/b = c/d, then a × d = b × c. Keep the same unit in the same place on both sides."
+        },
+        {
+          "heading": "GCF, LCM and prime factors",
+          "body": "A factor divides evenly; a multiple is what a number makes. For 12 and 18, write the primes: 12 = 2² × 3 and 18 = 2 × 3². The GCF takes shared primes: 2 × 3 = 6. The LCM takes the highest power of each: 2² × 3² = 36. The LCM is never smaller than the larger number."
+        },
+        {
+          "heading": "Exponents, roots and absolute value",
+          "body": "An exponent counts repeats: 2⁵ = 32. Multiplying powers of the same base adds exponents: x³ × x⁴ = x⁷. Dividing subtracts them. A square root asks what number times itself gives the value: √169 = 13. Absolute value is distance from zero, so |−7| = 7 and is never negative."
+        }
+      ],
+      "keyFacts": [
+        "Multiply and divide before adding and subtracting.",
+        "Match denominators before adding fractions.",
+        "To divide by a fraction, multiply by its reciprocal.",
+        "35% = 0.35, and of means multiply.",
+        "A 3 to 5 ratio has 8 total parts."
+      ],
+      "formula": "part = percent × whole",
+      "example": {
+        "prompt": "What is 35% of 80?",
+        "steps": [
+          "Change 35% to a decimal: 0.35.",
+          "Multiply by the whole: 0.35 × 80.",
+          "0.35 × 80 = 28."
+        ],
+        "answer": "28"
+      },
+      "checkIds": ["mk-c-01", "mk-c-02", "mk-c-03", "mk-c-04"]
+    },
+    {
+      "id": "mk-2",
+      "title": "Solving Equations and Factoring",
+      "summary": "An equation is a balanced scale: do the same thing to both sides and keep undoing until the letter is alone.",
+      "minutes": 16,
+      "plainEnglish": "An equation is a balanced scale. Whatever you do to one side, you do to the other, and it stays balanced. Keep undoing operations until the letter is alone, then substitute your answer back to check it.",
+      "analogy": "Like a seesaw with equal weights: add to one side only and it tips.",
+      "visual": {
+        "kind": "balance",
+        "title": "Both sides weigh the same, so x = 5",
+        "values": [4, 4],
+        "labels": ["5x + 2", "3x + 12"]
+      },
+      "commonMistakes": [
+        "Distributing to the first term only: 2(x − 3) becomes 2x − 6, not 2x − 3.",
+        "Forgetting to flip the inequality sign when dividing by a negative.",
+        "Losing a minus sign when subtracting a negative number."
+      ],
+      "sections": [
+        {
+          "heading": "Undo operations in reverse order",
+          "body": "For 3x − 7 = 14, x is multiplied by 3 and then 7 is subtracted. Undo the subtraction first: add 7 to both sides for 3x = 21. Then undo the multiplication: divide both sides by 3 for x = 7. Check: 3(7) − 7 = 14. Substitute back every time."
+        },
+        {
+          "heading": "Distribute to every term",
+          "body": "2(x − 3) means 2 times x and 2 times −3, so 2x − 6. Writing 2x − 3 drops the second multiplication and is the most common algebra mistake on this test. With parentheses on both sides, distribute on both before moving anything."
+        },
+        {
+          "heading": "Get the letters on one side",
+          "body": "5x + 2 = 3x + 12. Subtract 3x from both sides: 2x + 2 = 12. Subtract 2: 2x = 10. Divide by 2: x = 5. If the letters cancel and you get a true statement like 4 = 4, every number works. A false one like 4 = 7 means no solution."
+        },
+        {
+          "heading": "Inequalities flip on negatives",
+          "body": "Solve −2x < 10 like an equation, but divide by −2 and flip the sign: x > −5. Adding, subtracting, or multiplying by a positive number leaves the sign alone. Test a value from your answer, such as x = 0, in the original inequality to confirm the direction."
+        },
+        {
+          "heading": "Two equations, two unknowns",
+          "body": "With x + y = 10 and x − y = 4, add them: 2x = 14, so x = 7. Then y = 3. Adding works because +y and −y cancel. Substitution works when one variable is already alone. Read whether the question wants one variable or both before you finish."
+        },
+        {
+          "heading": "Slope is rise over run",
+          "body": "Between (2, 3) and (6, 11): the change in y is 11 − 3 = 8 and the change in x is 6 − 2 = 4, so the slope is 8 ÷ 4 = 2. In y = mx + b, m is the slope and b is where the line crosses the y-axis. Horizontal lines have slope 0; vertical lines have none."
+        },
+        {
+          "heading": "Factor by finding two numbers",
+          "body": "For x² + 7x + 12, find two numbers that multiply to 12 and add to 7: 3 and 4. Write (x + 3)(x + 4). For x² − 9 the middle term is missing, so it is a difference of squares: (x − 3)(x + 3). Multiply the factors back out to check."
+        },
+        {
+          "heading": "Exponent rules",
+          "body": "x³ × x⁴ = x⁷ because multiplying adds exponents. x⁷ ÷ x³ = x⁴ because dividing subtracts. (x²)³ = x⁶ because a power of a power multiplies. Anything to the zero power is 1. Only like terms combine: 2x + 3x = 5x, but 2x + 3x² stays as it is."
+        }
+      ],
+      "keyFacts": [
+        "Do the same thing to both sides.",
+        "Distribute to every term inside the parentheses.",
+        "Dividing by a negative flips the inequality sign.",
+        "Slope = change in y ÷ change in x.",
+        "For x² + bx + c, find two numbers that multiply to c and add to b."
+      ],
+      "formula": "y = mx + b",
+      "example": {
+        "prompt": "Solve 5x + 2 = 3x + 12.",
+        "steps": [
+          "Subtract 3x from both sides: 2x + 2 = 12.",
+          "Subtract 2 from both sides: 2x = 10.",
+          "Divide both sides by 2: x = 5.",
+          "Check: 5(5) + 2 = 27 and 3(5) + 12 = 27."
+        ],
+        "answer": "x = 5"
+      },
+      "checkIds": ["mk-c-05", "mk-c-06", "mk-c-07", "mk-c-08"]
+    },
+    {
+      "id": "mk-3",
+      "title": "Geometry, Measurement and Counting",
+      "summary": "Identify the shape, pick its formula, plug in the numbers you were given, and watch the units.",
+      "minutes": 15,
+      "plainEnglish": "Geometry questions give you a shape and ask for one number: an angle, a side, a perimeter, an area or a volume. Identify the shape, pick its formula, then plug in the numbers you were given. The units in the answer choices tell you which formula the question wants.",
+      "analogy": "Like buying paint: you need the area of the wall, not the distance around it.",
+      "visual": {
+        "kind": "rightTriangle",
+        "title": "6² + 8² = 100, so the hypotenuse is 10",
+        "values": [6, 8],
+        "labels": ["6", "8", "c = ?"]
+      },
+      "commonMistakes": [
+        "Using perimeter when the question wants area, as in fence versus carpet.",
+        "Forgetting that the hypotenuse is always across from the right angle.",
+        "Using the diameter as the radius in πr²."
+      ],
+      "sections": [
+        {
+          "heading": "Angles add up",
+          "body": "A straight line is 180 degrees and a full turn is 360. Angles on the same line add to 180, and angles across an X are equal. A triangle's three angles always add to 180, so 45 and 65 leave 180 − 110 = 70. Complementary angles make 90."
+        },
+        {
+          "heading": "Triangles with equal sides",
+          "body": "An isosceles triangle has two equal sides and two equal angles opposite them. A vertex angle of 40 leaves 140 for the two base angles, so each is 70. An equilateral triangle is 60 degrees everywhere. A right triangle has one 90-degree angle, leaving 90 for the other two."
+        },
+        {
+          "heading": "Pythagoras solves right triangles",
+          "body": "In a right triangle, a² + b² = c², where c is the hypotenuse across from the right angle. Legs of 6 and 8 give 36 + 64 = 100, so c = 10. If you know the hypotenuse, subtract instead: 13² − 5² = 144, so the leg is 12. Learn 3-4-5, 6-8-10 and 5-12-13."
+        },
+        {
+          "heading": "Perimeter walks around, area covers",
+          "body": "Perimeter adds the sides; area multiplies two dimensions. A 12 by 7 rectangle has area 84 and perimeter 2(12 + 7) = 38. A square with perimeter 24 has sides of 6 and area 36. Triangle area is ½ × base × height, and the height meets the base at 90 degrees."
+        },
+        {
+          "heading": "Circles: radius is half the diameter",
+          "body": "Circumference is 2πr and area is πr². A radius of 5 gives area 25π and circumference 10π. If the area is 36π, divide by π for r² = 36, so r = 6 and the diameter is 12. Leave π in the answer unless you are told to use 3.14."
+        },
+        {
+          "heading": "Volume is three dimensions",
+          "body": "A box is length × width × height: 3 × 4 × 5 = 60 cubic units. A cube is edge³: 4³ = 64. Volume units are cubed, area units are squared, and perimeter is plain length. Reading the unit in the answer choices tells you which one the question wants."
+        },
+        {
+          "heading": "Probability and counting",
+          "body": "Probability is favorable outcomes divided by total outcomes. A die has 6 outcomes, so rolling an even number is 3/6 = 1/2. With 3 red and 5 blue marbles, red is 3/8. The chance of something not happening is 1 minus the chance of it happening. Choices multiply: 4 shirts and 3 pants make 12 outfits."
+        }
+      ],
+      "keyFacts": [
+        "Angles on a straight line add to 180 degrees.",
+        "Triangle angles add to 180 degrees.",
+        "a² + b² = c² only in right triangles, with c across from the right angle.",
+        "Circle area is πr²; circumference is 2πr.",
+        "Probability = favorable outcomes ÷ total outcomes."
+      ],
+      "formula": "a² + b² = c²",
+      "example": {
+        "prompt": "A right triangle has legs of 6 and 8. What is the length of the hypotenuse?",
+        "steps": [
+          "Write the Pythagorean theorem: a² + b² = c².",
+          "Square both legs: 36 + 64 = 100.",
+          "Take the square root: c = 10."
+        ],
+        "answer": "10"
+      },
+      "checkIds": ["mk-c-09", "mk-c-10", "mk-c-11", "mk-c-12"]
+    }
+  ]
+}

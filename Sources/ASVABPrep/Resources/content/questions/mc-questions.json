@@ -1,0 +1,860 @@
+{
+  "subtest": "mc",
+  "questions": [
+    {
+      "id": "mc-001",
+      "lesson": "mc-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "A lever has its fulcrum 2 feet from a 200 lb load and 8 feet from the effort. Ignoring the lever's own weight, what effort balances the load?",
+      "options": [
+        "50 lb",
+        "25 lb",
+        "100 lb",
+        "400 lb"
+      ],
+      "answer": 0,
+      "explanation": "Mechanical advantage is 8 / 2 = 4, so effort is 200 / 4 = 50 lb."
+    },
+    {
+      "id": "mc-002",
+      "lesson": "mc-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "A lever's effort arm is 9 feet and its load arm is 3 feet. What is its mechanical advantage?",
+      "options": [
+        "0.33",
+        "3",
+        "6",
+        "12"
+      ],
+      "answer": 1,
+      "explanation": "MA = effort arm / load arm = 9 / 3 = 3."
+    },
+    {
+      "id": "mc-003",
+      "lesson": "mc-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Which is an example of a class 1 lever, where the fulcrum sits between the effort and the load?",
+      "options": [
+        "Wheelbarrow",
+        "Tweezers",
+        "Seesaw",
+        "Broom"
+      ],
+      "answer": 2,
+      "explanation": "A seesaw has the fulcrum between the effort and the load. A wheelbarrow is class 2; tweezers and brooms are class 3."
+    },
+    {
+      "id": "mc-004",
+      "lesson": "mc-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "A wheelbarrow carries the load between the wheel and your hands. Which lever class is it?",
+      "options": [
+        "Class 1",
+        "Class 3",
+        "It is not a lever",
+        "Class 2"
+      ],
+      "answer": 3,
+      "explanation": "The load sits between the fulcrum (wheel) and the effort (hands), which defines a class 2 lever."
+    },
+    {
+      "id": "mc-005",
+      "lesson": "mc-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A fishing rod bends while you lift a fish, with your hand between the grip and the load. Which class is it?",
+      "options": [
+        "Class 3",
+        "Class 1",
+        "Class 2",
+        "A pulley system"
+      ],
+      "answer": 0,
+      "explanation": "The effort (your hand) is between the fulcrum (grip) and the load, so it is a class 3 lever with MA below 1."
+    },
+    {
+      "id": "mc-006",
+      "lesson": "mc-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "A single fixed pulley changes the direction of your pull. What mechanical advantage does it give?",
+      "options": [
+        "0.5",
+        "1",
+        "2",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "A fixed pulley only redirects the rope, so the effort equals the load and MA is 1."
+    },
+    {
+      "id": "mc-007",
+      "lesson": "mc-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A single movable pulley supports a 120 lb load with two rope segments. Ignoring friction and the pulley's weight, what effort holds it?",
+      "options": [
+        "30 lb",
+        "120 lb",
+        "60 lb",
+        "240 lb"
+      ],
+      "answer": 2,
+      "explanation": "A movable pulley has MA 2, so effort is 120 / 2 = 60 lb."
+    },
+    {
+      "id": "mc-008",
+      "lesson": "mc-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A block and tackle has four rope segments supporting the moving block. Ignoring friction, what is its mechanical advantage?",
+      "options": [
+        "1",
+        "2",
+        "8",
+        "4"
+      ],
+      "answer": 3,
+      "explanation": "Count the segments supporting the moving block: four segments give MA 4."
+    },
+    {
+      "id": "mc-009",
+      "lesson": "mc-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "An effort of 40 lb applied 6 feet from the fulcrum balances a 120 lb load. How far is the load from the fulcrum?",
+      "options": [
+        "2 ft",
+        "1 ft",
+        "3 ft",
+        "4 ft"
+      ],
+      "answer": 0,
+      "explanation": "40 x 6 = 120 x load arm, so load arm = 240 / 120 = 2 ft."
+    },
+    {
+      "id": "mc-010",
+      "lesson": "mc-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A 10-foot ramp lifts a 200 lb crate 2 feet. Ignoring friction, what effort is needed along the ramp?",
+      "options": [
+        "20 lb",
+        "40 lb",
+        "100 lb",
+        "400 lb"
+      ],
+      "answer": 1,
+      "explanation": "Effort = load x height / ramp length = 200 x 2 / 10 = 40 lb."
+    },
+    {
+      "id": "mc-011",
+      "lesson": "mc-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Why does a wedge make splitting wood easier?",
+      "options": [
+        "It reduces the total work needed to split the log",
+        "It spreads the force over a larger area",
+        "It converts a small force over a long distance into a large force over a short distance",
+        "It stores energy in the handle"
+      ],
+      "answer": 2,
+      "explanation": "A wedge is an inclined plane in motion: a long push drives the faces apart with a large force over a small distance. Work is not reduced."
+    },
+    {
+      "id": "mc-012",
+      "lesson": "mc-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A screw has 8 threads per inch. How far does it advance in one full turn?",
+      "options": [
+        "1/4 inch",
+        "1/2 inch",
+        "8 inches",
+        "1/8 inch"
+      ],
+      "answer": 3,
+      "explanation": "One turn follows one thread pitch, which is 1/8 inch for 8 threads per inch."
+    },
+    {
+      "id": "mc-013",
+      "lesson": "mc-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A wheel and axle has a 12-inch wheel radius and a 2-inch axle radius. What is its mechanical advantage?",
+      "options": [
+        "6",
+        "3",
+        "4",
+        "24"
+      ],
+      "answer": 0,
+      "explanation": "MA = wheel radius / axle radius = 12 / 2 = 6."
+    },
+    {
+      "id": "mc-014",
+      "lesson": "mc-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "In a class 2 lever, where is the load?",
+      "options": [
+        "Beyond the effort",
+        "Between the fulcrum and the effort",
+        "At the fulcrum",
+        "Opposite the fulcrum from the effort"
+      ],
+      "answer": 1,
+      "explanation": "A class 2 lever puts the load between the fulcrum and the effort, as in a wheelbarrow."
+    },
+    {
+      "id": "mc-015",
+      "lesson": "mc-1",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "A machine with mechanical advantage 4 lets you lift a load with one quarter of the force. What do you give up?",
+      "options": [
+        "Nothing, because the work is reduced",
+        "The load becomes heavier",
+        "You must move the effort four times farther",
+        "The machine needs no energy input"
+      ],
+      "answer": 2,
+      "explanation": "Force is traded for distance. The effort moves four times as far as the load, so the work done is unchanged in an ideal machine."
+    },
+    {
+      "id": "mc-c-01",
+      "lesson": "mc-1",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "A lever has an effort arm of 12 inches and a load arm of 4 inches. What is the mechanical advantage?",
+      "options": [
+        "3",
+        "2",
+        "4",
+        "8"
+      ],
+      "answer": 0,
+      "explanation": "MA = effort arm / load arm = 12 / 4 = 3."
+    },
+    {
+      "id": "mc-c-02",
+      "lesson": "mc-1",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "A single movable pulley lifts a 90 lb load. Ignoring friction, what effort is required?",
+      "options": [
+        "30 lb",
+        "45 lb",
+        "90 lb",
+        "180 lb"
+      ],
+      "answer": 1,
+      "explanation": "A movable pulley has MA 2, so effort is 90 / 2 = 45 lb."
+    },
+    {
+      "id": "mc-c-03",
+      "lesson": "mc-1",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "Where is the effort on a class 3 lever?",
+      "options": [
+        "At the fulcrum itself",
+        "Beyond the load, away from the fulcrum",
+        "Between the fulcrum and the load",
+        "There is no effort"
+      ],
+      "answer": 2,
+      "explanation": "In a class 3 lever the effort sits between the fulcrum and the load, as with tweezers."
+    },
+    {
+      "id": "mc-c-04",
+      "lesson": "mc-1",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "A 60 lb effort on a 4-foot effort arm balances a 120 lb load. How long is the load arm?",
+      "options": [
+        "1 ft",
+        "3 ft",
+        "4 ft",
+        "2 ft"
+      ],
+      "answer": 3,
+      "explanation": "60 x 4 = 120 x load arm, so load arm = 240 / 120 = 2 ft."
+    },
+    {
+      "id": "mc-016",
+      "lesson": "mc-2",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "A 12-tooth gear drives a 36-tooth gear. What is the gear ratio of driven to driving?",
+      "options": [
+        "1:3",
+        "2:1",
+        "4:1",
+        "3:1"
+      ],
+      "answer": 3,
+      "explanation": "Ratio = driven / driving = 36 / 12 = 3, written 3:1."
+    },
+    {
+      "id": "mc-017",
+      "lesson": "mc-2",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Two gears mesh directly. If the driving gear turns clockwise, the driven gear turns:",
+      "options": [
+        "Counterclockwise",
+        "Clockwise",
+        "It does not turn",
+        "It turns at half speed"
+      ],
+      "answer": 0,
+      "explanation": "Every meshing pair reverses direction, so a clockwise driver turns the driven gear counterclockwise."
+    },
+    {
+      "id": "mc-018",
+      "lesson": "mc-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A 20-tooth driving gear turns at 120 rpm and drives a 60-tooth gear. What is the driven gear's speed?",
+      "options": [
+        "20 rpm",
+        "40 rpm",
+        "60 rpm",
+        "360 rpm"
+      ],
+      "answer": 1,
+      "explanation": "Ratio = 60 / 20 = 3, so speed is 120 / 3 = 40 rpm."
+    },
+    {
+      "id": "mc-019",
+      "lesson": "mc-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "What does an idler gear change in a gear train?",
+      "options": [
+        "The overall gear ratio",
+        "The torque of the driving gear",
+        "Only the direction of rotation of the last gear",
+        "The size of the driving gear"
+      ],
+      "answer": 2,
+      "explanation": "The idler reverses the output direction. Its teeth appear in both the numerator and denominator, so the overall ratio is unchanged."
+    },
+    {
+      "id": "mc-020",
+      "lesson": "mc-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Doubling the size of the driven gear while keeping the driving gear the same will:",
+      "options": [
+        "Increase speed and reduce torque",
+        "Increase both speed and torque",
+        "Change neither speed nor torque",
+        "Increase torque and reduce speed"
+      ],
+      "answer": 3,
+      "explanation": "A larger driven gear turns slower and delivers more torque, the same trade as a longer load arm."
+    },
+    {
+      "id": "mc-021",
+      "lesson": "mc-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Why is a chain drive preferred over a flat belt on a motorcycle?",
+      "options": [
+        "It does not slip, so the drive ratio stays exact",
+        "It is lighter",
+        "It runs quieter",
+        "It needs no lubrication"
+      ],
+      "answer": 0,
+      "explanation": "A chain locks into the sprockets with no slip, so the speed ratio stays constant under load."
+    },
+    {
+      "id": "mc-022",
+      "lesson": "mc-2",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "What is the main job of a bearing in a wheel assembly?",
+      "options": [
+        "Increase the load on the axle",
+        "Reduce friction between moving parts",
+        "Increase the wheel's weight",
+        "Stop the wheel from turning"
+      ],
+      "answer": 1,
+      "explanation": "Bearings replace sliding friction with rolling friction, so the wheel turns with far less effort."
+    },
+    {
+      "id": "mc-023",
+      "lesson": "mc-2",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Which structural shape is stiffest for a given amount of material?",
+      "options": [
+        "Square",
+        "Rectangle",
+        "Triangle",
+        "Circle"
+      ],
+      "answer": 2,
+      "explanation": "A triangle's angles cannot change without changing a side length, which is why trusses use triangles."
+    },
+    {
+      "id": "mc-024",
+      "lesson": "mc-2",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "A rope holding a hanging weight is under what kind of stress?",
+      "options": [
+        "Compression",
+        "Torsion",
+        "Shear",
+        "Tension"
+      ],
+      "answer": 3,
+      "explanation": "The load pulls the rope apart, so the rope is in tension."
+    },
+    {
+      "id": "mc-025",
+      "lesson": "mc-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A short, wide crate is harder to tip than a tall, narrow one mainly because:",
+      "options": [
+        "Its center of gravity is lower",
+        "It is heavier",
+        "It has more friction",
+        "It has less mass"
+      ],
+      "answer": 0,
+      "explanation": "Tipping begins when the center of gravity passes outside the base. A lower center of gravity needs a larger tilt to reach that point."
+    },
+    {
+      "id": "mc-026",
+      "lesson": "mc-2",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "A simply supported beam sags under a load in the middle. Which part of the beam is in compression?",
+      "options": [
+        "The bottom",
+        "The top",
+        "Only the middle",
+        "Neither"
+      ],
+      "answer": 1,
+      "explanation": "The beam curves downward, so the top fibers shorten (compression) and the bottom fibers stretch (tension)."
+    },
+    {
+      "id": "mc-027",
+      "lesson": "mc-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A 12-tooth gear drives a 48-tooth gear. How many turns does the driven gear make for every 4 turns of the driver?",
+      "options": [
+        "2",
+        "4",
+        "1",
+        "16"
+      ],
+      "answer": 2,
+      "explanation": "Ratio is 48 / 12 = 4, so 4 driver turns produce 1 driven turn."
+    },
+    {
+      "id": "mc-028",
+      "lesson": "mc-2",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Oil is added between two sliding metal surfaces in order to:",
+      "options": [
+        "Increase friction for grip",
+        "Raise the operating temperature",
+        "Prevent the parts from touching at all",
+        "Reduce friction and wear"
+      ],
+      "answer": 3,
+      "explanation": "The oil film separates the surfaces, lowering friction and carrying heat away from the parts."
+    },
+    {
+      "id": "mc-029",
+      "lesson": "mc-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "An 8-tooth gear drives a 24-tooth gear. The driven gear turns at what fraction of the driver's speed?",
+      "options": [
+        "1/3",
+        "1/2",
+        "3",
+        "1/8"
+      ],
+      "answer": 0,
+      "explanation": "Ratio is 24 / 8 = 3, so the driven gear turns at 1/3 of the driver's speed."
+    },
+    {
+      "id": "mc-030",
+      "lesson": "mc-2",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "Two gears are mounted on the same shaft. How do they turn?",
+      "options": [
+        "At the same speed but in opposite directions",
+        "At the same speed and in the same direction",
+        "At different speeds, depending on their teeth",
+        "Only when a belt connects them"
+      ],
+      "answer": 1,
+      "explanation": "Gears on one shaft are locked together, so they share one speed and one direction."
+    },
+    {
+      "id": "mc-c-05",
+      "lesson": "mc-2",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "A 12-tooth gear drives a 48-tooth gear. What is the ratio of driven teeth to driving teeth?",
+      "options": [
+        "4",
+        "2",
+        "3",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "Ratio = 48 / 12 = 4."
+    },
+    {
+      "id": "mc-c-06",
+      "lesson": "mc-2",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "Gear A drives idler gear B, which drives gear C. Compared with gear A, gear C turns:",
+      "options": [
+        "In the opposite direction",
+        "In the same direction",
+        "At twice the speed",
+        "Not at all"
+      ],
+      "answer": 1,
+      "explanation": "Each mesh flips direction. Two flips restore the original direction, so C turns the same way as A."
+    },
+    {
+      "id": "mc-c-07",
+      "lesson": "mc-2",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "Which shape resists bending best when used in a truss?",
+      "options": [
+        "Square",
+        "Rectangle",
+        "Triangle",
+        "Circle"
+      ],
+      "answer": 2,
+      "explanation": "Triangles are rigid: their angles are fixed by their side lengths, so they resist racking."
+    },
+    {
+      "id": "mc-c-08",
+      "lesson": "mc-2",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "When a beam bends downward under a load, its top fibers are in:",
+      "options": [
+        "Tension",
+        "Shear",
+        "No stress",
+        "Compression"
+      ],
+      "answer": 3,
+      "explanation": "The top surface is shortened as the beam curves, which is compression. The bottom is stretched in tension."
+    },
+    {
+      "id": "mc-031",
+      "lesson": "mc-3",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "A 100 lb force acts on a 4 square inch area. What is the pressure?",
+      "options": [
+        "4 psi",
+        "50 psi",
+        "25 psi",
+        "400 psi"
+      ],
+      "answer": 2,
+      "explanation": "Pressure = force / area = 100 / 4 = 25 psi."
+    },
+    {
+      "id": "mc-032",
+      "lesson": "mc-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "In a hydraulic press, 20 lb acts on a 1 square inch piston. What force is produced on a 10 square inch piston?",
+      "options": [
+        "20 lb",
+        "100 lb",
+        "400 lb",
+        "200 lb"
+      ],
+      "answer": 3,
+      "explanation": "Pressure is 20 psi, and 20 psi on 10 in2 gives 200 lb."
+    },
+    {
+      "id": "mc-033",
+      "lesson": "mc-3",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "A hydraulic lift multiplies force. What must happen to the small input piston?",
+      "options": [
+        "It must move a greater distance than the large piston",
+        "It must move a shorter distance than the large piston",
+        "It must be made of denser metal",
+        "It must be at a higher temperature"
+      ],
+      "answer": 0,
+      "explanation": "The same fluid volume moves, so the small piston travels farther: distance is traded for force."
+    },
+    {
+      "id": "mc-034",
+      "lesson": "mc-3",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Atmospheric pressure at sea level is about:",
+      "options": [
+        "1.47 psi",
+        "14.7 psi",
+        "147 psi",
+        "1 psi per foot"
+      ],
+      "answer": 1,
+      "explanation": "Standard sea-level atmospheric pressure is about 14.7 pounds per square inch."
+    },
+    {
+      "id": "mc-035",
+      "lesson": "mc-3",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "As you dive deeper in water, the pressure on your body:",
+      "options": [
+        "Decreases",
+        "Stays the same",
+        "Increases",
+        "Becomes zero"
+      ],
+      "answer": 2,
+      "explanation": "More water sits above you at greater depth, so the pressure rises with depth."
+    },
+    {
+      "id": "mc-036",
+      "lesson": "mc-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A block has a mass of 200 g and a volume of 100 cm3. Will it float in water, which has a density of 1 g/cm3?",
+      "options": [
+        "It floats",
+        "It hovers at mid-depth",
+        "There is not enough information",
+        "It sinks"
+      ],
+      "answer": 3,
+      "explanation": "Density = 200 / 100 = 2 g/cm3, which is greater than water, so the block sinks."
+    },
+    {
+      "id": "mc-037",
+      "lesson": "mc-3",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Which object is most likely to float in water?",
+      "options": [
+        "Density 0.7 g/cm3",
+        "Density 1.2 g/cm3",
+        "Density 1.6 g/cm3",
+        "Density 2.5 g/cm3"
+      ],
+      "answer": 0,
+      "explanation": "Only the 0.7 g/cm3 object is less dense than water, so it floats."
+    },
+    {
+      "id": "mc-038",
+      "lesson": "mc-3",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "A metal rod is heated. What happens to its length?",
+      "options": [
+        "It contracts",
+        "It expands",
+        "It stays the same",
+        "It melts immediately"
+      ],
+      "answer": 1,
+      "explanation": "Heating increases the spacing between atoms, so the rod expands slightly."
+    },
+    {
+      "id": "mc-039",
+      "lesson": "mc-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A bimetallic strip bends when heated because:",
+      "options": [
+        "Both metals expand by exactly the same amount",
+        "One of the metals melts",
+        "The two metals expand by different amounts",
+        "The strip loses mass"
+      ],
+      "answer": 2,
+      "explanation": "Different expansion rates make one side grow longer than the other, so the strip curves toward the metal that expands less."
+    },
+    {
+      "id": "mc-040",
+      "lesson": "mc-3",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Heat moving up a metal spoon standing in hot soup is an example of:",
+      "options": [
+        "Convection",
+        "Radiation",
+        "Evaporation",
+        "Conduction"
+      ],
+      "answer": 3,
+      "explanation": "Heat passes through the solid metal by conduction, traveling from atom to atom."
+    },
+    {
+      "id": "mc-041",
+      "lesson": "mc-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "At a high altitude where air pressure is lower, water boils:",
+      "options": [
+        "At a lower temperature",
+        "At a higher temperature",
+        "At the same temperature",
+        "Not at all"
+      ],
+      "answer": 0,
+      "explanation": "Boiling starts when vapor pressure equals air pressure, so lower air pressure means a lower boiling point."
+    },
+    {
+      "id": "mc-042",
+      "lesson": "mc-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A spring stretches 2 inches under a 10 lb pull. Within its elastic limit, how far will it stretch under 20 lb?",
+      "options": [
+        "2 inches",
+        "4 inches",
+        "3 inches",
+        "20 inches"
+      ],
+      "answer": 1,
+      "explanation": "Stretch is proportional to force. Doubling the force from 10 to 20 lb doubles the stretch to 4 inches."
+    },
+    {
+      "id": "mc-043",
+      "lesson": "mc-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Which is the correct order of strokes in a four-stroke engine?",
+      "options": [
+        "Compression, intake, exhaust, power",
+        "Power, intake, compression, exhaust",
+        "Intake, compression, power, exhaust",
+        "Intake, power, compression, exhaust"
+      ],
+      "answer": 2,
+      "explanation": "The cycle draws in the mixture, compresses it, ignites it for the power stroke, then pushes out the exhaust."
+    },
+    {
+      "id": "mc-044",
+      "lesson": "mc-3",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "A siphon carries water over a wall and down the other side. What keeps the flow moving?",
+      "options": [
+        "Water becomes lighter inside the hose",
+        "The hose generates pressure of its own",
+        "Capillary action alone",
+        "Gravity draining the long side lowers pressure, so air pressure pushes water up"
+      ],
+      "answer": 3,
+      "explanation": "Falling water in the long leg creates low pressure there. Atmospheric pressure then pushes water up the short leg and over the top."
+    },
+    {
+      "id": "mc-045",
+      "lesson": "mc-3",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "A 60 lb force is applied to a 2 square inch area. What is the pressure?",
+      "options": [
+        "30 psi",
+        "15 psi",
+        "60 psi",
+        "120 psi"
+      ],
+      "answer": 0,
+      "explanation": "Pressure = 60 / 2 = 30 psi."
+    },
+    {
+      "id": "mc-c-09",
+      "lesson": "mc-3",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "A 50 lb force acts on a 2 square inch area. What is the pressure?",
+      "options": [
+        "25 psi",
+        "10 psi",
+        "50 psi",
+        "100 psi"
+      ],
+      "answer": 0,
+      "explanation": "Pressure = force / area = 50 / 2 = 25 psi."
+    },
+    {
+      "id": "mc-c-10",
+      "lesson": "mc-3",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "A 5 lb force on a 2 square inch piston creates 2.5 psi. What force does that pressure produce on an 8 square inch piston?",
+      "options": [
+        "10 lb",
+        "20 lb",
+        "40 lb",
+        "80 lb"
+      ],
+      "answer": 1,
+      "explanation": "Force = pressure x area = 2.5 x 8 = 20 lb."
+    },
+    {
+      "id": "mc-c-11",
+      "lesson": "mc-3",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "A block has a density of 0.8 g/cm3. Will it float in water?",
+      "options": [
+        "It sinks",
+        "It hovers mid-water",
+        "It floats",
+        "It dissolves"
+      ],
+      "answer": 2,
+      "explanation": "0.8 is less than water's 1 g/cm3, so the block floats with part of it above the surface."
+    },
+    {
+      "id": "mc-c-12",
+      "lesson": "mc-3",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "A spring stretches 3 inches under a 6 lb pull. Within its elastic limit, how far will it stretch under 12 lb?",
+      "options": [
+        "3 inches",
+        "9 inches",
+        "12 inches",
+        "6 inches"
+      ],
+      "answer": 3,
+      "explanation": "Doubling the force doubles the stretch, so 12 lb stretches the spring 6 inches."
+    }
+  ]
+}

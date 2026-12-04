@@ -1,0 +1,196 @@
+{
+  "subtest": "pc",
+  "lessons": [
+    {
+      "id": "pc-1",
+      "title": "Read for the Point",
+      "summary": "Find the one claim a short passage is making, and tell it apart from a detail or a topic.",
+      "minutes": 12,
+      "plainEnglish": "Every short passage makes one main point and then supports it with details. Read the whole passage once, then say that point to yourself in a single sentence. The correct answer matches that sentence, and details or outside knowledge do not.",
+      "analogy": "It is like a friend telling you about their day: you repeat the one sentence that sums it up, not every stop they made.",
+      "visual": {
+        "kind": "numberLine",
+        "title": "A main idea sits between too narrow and too broad",
+        "values": [0, 2, 1],
+        "labels": ["too narrow", "main idea", "too broad"]
+      },
+      "commonMistakes": [
+        "Choosing a detail as the main idea just because it appears in the first sentence.",
+        "Rejecting a correct choice because it is worded differently from the passage.",
+        "Picking a statement that is true in real life but never made by the passage."
+      ],
+      "sections": [
+        {
+          "heading": "Read it once, all the way through",
+          "body": "These passages are only a few sentences, so reading one fully costs you seconds. Skimming and then hunting for a keyword costs minutes, because you end up reading the same text two or three times. Read at a normal pace and finish the passage before you look at the question. You need the whole argument, not one phrase."
+        },
+        {
+          "heading": "Find the spine",
+          "body": "Most passages make one central claim and then support it. That claim is usually in the first or last sentence, and the sentences in between give evidence, examples or a qualification. When you finish reading, say the point to yourself in one short sentence. If you cannot, reread the first and last sentences, because that is where the writer put it."
+        },
+        {
+          "heading": "Topic is not the main idea",
+          "body": "The topic is what the passage is about, usually a phrase: coral reefs, the telegraph, compost. The main idea is what the author says about that topic, and it needs a full sentence. A choice that only names the topic is too narrow. A choice that covers more than the passage is too wide. The answer sits between those two."
+        },
+        {
+          "heading": "Use only what is on the page",
+          "body": "Every correct answer must be supported by the text in front of you, even when you know more about the subject. A statement can be true in the world and still be wrong here, because the passage never says it. If you catch yourself thinking that is generally true, check whether the passage claims it. Often it does not."
+        },
+        {
+          "heading": "Predict before you look",
+          "body": "Cover the choices, decide your answer in a few words, then uncover them. The choice closest to your prediction is usually right, and the rest are easier to reject. This habit also protects you from the most attractive wrong answer, which repeats the passage's own words but connects them the wrong way."
+        },
+        {
+          "heading": "Match the strength of the words",
+          "body": "Choices with all, always, never, only or proves are usually wrong about a short passage, because a few sentences rarely support an absolute claim. Choices with some, often, may or suggests are easier to defend. Match the strength of the answer to the strength of the passage, and prefer the more careful wording when both seem possible."
+        }
+      ],
+      "keyFacts": [
+        "Read the entire passage once before looking at the question.",
+        "The main idea is a sentence about the topic, not the topic itself.",
+        "Every correct answer must be supported by the text, not by general knowledge.",
+        "Absolute words such as all, never and only rarely fit a short passage.",
+        "A choice can repeat passage words and still be wrong if it connects them incorrectly."
+      ],
+      "example": {
+        "prompt": "A passage explains that Roman roads were built in drained layers with a crowned surface, and concludes that this construction is why some routes survived for centuries.",
+        "steps": [
+          "Topic: Roman road construction.",
+          "What the author says about it: the layered, drained design is what made the roads last.",
+          "Reject a choice that only calls Roman roads a large network, because that is topic only.",
+          "Reject a choice claiming Romans invented drainage, which the passage never says.",
+          "Keep the choice that connects construction method to durability."
+        ],
+        "answer": "The main idea is that the construction method made Roman roads durable."
+      },
+      "checkIds": ["pc-c-01", "pc-c-02", "pc-c-03", "pc-c-04"]
+    },
+    {
+      "id": "pc-2",
+      "title": "Questions That Reward Care",
+      "summary": "Identify the type of question first, then answer only what it asks.",
+      "minutes": 14,
+      "plainEnglish": "Most wrong answers come from answering a different kind of question than the one asked. Check the stem first: does it ask what the text says, what it suggests, what a word means, or why the author wrote it? Then answer exactly that.",
+      "analogy": "It is like following a recipe: if the step says stir, adding salt is the wrong move even if the dish could use salt.",
+      "visual": {
+        "kind": "numberLine",
+        "title": "Inference is one careful step past the text",
+        "values": [0, 3, 1],
+        "labels": ["stated", "one step", "two steps", "too far"]
+      },
+      "commonMistakes": [
+        "Answering an inference question with a detail that is simply stated.",
+        "Accepting an inference that needs two or three logical hops to work.",
+        "Using a familiar dictionary meaning instead of the meaning in that sentence."
+      ],
+      "sections": [
+        {
+          "heading": "Read the stem before the choices",
+          "body": "According to the passage means the answer is stated directly. Implies or suggests means you take one small step past the words. Author's purpose asks why the passage was written, not what it says. Answering an inference question with a detail, or a detail question with a guess, is the most common way to lose points here."
+        },
+        {
+          "heading": "Detail questions send you back",
+          "body": "A detail question names something specific, and the answer sits in one or two sentences. Find those sentences and read them again instead of trusting memory. Wrong choices usually swap two details from the passage: the right number with the wrong object, or the right cause with the wrong effect. Checking the sentence word for word catches those swaps."
+        },
+        {
+          "heading": "Inference: exactly one step",
+          "body": "A valid inference follows so directly that almost everyone would agree with it. If your reasoning needs two or three connections, the choice has gone too far. Words like likely, probably and suggests in the stem give you permission to reason. A stem that says proves does not, because a few sentences rarely prove anything."
+        },
+        {
+          "heading": "Vocabulary in context",
+          "body": "When a question asks what a word most nearly means, put each option back into the sentence and keep the one that preserves the meaning. The definition you already know may not be the sense being used. Nearby words usually carry the clue: a contrast word like but, or a cause word like because, tells you which way the sentence leans."
+        },
+        {
+          "heading": "Tone and purpose",
+          "body": "Tone questions ask about attitude: balanced, critical, enthusiastic, cautious or resigned. Purpose questions ask about the writer's aim: to explain, warn, compare, argue or describe a process. Look at verbs and qualifiers, not just the subject. A passage full of may, suggests and some is cautious, not confident, even if the topic sounds exciting."
+        },
+        {
+          "heading": "Eliminate the extremes first",
+          "body": "Cross out any option that is more absolute, more emotional or broader than the passage, then compare what remains. If two options survive, one of them answers a slightly different question. Reread the stem and choose the one that answers the question actually asked, not the one that sounds most like the passage."
+        }
+      ],
+      "keyFacts": [
+        "According to means stated; implies means one careful step beyond the text.",
+        "Detail answers can be checked word for word in the passage.",
+        "A valid inference needs only one step of reasoning.",
+        "Substitute a vocabulary option into the original sentence to test it.",
+        "Eliminate absolute, emotional and overbroad choices before comparing the rest."
+      ],
+      "example": {
+        "prompt": "A passage says the company added a second shift, and that output rose while the defect rate fell.",
+        "steps": [
+          "The question asks what can be inferred, not what is stated.",
+          "The stated facts are the added shift, higher output and fewer defects.",
+          "One step: adding the shift did not hurt quality.",
+          "A choice claiming the shift caused every improvement goes too far.",
+          "Keep the modest, supported inference."
+        ],
+        "answer": "It can be inferred that expanding production did not come at the cost of quality."
+      },
+      "checkIds": ["pc-c-05", "pc-c-06", "pc-c-07", "pc-c-08"]
+    },
+    {
+      "id": "pc-3",
+      "title": "Passages Under Time Pressure",
+      "summary": "Spend the clock where it pays, and never let one dense passage eat the subtest.",
+      "minutes": 13,
+      "plainEnglish": "You get 27 minutes for 10 questions, which is about two and a half minutes each, so time is not really the enemy. The danger is sinking six minutes into one dense passage. Read once, answer, flag what fights you, and come back with the time you saved.",
+      "analogy": "It is like packing a suitcase: there is enough room, but not if you spend all of it on one pair of shoes.",
+      "visual": {
+        "kind": "percentBar",
+        "title": "A 2 minute average leaves 7 minutes spare",
+        "values": [74],
+        "labels": ["20 of 27 minutes planned"]
+      },
+      "commonMistakes": [
+        "Rereading a passage three times instead of answering and moving on.",
+        "Leaving an item blank, which scores the same as a wrong answer but removes your chance.",
+        "Jumping between passages and losing the context each time."
+      ],
+      "sections": [
+        {
+          "heading": "You have more time than it feels",
+          "body": "Paragraph Comprehension gives you 27 minutes for 10 questions, far more per item than Word Knowledge gets. That is a gift and a trap. Budget about two minutes per question, which leaves several minutes spare, and check the count as you go. A steady pace beats a fast start and a panicked finish."
+        },
+        {
+          "heading": "One passage at a time",
+          "body": "Read a passage once, all the way through, at a pace that lets you follow the argument. Then answer its questions in the order given, and only then move to the next passage. Jumping between passages forces you to rebuild the context each time, which is where minutes disappear without any answers to show for them."
+        },
+        {
+          "heading": "True but not asked",
+          "body": "Wrong choices are often factually correct statements the passage does not support, or statements that answer a different question. Test each candidate against the stem, not just against the passage. Asking does this answer what was asked? removes more wrong answers than any other single habit on this subtest."
+        },
+        {
+          "heading": "Two passes, not two reads",
+          "body": "On the first pass, answer everything you can within about ninety seconds per item. Flag the passage whose subject or wording is fighting you. On the second pass, return to the flagged items with the time you banked. A flag is a scheduling decision, not a failure, and it keeps one hard passage from swallowing the section."
+        },
+        {
+          "heading": "When you must guess",
+          "body": "Eliminate at least one option, then choose among the rest. Prefer the choice supported by a specific sentence, and distrust absolute language. Never leave a blank: an unanswered item scores exactly the same as a wrong one, so a reasoned guess is always worth more than nothing. Guess early enough to spend your last minute on a real question."
+        },
+        {
+          "heading": "Use the clock and counter",
+          "body": "The clock and the item counter tell you whether you are ahead. If you are behind, shorten your reads slightly rather than skipping items, and take the two-pass approach on the remaining passages. Speed comes from trusting the method, not from reading every passage twice."
+        }
+      ],
+      "keyFacts": [
+        "Paragraph Comprehension allows roughly two minutes per item, and 27 minutes total.",
+        "Finish one passage before starting the next.",
+        "A true statement that the passage does not support is still a wrong answer.",
+        "Flag hard passages and return to them rather than stalling.",
+        "Always guess rather than leaving an item blank."
+      ],
+      "example": {
+        "prompt": "With four items left and three minutes on the clock, one passage is dense and two questions are unclear.",
+        "steps": [
+          "Answer the clear items in that passage first and commit to them.",
+          "For the two unclear items, eliminate one option each.",
+          "Choose the remaining option that is supported by a specific sentence.",
+          "Move on; do not reread the whole passage a third time."
+        ],
+        "answer": "Bank the clear answers, make a supported guess on the rest, and protect the clock."
+      },
+      "checkIds": ["pc-c-09", "pc-c-10", "pc-c-11", "pc-c-12"]
+    }
+  ]
+}

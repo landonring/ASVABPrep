@@ -1,0 +1,196 @@
+{
+  "subtest": "ei",
+  "lessons": [
+    {
+      "id": "ei-1",
+      "title": "Electrical Fundamentals",
+      "summary": "Current, voltage and resistance explained from scratch, then Ohm's law and power applied to series and parallel circuits.",
+      "minutes": 14,
+      "plainEnglish": "Voltage is the push, current is the flow, and resistance is what slows the flow down. Ohm's law connects the three, so knowing any two lets you find the third.",
+      "analogy": "It works like a garden hose: pressure at the tap, gallons per minute through the hose, and a kink that resists the flow.",
+      "visual": {
+        "kind": "circuit",
+        "title": "A series circuit has one path, so the same current flows everywhere",
+        "values": [],
+        "labels": ["series"]
+      },
+      "commonMistakes": [
+        "Multiplying voltage and resistance when the question asks for current: divide instead.",
+        "Adding resistances in parallel, which makes the total smaller rather than larger.",
+        "Mixing up the units: volts for voltage, amperes for current, ohms for resistance."
+      ],
+      "sections": [
+        {
+          "heading": "Current, voltage and resistance",
+          "body": "Think of water in pipes. Voltage is the pressure pushing the water. Current is how much water flows past a point each second, measured in amperes. Resistance is a narrow section of pipe slowing the flow, measured in ohms.\n\nKeep the three separate. Most wrong answers come from mixing up which one the question asks about."
+        },
+        {
+          "heading": "Ohm's law",
+          "body": "V = I × R ties the three together. Rearranged, I = V / R and R = V / I. Know any two and the third is one multiplication or division away.\n\nNumbers on this subtest divide cleanly. Do the arithmetic once, then check the size: a small resistance with a large voltage must give a large current."
+        },
+        {
+          "heading": "Electrical power",
+          "body": "Power is the rate of energy use, measured in watts. The base formula is P = V × I. Substituting Ohm's law gives P = I² × R and P = V² / R.\n\nA 12 V circuit drawing 2 A uses 24 W. If a question gives watts and volts, current is P / V."
+        },
+        {
+          "heading": "Series circuits",
+          "body": "A series circuit has one path, so the same current flows through every part. Voltage divides across the parts and the larger resistance takes the larger share.\n\nTotal resistance is the plain sum: 5 ohms + 7 ohms = 12 ohms. Adding a resistor in series always reduces current, and one open part stops the whole circuit."
+        },
+        {
+          "heading": "Parallel circuits",
+          "body": "Parallel branches share the same voltage and the current splits between them. Total resistance is lower than the smallest branch, because each new path gives current another route.\n\nFor two resistors, R = (R1 × R2) / (R1 + R2). Two 6 ohm resistors give 3 ohms, and two equal resistors always give half of one."
+        },
+        {
+          "heading": "Direct and alternating current",
+          "body": "Direct current flows one way, as from a battery. Alternating current reverses direction many times a second, as from a wall outlet. U.S. household power is AC at about 120 V and 60 Hz.\n\nA transformer changes voltage only with AC, which is why power lines use alternating current."
+        }
+      ],
+      "keyFacts": [
+        "Current is measured in amperes, voltage in volts, resistance in ohms.",
+        "Series: the same current everywhere, resistances add.",
+        "Parallel: the same voltage on every branch, total resistance is lower than any branch.",
+        "Power is P = V × I, or P = I² × R.",
+        "Two equal resistors in parallel give half of one."
+      ],
+      "formula": "V = I × R     I = V / R     P = V × I     R (two in parallel) = (R1 × R2) / (R1 + R2)",
+      "example": {
+        "prompt": "A 12 V battery is connected across a 4 ohm resistor. Find the current and the power used.",
+        "steps": [
+          "Write what is known: V = 12 V, R = 4 ohms.",
+          "Current: I = V / R = 12 / 4 = 3 A.",
+          "Power: P = V × I = 12 × 3 = 36 W.",
+          "Check: 3 A through 4 ohms also gives P = 9 × 4 = 36 W, so the answer agrees."
+        ],
+        "answer": "3 A and 36 W"
+      },
+      "checkIds": ["ei-c-01", "ei-c-02", "ei-c-03", "ei-c-04"]
+    },
+    {
+      "id": "ei-2",
+      "title": "Components and Devices",
+      "summary": "What each common part does, how its value is marked, and which unit measures it.",
+      "minutes": 13,
+      "plainEnglish": "Every electronic part has one job. A resistor limits current, a capacitor stores charge, a diode lets current through one way, and a transistor switches or amplifies. Learn the job and its unit and most questions answer themselves.",
+      "analogy": "A circuit is a crew: the resistor slows the traffic, the capacitor holds a bucket of charge, and the diode is a one-way gate.",
+      "visual": {
+        "kind": "atom",
+        "title": "Diodes and transistors are built from doped semiconductor atoms",
+        "values": [4, 4],
+        "labels": ["nucleus", "4 outer electrons"]
+      },
+      "commonMistakes": [
+        "Reading the resistor color bands in the wrong order or skipping the multiplier band.",
+        "Believing a capacitor stores current; it stores charge.",
+        "Thinking a transformer will change a battery's DC voltage."
+      ],
+      "sections": [
+        {
+          "heading": "Resistors",
+          "body": "Resistors limit current and drop voltage. Color bands give the value: the first two bands are digits, the third is the multiplier, and a fourth band is tolerance.\n\nDigits run black 0, brown 1, red 2, orange 3, yellow 4, green 5, blue 6, violet 7, gray 8, white 9. Red, red, brown reads 2, 2, times 10, so 220 ohms. A potentiometer is an adjustable resistor, used as a volume control."
+        },
+        {
+          "heading": "Capacitors and inductors",
+          "body": "A capacitor stores energy in an electric field between two plates, and its unit is the farad (F). It blocks steady DC while letting changing signals through, which is why capacitors are used for filtering and timing.\n\nAn inductor is a coil that stores energy in a magnetic field, measured in henries (H). It resists changes in current. Both parts are rated for a maximum voltage as well as a value."
+        },
+        {
+          "heading": "Diodes and transistors",
+          "body": "A diode is a one-way valve for current: it conducts from anode to cathode and blocks the reverse direction. Rectifiers use diodes to turn AC into DC, and a light-emitting diode gives light when forward biased.\n\nDiodes and transistors are made from silicon, where each atom shares four outer electrons. A transistor has three terminals and lets a small control current switch a much larger one."
+        },
+        {
+          "heading": "Switches, relays and protection",
+          "body": "A switch makes or breaks a circuit by hand. A relay does the same job electrically: a small current energizes a coil, the coil pulls a movable contact, and a separate, heavier circuit is switched on or off. That isolation is the point of a relay.\n\nA fuse contains a strip that melts on excessive current; a circuit breaker trips instead and can be reset. Both protect the wiring from overheating."
+        },
+        {
+          "heading": "Transformers and batteries",
+          "body": "A transformer has two coils sharing a magnetic core. It steps voltage up or down with almost no power loss, but it works only on alternating current, because a steady DC voltage produces no changing magnetic field.\n\nA battery converts chemical energy into electrical energy. Cells in series add voltage; cells in parallel add current capacity while keeping the same voltage."
+        },
+        {
+          "heading": "Markings and wire",
+          "body": "Component markings tell you what a part can take. Resistors show resistance and tolerance, capacitors show capacitance and voltage rating, and batteries show voltage and amp-hour capacity.\n\nWire is sized by gauge, and lower gauge numbers mean thicker wire that carries more current. Insulation color is a code, not a guarantee: confirm with a meter before working on a circuit."
+        }
+      ],
+      "keyFacts": [
+        "Resistor bands: the first two are digits, the third is the multiplier.",
+        "Capacitance is in farads, inductance in henries.",
+        "A diode conducts in one direction only.",
+        "A transformer needs alternating current to change voltage.",
+        "Lower wire gauge number means thicker wire."
+      ],
+      "formula": "resistance from bands = (digit1 digit2) × 10^(multiplier)",
+      "example": {
+        "prompt": "A resistor is banded brown, black, red. What is its value?",
+        "steps": [
+          "First band brown is 1.",
+          "Second band black is 0, so the digits are 10.",
+          "Third band red is a multiplier of 100.",
+          "10 × 100 = 1000 ohms, or 1 kilohm."
+        ],
+        "answer": "1000 ohms, that is 1 kilohm"
+      },
+      "checkIds": ["ei-c-05", "ei-c-06", "ei-c-07", "ei-c-08"]
+    },
+    {
+      "id": "ei-3",
+      "title": "Measurement, Wiring and Safety",
+      "summary": "Using a multimeter correctly, finding faults, and staying safe around live circuits.",
+      "minutes": 12,
+      "plainEnglish": "A meter tells you what a circuit is doing, but only if you connect it correctly: voltage across the part, current through the circuit, resistance with the power off. Safety comes down to one habit: never touch a conductor you have not tested.",
+      "analogy": "Testing a circuit is like checking a hose: pressure at the tap, flow through the hose, and a blockage found with the water shut off.",
+      "visual": {
+        "kind": "circuit",
+        "title": "A voltmeter sits across the load, in parallel with it",
+        "values": [],
+        "labels": ["parallel"]
+      },
+      "commonMistakes": [
+        "Measuring resistance while the circuit is still powered.",
+        "Connecting an ammeter in parallel across a load instead of in series.",
+        "Trusting a wall switch and working on a circuit that is still live."
+      ],
+      "sections": [
+        {
+          "heading": "Voltage, current and resistance measurements",
+          "body": "A voltmeter measures the difference in electrical pressure between two points, so it connects in parallel across the part being tested. An ammeter measures current through a circuit, so it connects in series and the circuit is broken to insert it.\n\nAn ohmmeter needs the circuit unpowered. A multimeter combines all three, and the dial must match the quantity before the probes touch anything."
+        },
+        {
+          "heading": "Continuity tests and short circuits",
+          "body": "A continuity test checks that a path is complete. With power off, a good connection reads near zero ohms, and an open circuit reads infinite resistance.\n\nA short circuit is an unintended low-resistance path that bypasses the load. Current rises sharply, wiring heats, and protection should open the circuit. Shorts are usually caused by damaged insulation or a conductor touching a frame."
+        },
+        {
+          "heading": "Grounding and shock",
+          "body": "Ground provides a low-resistance path back to the source so that fault current trips a breaker instead of energizing a metal case. The green or bare conductor in house wiring is the equipment ground.\n\nWhat injures a person is current through the body, not voltage by itself, but higher voltage drives more current through the same skin resistance. Wet skin resists far less than dry skin."
+        },
+        {
+          "heading": "Soldering",
+          "body": "A good solder joint is shiny and smooth. Heat the joint with the iron for a second or two, then feed solder into the joint, not onto the iron tip. Remove the solder first, then the iron.\n\nA cold joint looks dull and grainy and makes an unreliable connection. Clean the tip, tin it lightly, and avoid moving the parts until the solder has set."
+        },
+        {
+          "heading": "Reading a schematic",
+          "body": "A schematic shows connections, not physical layout. Lines are wires, a zigzag is a resistor, two parallel plates are a capacitor, a triangle against a bar is a diode, and a coil is an inductor or relay winding.\n\nFollow the path from the source through the load and back. Switches in series must all be closed; components in parallel give current more than one route."
+        },
+        {
+          "heading": "Conductors, insulators and house wiring",
+          "body": "Copper and aluminum conduct well; rubber, glass, ceramic and most plastics insulate. Wire gauge and insulation rating must match the current and the environment.\n\nHouse circuits are wired in parallel so each outlet receives full voltage and can be switched independently. Never work on a live circuit: shut off the breaker, then verify with a meter before touching any conductor."
+        }
+      ],
+      "keyFacts": [
+        "Voltmeter in parallel, ammeter in series, ohmmeter on a dead circuit.",
+        "Continuity reads near zero ohms on a good path.",
+        "A short is a low-resistance bypass of the load.",
+        "Ground carries fault current so protection operates.",
+        "Heat the joint, not the solder on the iron tip."
+      ],
+      "formula": "R (measured) = V / I",
+      "example": {
+        "prompt": "An electrician measures 120 V across a heater and 10 A through it. What is the heater's resistance?",
+        "steps": [
+          "Use the form of Ohm's law solved for resistance: R = V / I.",
+          "Substitute: R = 120 / 10.",
+          "R = 12 ohms."
+        ],
+        "answer": "12 ohms"
+      },
+      "checkIds": ["ei-c-09", "ei-c-10", "ei-c-11", "ei-c-12"]
+    }
+  ]
+}

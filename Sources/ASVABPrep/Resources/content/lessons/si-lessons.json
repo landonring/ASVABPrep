@@ -1,0 +1,198 @@
+{
+  "subtest": "si",
+  "lessons": [
+    {
+      "id": "si-1",
+      "title": "Hand Tools and Measuring",
+      "summary": "Pick the tool that fits the part, and measure so the cut is right the first time.",
+      "minutes": 12,
+      "plainEnglish": "Most tool damage comes from using the wrong size, not from working hard. A wrench or socket that fits the whole head turns it cleanly. One that is too small, or that only grabs the corners, slips and rounds the metal.",
+      "analogy": "A wrench that is one size too big is like wearing boots two sizes up: you have no control and you damage what you are working on.",
+      "visual": {
+        "kind": "fraction",
+        "title": "A 5/8 inch wrench is 0.625 inch across",
+        "values": [5, 8],
+        "labels": ["5 shaded parts", "8 equal parts"]
+      },
+      "commonMistakes": [
+        "Using a 12-point socket on a rounded bolt, which only touches the damaged corners.",
+        "Reading a fraction as a decimal by dividing the wrong way: 5/8 is 0.625, not 1.6.",
+        "Using a torque wrench to break a stuck bolt loose and knocking it out of calibration."
+      ],
+      "sections": [
+        {
+          "heading": "The right size does less damage",
+          "body": "Most shop damage comes from the wrong size, not from hard work. A tool that is too small slips and rounds the part. Measure the part first, then pick the tool that fits it fully. Read the size stamped on the tool, not the size you remember. When a fastener and a wrench both show a fraction, they must match exactly."
+        },
+        {
+          "heading": "Wrenches are sized in fractions",
+          "body": "Wrenches are sized in fractions of an inch or in millimeters. A 5/8 wrench means five of eight equal parts of an inch, which is 0.625 inch. Open-end wrenches grip two flats and fit where there is little room to swing. Box-end wrenches surround all six flats and resist slipping. Combination wrenches have one of each. Match inch tools to inch bolts."
+        },
+        {
+          "heading": "Sockets and ratchets",
+          "body": "A socket fits over the whole bolt head and turns with a ratchet. Six-point sockets grip six flat surfaces and are safer on rusted bolts. Twelve-point sockets index faster in tight spots but contact the corners. Use an extension to reach, not to add force, and pull the handle toward you so the socket stays square on the fastener."
+        },
+        {
+          "heading": "Screwdrivers and hammers",
+          "body": "A screwdriver must match the slot. A Phillips tip is cross-shaped and lifts out under too much torque by design. A flat tip fits one straight slot, and a tip that is too small damages the head. Hammers drive and pull nails: the face strikes and the claw pulls. Hold a hammer near the end of the handle and let the head fall."
+        },
+        {
+          "heading": "Pliers and cutters",
+          "body": "Pliers grip, bend and cut. Lineman's pliers twist wire, needle-nose pliers reach into tight spaces, and diagonal cutters trim wire flush. Locking pliers clamp a part so you can work on it. Pliers are not for heavy torque on a bolt, because the jaws round the corners. Insulated handles protect you only on tools rated for that voltage."
+        },
+        {
+          "heading": "Squares, levels and calipers",
+          "body": "A tape measure reads length, and its hook slides on purpose so inside and outside measurements both work. A caliper measures outside, inside and depth. A micrometer measures small diameters very precisely. A try square checks a right angle, a level checks level and plumb, and a feeler gauge measures a narrow gap such as a spark plug gap."
+        },
+        {
+          "heading": "Torque: tight enough, not tighter",
+          "body": "A torque wrench measures twisting force so a bolt is tight enough without being stretched. Click-type wrenches release at the set value. Tighten in the order the manufacturer gives so a gasket loads evenly. Use a torque wrench only to tighten to a value, never to break a bolt loose, and set it back to its lowest setting after use."
+        }
+      ],
+      "keyFacts": [
+        "5/8 inch means 0.625 inch.",
+        "Six-point sockets grip a damaged bolt better than twelve-point.",
+        "Files cut on the push stroke.",
+        "More teeth per inch on a hacksaw suit thin or hard metal.",
+        "A torque wrench tightens to a value; it does not loosen."
+      ],
+      "formula": "5/8 inch = 5 ÷ 8 = 0.625 inch",
+      "example": {
+        "prompt": "A rusted hex bolt is partially rounded. Which combination is most likely to remove it without more damage?",
+        "steps": [
+          "A 12-point socket contacts the corners, which are already damaged.",
+          "A 6-point socket grips the flats, which are still intact.",
+          "A breaker bar adds leverage in a controlled direction."
+        ],
+        "answer": "A 6-point socket with a breaker bar, pulled steadily."
+      },
+      "checkIds": ["si-c-01", "si-c-02", "si-c-03", "si-c-04"]
+    },
+    {
+      "id": "si-2",
+      "title": "Power Tools and Fasteners",
+      "summary": "What each power tool does, how it hurts people, and which fastener holds in which material.",
+      "minutes": 11,
+      "plainEnglish": "Power tools cut and drill faster than you can pull your hand back, so the work must be clamped and the guard must stay on. Fasteners are chosen by the material: wood screws for wood, machine screws for metal, and an anchor when the wall behind the surface is hollow.",
+      "analogy": "An anchor is a boat hook behind the wall: the load pulls it tight against the back of the panel instead of pulling the screw straight out.",
+      "visual": {
+        "kind": "gear",
+        "title": "A bigger gear turns slower but pushes harder",
+        "values": [12, 36],
+        "labels": ["motor 12 teeth", "output 36 teeth"]
+      },
+      "commonMistakes": [
+        "Forcing a dull bit, which overheats it and burns the hole.",
+        "Using a drywall anchor in a ceiling or for a heavy load that needs a stud.",
+        "Wearing gloves while using a drill press or lathe, where they can catch."
+      ],
+      "sections": [
+        {
+          "heading": "Power tools are fast, so plan first",
+          "body": "A power tool spins or cuts much faster than you can react. Set the work so it cannot move, keep your hands clear of the cutting line, and keep every guard in place. Let the tool reach full speed before it touches material, and let the tool do the cutting. Pushing hard overheats the bit or blade and makes it grab."
+        },
+        {
+          "heading": "Drills and bits",
+          "body": "A drill spins a bit to make a hole. The chuck grips the bit, and a keyless chuck tightens by hand. High-speed steel bits cut wood and metal, masonry bits have a carbide tip for brick and concrete, and spade bits bore big holes in wood. Drill a pilot hole before driving a screw into hardwood or near an edge so the wood does not split."
+        },
+        {
+          "heading": "Saws",
+          "body": "A circular saw makes straight cuts with a round blade. More teeth give a smoother, slower cut. A reciprocating saw pushes a short blade in and out for demolition and tight spaces. A miter saw cuts accurate angles. Let the blade reach full speed first, keep the guard on, and never reach across a running blade to clear scrap."
+        },
+        {
+          "heading": "Screws and bolts",
+          "body": "A wood screw has coarse threads and a sharp point that bites into wood. A machine screw has even threads and needs a nut or a tapped hole. A sheet metal screw cuts its own threads in thin metal. Drywall screws have a bugle head that dimples the board. Bolts are graded for strength, and washers spread the load under the head."
+        },
+        {
+          "heading": "Anchors and rivets",
+          "body": "The right anchor depends on what is behind the surface. In solid masonry, a wedge anchor expands as you tighten it. In a hollow wall, a toggle bolt opens behind the panel and clamps it. A pop rivet joins sheet material from one side when you cannot reach the back. Pick the anchor for the load, not the one in the drawer."
+        },
+        {
+          "heading": "Adhesives",
+          "body": "Glue is a fastener with no hole. Wood glue needs clean, close-fitting joints held under clamp pressure. Epoxy bonds unlike materials and fills small gaps. Construction adhesive bridges larger gaps and holds heavy panels. Cyanoacrylate sets in seconds but is brittle. A joint that is loose or dirty will fail whatever the glue promises."
+        }
+      ],
+      "keyFacts": [
+        "Masonry bits have carbide tips.",
+        "More teeth on a saw blade means a smoother, slower cut.",
+        "Pilot holes prevent splitting in hardwood.",
+        "Toggle bolts are for hollow walls; wedge anchors for solid masonry.",
+        "Keep the grinder guard on and stand clear of the wheel."
+      ],
+      "formula": "larger bit or blade = slower spindle speed",
+      "example": {
+        "prompt": "You need to hang a shelf bracket on a hollow drywall wall where no stud is available. What fastener fits?",
+        "steps": [
+          "Drywall alone cannot hold a screw under a load.",
+          "The fastener must spread its load behind the panel.",
+          "A toggle bolt opens behind the wall and clamps the panel."
+        ],
+        "answer": "A toggle bolt sized for the load."
+      },
+      "checkIds": ["si-c-05", "si-c-06", "si-c-07", "si-c-08"]
+    },
+    {
+      "id": "si-3",
+      "title": "Materials, Welding and Shop Safety",
+      "summary": "What lumber and sheet goods really measure, how metal is joined, and the habits that keep a shop safe.",
+      "minutes": 12,
+      "plainEnglish": "Building materials are sold by names that hide their real size, so a 2x4 is actually about 1.5 by 3.5 inches. Each material fails in its own way: MDF swells when wet, galvanized steel gives off toxic fumes when welded, and fine wood dust can ignite.",
+      "analogy": "A nominal size is like a shoe size on the box: the number on the label is not the exact measurement you get.",
+      "visual": {
+        "kind": "areaGrid",
+        "title": "A 3 by 4 foot sheet covers 12 square feet",
+        "values": [3, 4],
+        "labels": ["3 ft × 4 ft = 12 sq ft"]
+      },
+      "commonMistakes": [
+        "Ordering lumber by nominal size and expecting a full 2 inches by 4 inches.",
+        "Welding galvanized steel indoors without ventilation.",
+        "Wearing gloves near a spinning chuck or blade."
+      ],
+      "sections": [
+        {
+          "heading": "Lumber sizes are not what they say",
+          "body": "Lumber is sold by its rough size, before planing. A 2x4 actually measures about 1.5 by 3.5 inches, and a 1x6 measures about 0.75 by 5.5 inches. Hardwood comes from broad-leaf trees such as oak and maple. Softwood comes from cone-bearing trees such as pine and fir. A board is strongest along its length and splits easily across it."
+        },
+        {
+          "heading": "Sheet goods are glued, not grown",
+          "body": "Plywood is thin layers of wood glued with the grain turned in alternating directions, which resists splitting. MDF is fine fiber pressed with resin: smooth and dense, but it swells when wet and holds screws poorly at the edge. Particleboard is coarser and weaker. OSB uses large flakes and is common for sheathing. Where a fastener must hold, solid wood is better."
+        },
+        {
+          "heading": "Metal and welding",
+          "body": "Steel is strong and weldable. Aluminum is light and conducts heat well. Galvanized steel carries a zinc coating that resists rust. Welding melts the metal and usually adds a filler rod while gas or flux keeps air away from the puddle. Never weld galvanized steel without strong ventilation, because the coating gives off toxic fumes. Grinding throws sparks far enough to start a fire."
+        },
+        {
+          "heading": "Measuring material",
+          "body": "Sheet goods are sold by the sheet, and prices are often per square foot. A 4 by 8 foot sheet covers 32 square feet, because 4 times 8 is 32. A board foot is 144 cubic inches, or a piece 1 inch thick by 12 inches square. Measure twice, subtract the kerf the saw blade removes, and mark from the same end every time."
+        },
+        {
+          "heading": "Protective gear",
+          "body": "Safety glasses are the minimum, because most eye injuries come from small particles. Wear a face shield over glasses when grinding. Protect your ears around saws and routers. Gloves protect against abrasion and chemicals, but never wear them near a spinning tool where they can catch and pull your hand in. A respirator must match the hazard, not just feel comfortable."
+        },
+        {
+          "heading": "Dust, fumes and lifting",
+          "body": "Wood dust is a health hazard and a fire hazard. Fine dust floating in air can ignite, and solvent fumes are heavier than air, so they travel along the floor toward a pilot light. Lockout means the power is off and locked before anyone reaches into a machine. For lifting, bend at the knees, keep the load close, and never twist while carrying."
+        }
+      ],
+      "keyFacts": [
+        "A nominal 2x4 measures about 1.5 by 3.5 inches.",
+        "Plywood alternates grain direction; MDF swells when wet.",
+        "Never weld galvanized steel without strong ventilation.",
+        "Gloves must not be worn near spinning tools.",
+        "A 4 by 8 sheet is 32 square feet."
+      ],
+      "formula": "board feet = (thickness in × width in × length in) ÷ 144",
+      "example": {
+        "prompt": "A board must be cut to exactly 30 inches four times. What is the reliable method?",
+        "steps": [
+          "Measuring from a different end each time compounds error.",
+          "Set a stop or mark all four pieces from the same reference end.",
+          "Cut to the marked line and check the first piece before cutting the rest."
+        ],
+        "answer": "Measure all four from the same end and cut to a stop."
+      },
+      "checkIds": ["si-c-09", "si-c-10", "si-c-11", "si-c-12"]
+    }
+  ]
+}

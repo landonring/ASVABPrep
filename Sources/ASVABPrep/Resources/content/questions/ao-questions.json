@@ -1,0 +1,833 @@
+{
+  "subtest": "ao",
+  "questions": [
+    {
+      "id": "ao-001",
+      "lesson": "ao-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Which figure is made by joining the two pieces exactly as shown?",
+      "answer": 0,
+      "explanation": "A square and a right triangle joined along the triangle's long leg. The wrong choices mirror or rotate a piece, or leave a gap.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "square",
+            "size": 0.52
+          },
+          {
+            "shape": "triangle",
+            "size": 0.44
+          }
+        ],
+        "layout": "sideBySide",
+        "join": "edge"
+      }
+    },
+    {
+      "id": "ao-002",
+      "lesson": "ao-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Which figure is made by joining the two pieces exactly as shown?",
+      "answer": 1,
+      "explanation": "The notch in the square lines up with the point of the triangle. The wrong choices mirror or rotate a piece, or leave a gap.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "notchedSquare",
+            "size": 0.52
+          },
+          {
+            "shape": "triangle",
+            "size": 0.44
+          }
+        ],
+        "layout": "sideBySide",
+        "join": "edge"
+      }
+    },
+    {
+      "id": "ao-003",
+      "lesson": "ao-3",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Which figure is made by joining the two pieces exactly as shown?",
+      "answer": 2,
+      "explanation": "The square fits against the inner corner of the L. The wrong choices mirror or rotate a piece, or leave a gap.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "lShape",
+            "size": 0.52
+          },
+          {
+            "shape": "square",
+            "size": 0.44
+          }
+        ],
+        "layout": "sideBySide",
+        "join": "edge"
+      }
+    },
+    {
+      "id": "ao-004",
+      "lesson": "ao-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Which figure is made by joining the two pieces exactly as shown?",
+      "answer": 3,
+      "explanation": "The wedge sits on the flat top edge of the triangle. The wrong choices mirror or rotate a piece, or leave a gap.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "triangle",
+            "size": 0.52
+          },
+          {
+            "shape": "wedge",
+            "size": 0.44
+          }
+        ],
+        "layout": "stacked",
+        "join": "edge"
+      }
+    },
+    {
+      "id": "ao-005",
+      "lesson": "ao-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Which figure is made by joining the two pieces exactly as shown?",
+      "answer": 0,
+      "explanation": "The flat side of the half circle meets the edge of the full circle. The wrong choices mirror or rotate a piece, or leave a gap.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "halfCircle",
+            "size": 0.52
+          },
+          {
+            "shape": "circle",
+            "size": 0.44
+          }
+        ],
+        "layout": "sideBySide",
+        "join": "edge"
+      }
+    },
+    {
+      "id": "ao-006",
+      "lesson": "ao-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Which figure is made by joining the two pieces exactly as shown?",
+      "answer": 1,
+      "explanation": "The triangle tucks into the lower point of the rhombus. The wrong choices mirror or rotate a piece, or leave a gap.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "rhombus",
+            "size": 0.52
+          },
+          {
+            "shape": "triangle",
+            "size": 0.44
+          }
+        ],
+        "layout": "offset",
+        "join": "edge"
+      }
+    },
+    {
+      "id": "ao-007",
+      "lesson": "ao-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Which figure is made by joining the two pieces exactly as shown?",
+      "answer": 2,
+      "explanation": "The square sits on the long arm of the L. The wrong choices mirror or rotate a piece, or leave a gap.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "square",
+            "size": 0.52
+          },
+          {
+            "shape": "lShape",
+            "size": 0.44
+          }
+        ],
+        "layout": "stacked",
+        "join": "edge"
+      }
+    },
+    {
+      "id": "ao-008",
+      "lesson": "ao-2",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "Which figure is made by joining the two pieces exactly as shown?",
+      "answer": 3,
+      "explanation": "The arc curves away from the square's upper corner. The wrong choices mirror or rotate a piece, or leave a gap.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "arc",
+            "size": 0.52
+          },
+          {
+            "shape": "square",
+            "size": 0.44
+          }
+        ],
+        "layout": "offset",
+        "join": "edge"
+      }
+    },
+    {
+      "id": "ao-009",
+      "lesson": "ao-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Which figure is made by joining the two pieces exactly as shown?",
+      "answer": 0,
+      "explanation": "The smaller square fills the notch exactly. The wrong choices mirror or rotate a piece, or leave a gap.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "notchedSquare",
+            "size": 0.52
+          },
+          {
+            "shape": "square",
+            "size": 0.44
+          }
+        ],
+        "layout": "sideBySide",
+        "join": "edge"
+      }
+    },
+    {
+      "id": "ao-010",
+      "lesson": "ao-1",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "Which figure is made by joining the two pieces exactly as shown?",
+      "answer": 1,
+      "explanation": "The triangle's base matches the top edge of the rhombus. The wrong choices mirror or rotate a piece, or leave a gap.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "triangle",
+            "size": 0.52
+          },
+          {
+            "shape": "rhombus",
+            "size": 0.44
+          }
+        ],
+        "layout": "stacked",
+        "join": "edge"
+      }
+    },
+    {
+      "id": "ao-011",
+      "lesson": "ao-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Which figure is made by joining the two pieces exactly as shown?",
+      "answer": 2,
+      "explanation": "The half circle meets the circle on its curved side, not its flat side. The wrong choices mirror or rotate a piece, or leave a gap.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "circle",
+            "size": 0.52
+          },
+          {
+            "shape": "halfCircle",
+            "size": 0.44
+          }
+        ],
+        "layout": "offset",
+        "join": "edge"
+      }
+    },
+    {
+      "id": "ao-012",
+      "lesson": "ao-3",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "Which figure is made by joining the two pieces exactly as shown?",
+      "answer": 3,
+      "explanation": "The wedge closes the open corner of the L. The wrong choices mirror or rotate a piece, or leave a gap.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "wedge",
+            "size": 0.52
+          },
+          {
+            "shape": "lShape",
+            "size": 0.44
+          }
+        ],
+        "layout": "sideBySide",
+        "join": "edge"
+      }
+    },
+    {
+      "id": "ao-013",
+      "lesson": "ao-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Which figure is made by joining the two pieces exactly as shown?",
+      "answer": 0,
+      "explanation": "A square and a right triangle joined along the triangle's long leg. The wrong choices mirror or rotate a piece, or leave a gap.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "square",
+            "size": 0.52
+          },
+          {
+            "shape": "triangle",
+            "size": 0.44
+          }
+        ],
+        "layout": "sideBySide",
+        "join": "edge"
+      }
+    },
+    {
+      "id": "ao-014",
+      "lesson": "ao-2",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "Which figure is made by joining the two pieces exactly as shown?",
+      "answer": 1,
+      "explanation": "The triangle fills the space between the two arms of the L. The wrong choices mirror or rotate a piece, or leave a gap.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "lShape",
+            "size": 0.52
+          },
+          {
+            "shape": "triangle",
+            "size": 0.44
+          }
+        ],
+        "layout": "offset",
+        "join": "edge"
+      }
+    },
+    {
+      "id": "ao-015",
+      "lesson": "ao-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Which figure is made by joining the two pieces exactly as shown?",
+      "answer": 2,
+      "explanation": "The flat edge of the half circle meets one side of the rhombus. The wrong choices mirror or rotate a piece, or leave a gap.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "rhombus",
+            "size": 0.52
+          },
+          {
+            "shape": "halfCircle",
+            "size": 0.44
+          }
+        ],
+        "layout": "sideBySide",
+        "join": "edge"
+      }
+    },
+    {
+      "id": "ao-016",
+      "lesson": "ao-1",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "Which figure is made by joining the two pieces exactly as shown?",
+      "answer": 3,
+      "explanation": "The wedge drops into the notch from above. The wrong choices mirror or rotate a piece, or leave a gap.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "notchedSquare",
+            "size": 0.52
+          },
+          {
+            "shape": "wedge",
+            "size": 0.44
+          }
+        ],
+        "layout": "stacked",
+        "join": "edge"
+      }
+    },
+    {
+      "id": "ao-017",
+      "lesson": "ao-2",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Which figure is made by joining the two pieces exactly as shown?",
+      "answer": 0,
+      "explanation": "A square and a right triangle joined along the triangle's long leg. The wrong choices mirror or rotate a piece, or leave a gap.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "square",
+            "size": 0.52
+          },
+          {
+            "shape": "triangle",
+            "size": 0.44
+          }
+        ],
+        "layout": "sideBySide",
+        "join": "edge"
+      }
+    },
+    {
+      "id": "ao-018",
+      "lesson": "ao-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Which figure is made by joining the two pieces exactly as shown?",
+      "answer": 1,
+      "explanation": "The notch in the square lines up with the point of the triangle. The wrong choices mirror or rotate a piece, or leave a gap.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "notchedSquare",
+            "size": 0.52
+          },
+          {
+            "shape": "triangle",
+            "size": 0.44
+          }
+        ],
+        "layout": "sideBySide",
+        "join": "edge"
+      }
+    },
+    {
+      "id": "ao-019",
+      "lesson": "ao-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Which figure is made by joining the two pieces exactly as shown?",
+      "answer": 2,
+      "explanation": "The square fits against the inner corner of the L. The wrong choices mirror or rotate a piece, or leave a gap.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "lShape",
+            "size": 0.52
+          },
+          {
+            "shape": "square",
+            "size": 0.44
+          }
+        ],
+        "layout": "sideBySide",
+        "join": "edge"
+      }
+    },
+    {
+      "id": "ao-020",
+      "lesson": "ao-2",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Which figure is made by joining the two pieces exactly as shown?",
+      "answer": 3,
+      "explanation": "The wedge sits on the flat top edge of the triangle. The wrong choices mirror or rotate a piece, or leave a gap.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "triangle",
+            "size": 0.52
+          },
+          {
+            "shape": "wedge",
+            "size": 0.44
+          }
+        ],
+        "layout": "stacked",
+        "join": "edge"
+      }
+    },
+    {
+      "id": "ao-021",
+      "lesson": "ao-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Which figure is made by joining the two pieces exactly as shown?",
+      "answer": 0,
+      "explanation": "The flat side of the half circle meets the edge of the full circle. The wrong choices mirror or rotate a piece, or leave a gap.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "halfCircle",
+            "size": 0.52
+          },
+          {
+            "shape": "circle",
+            "size": 0.44
+          }
+        ],
+        "layout": "sideBySide",
+        "join": "edge"
+      }
+    },
+    {
+      "id": "ao-022",
+      "lesson": "ao-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Which figure is made by joining the two pieces exactly as shown?",
+      "answer": 1,
+      "explanation": "The triangle tucks into the lower point of the rhombus. The wrong choices mirror or rotate a piece, or leave a gap.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "rhombus",
+            "size": 0.52
+          },
+          {
+            "shape": "triangle",
+            "size": 0.44
+          }
+        ],
+        "layout": "offset",
+        "join": "edge"
+      }
+    },
+    {
+      "id": "ao-023",
+      "lesson": "ao-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Which figure is made by joining the two pieces exactly as shown?",
+      "answer": 2,
+      "explanation": "The square sits on the long arm of the L. The wrong choices mirror or rotate a piece, or leave a gap.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "square",
+            "size": 0.52
+          },
+          {
+            "shape": "lShape",
+            "size": 0.44
+          }
+        ],
+        "layout": "stacked",
+        "join": "edge"
+      }
+    },
+    {
+      "id": "ao-024",
+      "lesson": "ao-3",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "Which figure is made by joining the two pieces exactly as shown?",
+      "answer": 3,
+      "explanation": "The arc curves away from the square's upper corner. The wrong choices mirror or rotate a piece, or leave a gap.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "arc",
+            "size": 0.52
+          },
+          {
+            "shape": "square",
+            "size": 0.44
+          }
+        ],
+        "layout": "offset",
+        "join": "edge"
+      }
+    },
+    {
+      "id": "ao-c-01",
+      "lesson": "ao-1",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "Which assembly uses both pieces without reversing either one?",
+      "answer": 0,
+      "explanation": "The triangle tucks into the lower point of the rhombus. Watch for a mirrored piece: it is the most common trap.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "rhombus",
+            "size": 0.5
+          },
+          {
+            "shape": "triangle",
+            "size": 0.46
+          }
+        ],
+        "layout": "offset",
+        "join": "corner"
+      }
+    },
+    {
+      "id": "ao-c-02",
+      "lesson": "ao-1",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "Which assembly uses both pieces without reversing either one?",
+      "answer": 1,
+      "explanation": "The square sits on the long arm of the L. Watch for a mirrored piece: it is the most common trap.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "square",
+            "size": 0.5
+          },
+          {
+            "shape": "lShape",
+            "size": 0.46
+          }
+        ],
+        "layout": "stacked",
+        "join": "corner"
+      }
+    },
+    {
+      "id": "ao-c-03",
+      "lesson": "ao-1",
+      "difficulty": 3,
+      "check": true,
+      "prompt": "Which assembly uses both pieces without reversing either one?",
+      "answer": 2,
+      "explanation": "The arc curves away from the square's upper corner. Watch for a mirrored piece: it is the most common trap.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "arc",
+            "size": 0.5
+          },
+          {
+            "shape": "square",
+            "size": 0.46
+          }
+        ],
+        "layout": "offset",
+        "join": "corner"
+      }
+    },
+    {
+      "id": "ao-c-04",
+      "lesson": "ao-1",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "Which assembly uses both pieces without reversing either one?",
+      "answer": 3,
+      "explanation": "The smaller square fills the notch exactly. Watch for a mirrored piece: it is the most common trap.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "notchedSquare",
+            "size": 0.5
+          },
+          {
+            "shape": "square",
+            "size": 0.46
+          }
+        ],
+        "layout": "sideBySide",
+        "join": "corner"
+      }
+    },
+    {
+      "id": "ao-c-05",
+      "lesson": "ao-2",
+      "difficulty": 3,
+      "check": true,
+      "prompt": "Which assembly uses both pieces without reversing either one?",
+      "answer": 0,
+      "explanation": "The triangle's base matches the top edge of the rhombus. Watch for a mirrored piece: it is the most common trap.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "triangle",
+            "size": 0.5
+          },
+          {
+            "shape": "rhombus",
+            "size": 0.46
+          }
+        ],
+        "layout": "stacked",
+        "join": "corner"
+      }
+    },
+    {
+      "id": "ao-c-06",
+      "lesson": "ao-2",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "Which assembly uses both pieces without reversing either one?",
+      "answer": 1,
+      "explanation": "The half circle meets the circle on its curved side, not its flat side. Watch for a mirrored piece: it is the most common trap.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "circle",
+            "size": 0.5
+          },
+          {
+            "shape": "halfCircle",
+            "size": 0.46
+          }
+        ],
+        "layout": "offset",
+        "join": "corner"
+      }
+    },
+    {
+      "id": "ao-c-07",
+      "lesson": "ao-2",
+      "difficulty": 3,
+      "check": true,
+      "prompt": "Which assembly uses both pieces without reversing either one?",
+      "answer": 2,
+      "explanation": "The wedge closes the open corner of the L. Watch for a mirrored piece: it is the most common trap.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "wedge",
+            "size": 0.5
+          },
+          {
+            "shape": "lShape",
+            "size": 0.46
+          }
+        ],
+        "layout": "sideBySide",
+        "join": "corner"
+      }
+    },
+    {
+      "id": "ao-c-08",
+      "lesson": "ao-2",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "Which figure is made by joining the two pieces exactly as shown?",
+      "answer": 3,
+      "explanation": "The notch in the square lines up with the point of the wedge. The wrong choices mirror or rotate a piece, or leave a gap.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "notchedSquare",
+            "size": 0.5
+          },
+          {
+            "shape": "wedge",
+            "size": 0.4
+          }
+        ],
+        "layout": "offset",
+        "join": "corner"
+      }
+    },
+    {
+      "id": "ao-c-09",
+      "lesson": "ao-3",
+      "difficulty": 3,
+      "check": true,
+      "prompt": "Which assembly uses both pieces without reversing either one?",
+      "answer": 0,
+      "explanation": "The triangle fills the space between the two arms of the L. Watch for a mirrored piece: it is the most common trap.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "lShape",
+            "size": 0.5
+          },
+          {
+            "shape": "triangle",
+            "size": 0.46
+          }
+        ],
+        "layout": "offset",
+        "join": "corner"
+      }
+    },
+    {
+      "id": "ao-c-10",
+      "lesson": "ao-3",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "Which assembly uses both pieces without reversing either one?",
+      "answer": 1,
+      "explanation": "The flat edge of the half circle meets one side of the rhombus. Watch for a mirrored piece: it is the most common trap.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "rhombus",
+            "size": 0.5
+          },
+          {
+            "shape": "halfCircle",
+            "size": 0.46
+          }
+        ],
+        "layout": "sideBySide",
+        "join": "corner"
+      }
+    },
+    {
+      "id": "ao-c-11",
+      "lesson": "ao-3",
+      "difficulty": 3,
+      "check": true,
+      "prompt": "Which assembly uses both pieces without reversing either one?",
+      "answer": 2,
+      "explanation": "The wedge drops into the notch from above. Watch for a mirrored piece: it is the most common trap.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "notchedSquare",
+            "size": 0.5
+          },
+          {
+            "shape": "wedge",
+            "size": 0.46
+          }
+        ],
+        "layout": "stacked",
+        "join": "corner"
+      }
+    },
+    {
+      "id": "ao-c-12",
+      "lesson": "ao-3",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "Which assembly uses both pieces without reversing either one?",
+      "answer": 3,
+      "explanation": "A square and a right triangle joined along the triangle's long leg. Watch for a mirrored piece: it is the most common trap.",
+      "figure": {
+        "pieces": [
+          {
+            "shape": "square",
+            "size": 0.5
+          },
+          {
+            "shape": "triangle",
+            "size": 0.46
+          }
+        ],
+        "layout": "sideBySide",
+        "join": "corner"
+      }
+    }
+  ]
+}

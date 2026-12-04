@@ -1,0 +1,710 @@
+{
+  "subtest": "pc",
+  "questions": [
+    {
+      "id": "pc-001",
+      "lesson": "pc-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Along most coastlines the sea rises and falls twice each day. The Moon's gravity pulls hardest on the water nearest it, drawing a bulge that follows the Moon around the planet. The Sun adds a smaller pull of its own. When Sun and Moon line up, their pulls combine and the tide range grows; when they sit at right angles, the ranges shrink. Coastal planners consult tide tables that predict these cycles months ahead.\n\nWhich sentence best states the main idea of the passage?",
+      "options": [
+        "Tides result from the combined gravitational pull of the Moon and Sun.",
+        "The Moon orbits Earth faster than the Sun does.",
+        "Tide tables are unreliable beyond a few weeks.",
+        "Coastal planners prefer to ignore lunar cycles."
+      ],
+      "answer": 0,
+      "explanation": "The passage explains how the Moon's pull, aided or opposed by the Sun's, produces the tide cycle. The other choices contradict details in the text."
+    },
+    {
+      "id": "pc-002",
+      "lesson": "pc-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A foraging honeybee that finds a rich patch of flowers returns to the hive and performs a repeated figure-eight movement known as the waggle dance. The angle of the straight run relative to vertical encodes the direction of the flowers measured from the sun. The duration of the waggle encodes distance. Hive mates follow the dancer closely, then leave and fly almost directly to the advertised patch.\n\nAccording to the passage, what does the duration of the waggle communicate?",
+      "options": [
+        "the direction of the flowers",
+        "the distance to the flowers",
+        "the number of flowers",
+        "the age of the dancer"
+      ],
+      "answer": 1,
+      "explanation": "The passage states directly that the duration of the waggle encodes distance. Direction is carried by the angle of the run."
+    },
+    {
+      "id": "pc-003",
+      "lesson": "pc-1",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "During the Second World War, American shipyards built Liberty ships from prefabricated sections welded together rather than riveted. A single yard could deliver one hull in a matter of weeks, and roughly 2,700 were completed. The speed came at a cost: some early hulls cracked in cold water, a problem traced to square hatch corners that concentrated stress. Designers rounded those corners, and the failures became far less frequent.\n\nWhat can be inferred about the design change?",
+      "options": [
+        "It made ships slower to build.",
+        "It removed the need for welding.",
+        "It reduced a structural weakness.",
+        "It increased the number of shipyards."
+      ],
+      "answer": 2,
+      "explanation": "Rounding the corners addressed the stress concentration that caused cracking, so the change reduced a weakness. The passage says nothing about slowing construction."
+    },
+    {
+      "id": "pc-004",
+      "lesson": "pc-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A torque wrench does not simply tighten a bolt as far as it will go. It measures the twisting force applied and signals the mechanic when a set value is reached, usually with a click or a brief release of resistance. Under-tightening can let a joint work loose; over-tightening can stretch or snap the fastener. Manufacturers publish a specification for nearly every critical joint, and the wrench exists so that the mechanic can hit that number repeatably.\n\nWhy does the passage mention under-tightening and over-tightening?",
+      "options": [
+        "to describe how to calibrate the wrench",
+        "to argue that bolts should be hand-tight",
+        "to compare two brands of wrench",
+        "to explain why a measured value matters"
+      ],
+      "answer": 3,
+      "explanation": "Both examples show what goes wrong without a specified value, which explains why the measured torque matters. The passage does not discuss calibration or brands."
+    },
+    {
+      "id": "pc-005",
+      "lesson": "pc-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "After the cash crop is harvested, many fields are left bare through winter rain. A cover crop of rye, clover or vetch holds the soil in place, and its roots open passages that let water soak in instead of running off. The cover is usually killed or worked into the ground before spring planting, returning organic matter to the field. Farmers report fewer ruts, clearer runoff and, over several seasons, less need for fertilizer.\n\nWhat is the passage mainly about?",
+      "options": [
+        "The benefits of planting cover crops after harvest.",
+        "The best time of year to harvest rye.",
+        "Why fertilizer has become more expensive.",
+        "How to plow a field with a tractor."
+      ],
+      "answer": 0,
+      "explanation": "Every sentence describes a benefit of cover crops: held soil, better water absorption, organic matter and less fertilizer. The other options are not discussed."
+    },
+    {
+      "id": "pc-006",
+      "lesson": "pc-1",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "Before the telegraph, a message moved only as fast as a rider or a train could carry it, so dispatchers along a rail line could not know where a train actually was. The telegraph changed that. Station agents tapped train positions down the line within minutes, and dispatchers issued orders that kept trains from meeting on a single track. Train speeds rose not because engines improved, but because the space between trains could finally be managed.\n\nAccording to the passage, what allowed trains to run faster?",
+      "options": [
+        "more powerful locomotives",
+        "better coordination between stations",
+        "longer sections of single track",
+        "quieter station agents"
+      ],
+      "answer": 1,
+      "explanation": "The passage explicitly denies that engines improved and credits the ability to manage spacing through station coordination. Longer single-track sections would make coordination harder."
+    },
+    {
+      "id": "pc-007",
+      "lesson": "pc-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Students who study a list of words and then sleep for eight hours recall more of that list the next day than students who study the same list and stay awake. The effect is largest for material learned shortly before sleep. Researchers caution that sleep is not a substitute for studying: in both groups, recall rose with the time spent learning. Sleep appears to consolidate what was already learned rather than to create new memories.\n\nWhich statement is best supported by the passage?",
+      "options": [
+        "Students who sleep less learn faster.",
+        "Studying is unnecessary if you sleep enough.",
+        "Sleep can strengthen memories that were already formed.",
+        "Sleep creates memories of material never studied."
+      ],
+      "answer": 2,
+      "explanation": "The last sentence says sleep consolidates what was already learned, which is exactly this statement. The other choices contradict the researchers' caution."
+    },
+    {
+      "id": "pc-008",
+      "lesson": "pc-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "In cold weather, several thin layers trap more warmth than one thick layer of the same total weight. The inner layer moves moisture away from the skin, the middle layer holds dead air, and the outer layer blocks wind and rain. Layers can also be opened or removed as activity changes, which matters because a body that sweats while working will chill quickly once it stops.\n\nAccording to the passage, why is it useful to wear several layers?",
+      "options": [
+        "They weigh more than one thick layer.",
+        "They prevent all sweating.",
+        "They are cheaper than a coat.",
+        "They can be adjusted as activity changes."
+      ],
+      "answer": 3,
+      "explanation": "The passage names adjustability as a reason layers work, alongside their warmth. It never claims they prevent all sweating."
+    },
+    {
+      "id": "pc-009",
+      "lesson": "pc-2",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "Reef-building corals live in partnership with microscopic algae that supply them with food and give them color. When water grows too warm, the corals expel the algae. The coral tissue turns stark white, a condition called bleaching, and the colony begins to starve. If the water cools within a few weeks, the algae may return. If the heat persists, the coral dies, and the reef structure slowly erodes.\n\nAs used in the passage, the word bleaching most nearly means",
+      "options": [
+        "losing color as a sign of stress",
+        "growing unusually fast",
+        "being cleaned by currents",
+        "attracting new algae"
+      ],
+      "answer": 0,
+      "explanation": "The passage links bleaching to expelling algae, turning white and beginning to starve, so it means losing color under stress. It is not a cleaning process."
+    },
+    {
+      "id": "pc-010",
+      "lesson": "pc-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A warehouse that counts its whole stock once a year will always be least certain about inventory in the months just before that count. Cycle counting replaces the annual event with small daily counts of a rotating set of items. Errors surface within days, while the cause is still fresh, and the staff never has to close the building for a full audit. The count becomes routine work instead of a yearly disruption.\n\nWhat is the main advantage of cycle counting described in the passage?",
+      "options": [
+        "It removes the need to track inventory at all.",
+        "Problems are found quickly, without shutting down operations.",
+        "It requires fewer staff than an annual count.",
+        "It guarantees that no errors ever occur."
+      ],
+      "answer": 1,
+      "explanation": "The passage stresses quick discovery and avoiding a shutdown. Removing inventory tracking entirely or guaranteeing no errors both go beyond the text."
+    },
+    {
+      "id": "pc-011",
+      "lesson": "pc-2",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "The keeper's log for that winter is short on feeling and long on facts: wind direction, hours of fog, the amount of oil burned, the arrival of a supply boat three days late. Only once does the tone slip. On the page for the longest night, after recording that the lamp had burned without interruption, the keeper adds a single line: the sea was loud enough to hear through the stone.\n\nThe final line of the log most likely suggests that the keeper",
+      "options": [
+        "was frightened and wanted to leave",
+        "doubted the lamp would keep burning",
+        "felt the power of the storm despite his routine",
+        "was annoyed by the late supply boat"
+      ],
+      "answer": 2,
+      "explanation": "The one personal line follows a routine report and registers the storm's force, so feeling breaks through the record keeping. Nothing suggests fear, doubt about the lamp or annoyance."
+    },
+    {
+      "id": "pc-012",
+      "lesson": "pc-2",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Recycling paper does not restore it to its original quality. Each time fibers are pulped and reformed, they become shorter, and shorter fibers make weaker paper. Office paper can usually be recycled five to seven times before the fibers are too short for printing. After that, the material may still be used for packaging or composted, but it will not return to a copier.\n\nAccording to the passage, why does recycled paper become weaker?",
+      "options": [
+        "Recycled paper is stored in damp warehouses.",
+        "Printing ink cannot be removed.",
+        "Recycling plants add water to the pulp.",
+        "Fibers shorten each time the paper is recycled."
+      ],
+      "answer": 3,
+      "explanation": "The passage states that fibers become shorter with each cycle and that shorter fibers make weaker paper. Ink and storage are never mentioned."
+    },
+    {
+      "id": "pc-013",
+      "lesson": "pc-2",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "For centuries, sailors on long voyages suffered bleeding gums, reopening wounds and exhaustion. A Scottish naval surgeon, James Lind, ran one of the first controlled comparisons in medicine in 1747: he gave groups of scorbutic sailors different remedies, including citrus fruit. Those given citrus recovered. The navy was slow to adopt the finding, and scurvy continued to appear on long deployments for decades afterward.\n\nWhat does the passage suggest about the adoption of Lind's finding?",
+      "options": [
+        "It was delayed despite clear evidence.",
+        "It was immediate and universal.",
+        "It was based on a single sailor's opinion.",
+        "It was rejected because citrus was scarce."
+      ],
+      "answer": 0,
+      "explanation": "The passage contrasts a clear result with a navy that was slow to adopt it and continuing cases for decades. That supports a delayed adoption."
+    },
+    {
+      "id": "pc-014",
+      "lesson": "pc-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Hydraulic brakes work because liquid does not compress appreciably. Pressing the pedal pushes fluid through a narrow line to a cylinder at each wheel. Because the fluid is nearly incompressible, the pressure applied at the pedal is transmitted almost undiminished, and a small pedal force can produce a large clamping force at the brake pads. Air in the line spoils the effect, since gas compresses easily and absorbs the motion.\n\nAs used in the passage, incompressible most nearly means",
+      "options": [
+        "unable to freeze",
+        "unable to be squeezed smaller",
+        "resistant to heat",
+        "likely to leak"
+      ],
+      "answer": 1,
+      "explanation": "Compress means squeeze into less space, and the passage contrasts liquid with gas that compresses easily. Freezing, heat and leaks are separate properties."
+    },
+    {
+      "id": "pc-015",
+      "lesson": "pc-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Modern turbine blades can exceed eighty meters, longer than the wingspan of the largest airliner. They are built in one piece and cannot be folded, so moving them over land requires routes chosen months in advance. Surveyors measure every bend, bridge and overhead wire. Some blades travel at night to avoid traffic, and a few routes require temporary removal of signs, lights or entire intersections.\n\nWhy are routes for turbine blades planned months ahead?",
+      "options": [
+        "The blades must be assembled on site from parts.",
+        "Trucks carrying blades are not allowed to stop.",
+        "The blades are too long to fold or maneuver easily.",
+        "Blades can only travel in cold weather."
+      ],
+      "answer": 2,
+      "explanation": "The passage ties advance planning to blades built in one piece and too long to fold. On-site assembly and temperature limits are not mentioned."
+    },
+    {
+      "id": "pc-016",
+      "lesson": "pc-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Hand washing works through more than the water itself. Soap molecules have one end that binds to grease and another that binds to water, so they lift oils and the microbes trapped in them from the skin and hold them in the rinse. Friction matters too: the mechanical rubbing loosens what is clinging. Quick rinsing without soap removes far less contamination than a thorough wash of the same length.\n\nThe passage explains hand washing mainly in order to",
+      "options": [
+        "prove that cold water is ineffective",
+        "describe the history of public health",
+        "compare liquid and bar soap",
+        "show why soap and friction both matter"
+      ],
+      "answer": 3,
+      "explanation": "The passage explains the chemistry of soap and the role of rubbing, so its purpose is to show why both matter. Water temperature, history and soap types are not discussed."
+    },
+    {
+      "id": "pc-017",
+      "lesson": "pc-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Roman roads were built in layers. A trench was dug, filled with sand or rubble, then topped with gravel and shaped stone. The layers drained water away from the surface, and the camber shed rain to the sides. Because the foundation was deep and the surface was crowned, the roads survived centuries of traffic and weather, and some modern routes still follow their lines.\n\nWhat is the passage mainly about?",
+      "options": [
+        "How Roman road construction made the roads durable.",
+        "Who built the Roman road network.",
+        "Why modern roads cost more than Roman roads.",
+        "Which cities the Roman roads connected."
+      ],
+      "answer": 0,
+      "explanation": "The passage describes layered construction and ties it to centuries of survival. It does not name builders, costs or cities."
+    },
+    {
+      "id": "pc-018",
+      "lesson": "pc-2",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "Birds that migrate at night appear to use the stars, but not as a simple map. Chicks raised in a planetarium learned to orient to the pattern of rotation around the pole star rather than to any single star. On cloudy nights, many species fall back on Earth's magnetic field. Experiments that shifted the field with coils caused the birds to change heading even when the sky was clear, which suggests the two systems work together.\n\nWhat did the planetarium experiment show?",
+      "options": [
+        "Birds cannot migrate without a magnetic field.",
+        "Birds learn the sky's rotation pattern as a reference.",
+        "Chicks prefer bright stars to dim ones.",
+        "Clouds prevent all night migration."
+      ],
+      "answer": 1,
+      "explanation": "The chicks oriented to the pattern of rotation around the pole star, which is the finding described. The magnetic field is discussed separately."
+    },
+    {
+      "id": "pc-019",
+      "lesson": "pc-2",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "Desalination plants separate fresh water from salt, usually by forcing seawater through a membrane at high pressure. The process works, but it takes energy: pumping water against a membrane is the largest operating cost, and the leftover brine must be discharged carefully so it does not smother seabed life. Coastal cities short of water accept those costs; inland cities rarely do, because the water still has to be pumped a long way.\n\nWhat can be inferred about desalination for inland cities?",
+      "options": [
+        "It is technically impossible away from the sea.",
+        "It produces water that is unsafe to drink.",
+        "Its costs are harder to justify than for coastal cities.",
+        "It requires no energy beyond sunlight."
+      ],
+      "answer": 2,
+      "explanation": "Inland cities rarely accept the costs because of the additional pumping distance, so justification is harder. The process is not described as impossible or unsafe."
+    },
+    {
+      "id": "pc-020",
+      "lesson": "pc-2",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Fire needs three things at once: fuel, oxygen and enough heat to keep the reaction going. Remove any one and the fire stops. Smothering a pan fire with a lid cuts off oxygen. Water cools the fuel below the temperature at which it gives off vapor. Clearing dry brush stops a wildfire by removing fuel. All firefighting methods can be understood as attacks on one side of this triangle.\n\nWhat is the main idea of the passage?",
+      "options": [
+        "Water is the best way to fight every fire.",
+        "Wildfires are caused by dry brush.",
+        "Oxygen is the most important part of fire.",
+        "Fire can be extinguished by removing fuel, oxygen or heat."
+      ],
+      "answer": 3,
+      "explanation": "The passage presents three requirements and shows each method removing one, which is the main idea. It does not rank the sides or the methods."
+    },
+    {
+      "id": "pc-021",
+      "lesson": "pc-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "The familiar QWERTY keyboard was arranged in the 1870s partly to keep the most frequently used type bars from colliding. When electric typewriters and then computers removed the collision problem, other layouts that grouped common letters together could have replaced it. They did not, largely because a generation of typists had already learned QWERTY, and retraining a workforce is expensive. The arrangement persisted out of habit rather than necessity.\n\nAs used in the passage, inferior most nearly means",
+      "options": [
+        "worse in performance",
+        "less expensive",
+        "more modern",
+        "harder to learn"
+      ],
+      "answer": 0,
+      "explanation": "The passage argues the layout survived habit rather than because it was better, so inferior means worse in performance. The other options contradict the text."
+    },
+    {
+      "id": "pc-022",
+      "lesson": "pc-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Noise-cancelling headphones sample the sound around you with a small microphone, invert its waveform, and play that inverted signal through the speaker. The two waves meet at your ear and largely cancel. The method works best on steady low sounds such as engine hum, because the electronics have time to predict the next cycle. Sudden or high sounds are harder to cancel, so sharp noises still come through.\n\nAccording to the passage, noise cancellation works best on",
+      "options": [
+        "sharp sudden sounds",
+        "steady low sounds such as engine hum",
+        "human speech",
+        "music with a strong beat"
+      ],
+      "answer": 1,
+      "explanation": "The passage states the method works best on steady low sounds and that sharp noises still come through. Speech and music are not steady low sounds."
+    },
+    {
+      "id": "pc-023",
+      "lesson": "pc-3",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "Growing the same crop in the same field year after year allows pests and diseases that specialize in that crop to build up in the soil. Rotating to an unrelated crop interrupts their life cycle, because the pest that thrives on corn does not feed on soybeans. Rotation also varies how deeply roots draw water and nutrients, which can leave the soil in better condition than a single crop would.\n\nWhy does crop rotation reduce pest problems?",
+      "options": [
+        "Rotated crops produce chemicals that kill insects.",
+        "Pests cannot survive in any soil.",
+        "Pests lose their host when the crop changes.",
+        "Rotation raises the soil temperature."
+      ],
+      "answer": 2,
+      "explanation": "The passage explains that a pest specialized for one crop does not feed on the next, so it loses its host. It says nothing about chemical repellents or temperature."
+    },
+    {
+      "id": "pc-024",
+      "lesson": "pc-3",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "A dam stores water, generates power and controls floods, and it also blocks fish. Salmon that once swam upstream to spawn now meet concrete. Fish ladders, trucking of adults and hatchery programs have all been tried, with mixed results: some runs have recovered, while others continue to decline. The debate is not whether the dams have costs, but whether the benefits they provide can be replaced.\n\nThe tone of the passage toward dams is best described as",
+      "options": [
+        "dismissive of any benefit",
+        "enthusiastic and uncritical",
+        "angry at fishermen",
+        "balanced, weighing benefits against costs"
+      ],
+      "answer": 3,
+      "explanation": "The passage lists both benefits and costs and frames the debate as a tradeoff, which is balanced. Dismissive and uncritical are the extremes it avoids."
+    },
+    {
+      "id": "pc-025",
+      "lesson": "pc-3",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "For a suspected sprain, stop the activity and protect the joint. Apply a cold pack for about twenty minutes at a time, with a cloth between the pack and the skin, and repeat every few hours during the first day. Wrap the joint with a flexible bandage firmly enough to support it but not so tightly that toes or fingers turn pale. Elevate the limb above heart level when possible.\n\nAccording to the passage, how should a cold pack be applied?",
+      "options": [
+        "With a cloth between the pack and the skin",
+        "Directly to bare skin for an hour",
+        "Only after wrapping the joint",
+        "While the limb is below heart level"
+      ],
+      "answer": 0,
+      "explanation": "The passage specifies a cloth between the pack and skin for about twenty minutes. The other options contradict its instructions."
+    },
+    {
+      "id": "pc-026",
+      "lesson": "pc-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Between roughly 1916 and 1970, millions of Black Americans left the rural South for cities in the North and West. The movement is often summarized as a search for factory work, and wages were part of it. But the records of families and letters tell a broader story: escape from violence and debt, the chance to vote, schools for children and the simple wish to be addressed with courtesy in a store.\n\nWhat is the main point of the passage?",
+      "options": [
+        "Factory wages were the only reason for moving.",
+        "The migration had several motives beyond factory wages.",
+        "Most migrants returned to the South.",
+        "The migration ended before 1916."
+      ],
+      "answer": 1,
+      "explanation": "The passage acknowledges wages but then broadens the story to safety, voting, schools and respect. The other choices contradict its dates or claims."
+    },
+    {
+      "id": "pc-027",
+      "lesson": "pc-3",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "A GPS receiver does not send anything. It listens. Signals from several satellites arrive at slightly different times, and the differences tell the receiver how far away each satellite is. With four satellites, it can solve for latitude, longitude, altitude and the error in its own clock. In a canyon or a city street, signals bounce off walls and arrive late, which is why the position can jump.\n\nWhy does a GPS position sometimes jump in a city?",
+      "options": [
+        "The satellites move too quickly to track.",
+        "The receiver transmits to the wrong satellite.",
+        "Reflected signals arrive later than direct ones.",
+        "Buildings block the receiver's battery."
+      ],
+      "answer": 2,
+      "explanation": "The passage attributes jumps to signals bouncing off walls and arriving late. It also states the receiver does not transmit, eliminating that choice."
+    },
+    {
+      "id": "pc-028",
+      "lesson": "pc-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Wool keeps its insulating value when damp, because its crimped fibers trap air even as they absorb moisture. Many synthetics, by contrast, are hydrophobic and shed water, so they dry fast but hold little warmth once wet next to the skin. Neither is simply better. The useful question is whether the wearer will be dry, wet, or moving between the two.\n\nAs used in the passage, hydrophobic most nearly means",
+      "options": [
+        "absorbing water",
+        "easily torn",
+        "slow to dry",
+        "repelling water"
+      ],
+      "answer": 3,
+      "explanation": "Hydrophobic materials shed water, which is why the synthetics dry fast. Absorbing water is the opposite property."
+    },
+    {
+      "id": "pc-029",
+      "lesson": "pc-3",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "A compost pile is a managed environment for decay. Microbes need moisture, oxygen and a balance of carbon-rich brown material and nitrogen-rich green material. Turning the pile admits oxygen; adding dry leaves absorbs excess water; adding grass clippings supplies nitrogen. When the balance is right, the pile heats up, and finished compost is dark and crumbly, with none of the original shapes left.\n\nWhat is the purpose of turning a compost pile?",
+      "options": [
+        "To supply oxygen to the microbes",
+        "To cool the pile down",
+        "To keep rainwater out",
+        "To speed up the growth of leaves"
+      ],
+      "answer": 0,
+      "explanation": "The passage states directly that turning the pile admits oxygen. Cooling and keeping rain out are not its purpose."
+    },
+    {
+      "id": "pc-030",
+      "lesson": "pc-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Radio phraseology in air traffic control is deliberately repetitive and narrow. Every instruction follows a fixed pattern, numbers are spoken digit by digit, and standard words replace ambiguous ones: roger means received, wilco means will comply. The aim is to reduce the chance that two pilots interpret the same transmission differently. Plain conversational language, however clear to a listener on the ground, is not trusted in the air.\n\nWhy does air traffic control use fixed phrases?",
+      "options": [
+        "To keep transmissions secret",
+        "To reduce the chance of misunderstanding",
+        "To save money on radios",
+        "To make pilots speak faster"
+      ],
+      "answer": 1,
+      "explanation": "The passage names the aim as reducing the chance of divergent interpretation. Secrecy and cost are never mentioned."
+    },
+    {
+      "id": "pc-031",
+      "lesson": "pc-3",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "Vitamin D is unusual because the body can make it. Ultraviolet light converts a cholesterol compound in the skin into a precursor that the liver and kidneys then activate. In winter at high latitudes, the sun stays too low for much of the useful ultraviolet to reach the ground, so production falls. People with darker skin need more exposure to make the same amount, since melanin absorbs the light that drives the reaction.\n\nWhat can be inferred about vitamin D in winter at high latitudes?",
+      "options": [
+        "The body stops needing it entirely.",
+        "Sunlight becomes more effective per hour.",
+        "It is harder to produce from sunlight than in summer.",
+        "Melanin production increases with latitude."
+      ],
+      "answer": 2,
+      "explanation": "The passage says production falls when the sun stays low, so it is harder to make in winter. It does not say the need disappears."
+    },
+    {
+      "id": "pc-032",
+      "lesson": "pc-3",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "Heating steel and then cooling it quickly makes it hard, but also brittle. Tempering follows: the metal is reheated to a lower temperature and held there, which allows some of the internal stress to relax. The result is a trade: slightly less hardness, considerably more toughness. The temperature chosen sets the balance, and smiths use color change on polished steel as a rough guide.\n\nAs used in the passage, toughness most nearly means",
+      "options": [
+        "ability to resist scratching",
+        "weight per unit volume",
+        "ease of machining",
+        "resistance to cracking under stress"
+      ],
+      "answer": 3,
+      "explanation": "Toughness is contrasted with brittleness and linked to relaxed internal stress, so it means resistance to cracking. Hardness, a separate property, resists scratching."
+    },
+    {
+      "id": "pc-033",
+      "lesson": "pc-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Andrew Carnegie funded more than 2,500 libraries between 1883 and 1929, mostly in small towns across the United States. He rarely paid for books or staff. Instead, a town had to provide a building site and agree to tax itself for annual operation. The requirement was deliberate: a community that voted to pay for a library, Carnegie argued, would value it and keep it open.\n\nWhy did Carnegie require towns to fund library operations?",
+      "options": [
+        "He believed local support would keep libraries valued and open.",
+        "He could not afford to buy any books.",
+        "He wanted to control what towns read.",
+        "He was required to do so by law."
+      ],
+      "answer": 0,
+      "explanation": "The passage states his reasoning: a town that voted to pay would value and maintain the library. His wealth is evident from the scale of his giving."
+    },
+    {
+      "id": "pc-034",
+      "lesson": "pc-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Weather radar sends a pulse of microwaves and listens for the echo. The delay gives distance; the strength of the echo suggests how much precipitation is present. Doppler radar adds a second measurement: the shift in frequency of the returning pulse reveals whether the rain is moving toward or away from the antenna. That motion is what allows forecasters to detect the rotation inside a severe storm.\n\nWhat does Doppler radar measure that earlier radar did not?",
+      "options": [
+        "The temperature of the raindrops",
+        "Whether precipitation is moving toward or away from the antenna",
+        "The color of the storm clouds",
+        "The exact number of raindrops"
+      ],
+      "answer": 1,
+      "explanation": "The passage identifies motion toward or away from the antenna as the added measurement. Temperature, color and drop counts are never mentioned."
+    },
+    {
+      "id": "pc-035",
+      "lesson": "pc-3",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "A bicycle drivetrain trades force for speed. A small front chainring driving a large rear cog turns the wheel slowly but makes climbing easy, because each pedal stroke moves the bike a short distance. A large chainring with a small cog does the opposite: more distance per stroke, but more effort required. Riders shift to keep their pedaling effort steady as the road changes.\n\nWhat is the main idea of the passage?",
+      "options": [
+        "Small chainrings make bicycles faster.",
+        "Riders should never shift gears.",
+        "Gearing balances effort against speed.",
+        "A large rear cog increases top speed."
+      ],
+      "answer": 2,
+      "explanation": "The passage explains that gearing trades force for speed in either direction. The other options contradict its descriptions."
+    },
+    {
+      "id": "pc-c-01",
+      "lesson": "pc-1",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "City trees do more than decorate a street. Their leaves filter dust from the air, their shade lowers pavement temperatures in summer, and their roots slow rainwater before it reaches storm drains. A single mature tree can intercept thousands of gallons of rain in a year. Maintenance costs money, and a tree that is planted in a narrow pit without water may die within a season.\n\nWhich sentence best states the main idea?",
+      "options": [
+        "City trees provide real services but need proper conditions.",
+        "City trees are expensive to maintain.",
+        "Storm drains are the main cause of flooding.",
+        "Trees should only be planted in parks."
+      ],
+      "answer": 0,
+      "explanation": "The passage lists benefits and then notes costs and conditions, so the main idea combines both. Cost alone is a detail, not the point."
+    },
+    {
+      "id": "pc-c-02",
+      "lesson": "pc-1",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "The ship's log recorded the day in three lines: wind from the northeast at fifteen knots, a cracked pump repaired at noon, and fresh water rationed to two quarts per person. Nothing was written about the argument that broke out at supper, though the captain noted it privately in his own book.\n\nAccording to the passage, what happened at noon?",
+      "options": [
+        "The wind changed direction.",
+        "A pump was repaired.",
+        "Fresh water was rationed.",
+        "The captain wrote in his book."
+      ],
+      "answer": 1,
+      "explanation": "The log entry for noon is the repair of the cracked pump. Rationing and the wind are mentioned but not at noon."
+    },
+    {
+      "id": "pc-c-03",
+      "lesson": "pc-1",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "Volcanic ash breaks down into unusually fertile soil because it contains minerals such as potassium and phosphorus in forms plants can use. Farms on old ash deposits often produce well for generations. The same fertility has a cost: the regions that have the best soil are often the regions most likely to erupt again.\n\nWhat can be inferred from the passage?",
+      "options": [
+        "Volcanic soil is infertile.",
+        "Ash deposits contain no minerals.",
+        "Fertile volcanic soil comes with ongoing risk.",
+        "Farms avoid volcanic regions."
+      ],
+      "answer": 2,
+      "explanation": "The passage says the best soil is often where eruptions happen, which supports the inference of benefit plus risk. The other choices contradict the text."
+    },
+    {
+      "id": "pc-c-04",
+      "lesson": "pc-1",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "Shop rule: before any tool is returned to the rack, the operator wipes it down, checks the cord or blade for damage, and reports anything unusual to the supervisor. A tool that is out of service goes into the red bin, not back on the rack, even if the repair looks simple.\n\nThe purpose of this passage is to",
+      "options": [
+        "explain how to repair a damaged tool",
+        "describe the layout of the shop",
+        "argue that tools should be shared",
+        "state the procedure for returning tools"
+      ],
+      "answer": 3,
+      "explanation": "The passage gives a sequence of steps for returning a tool and where a damaged one goes. It does not explain repair technique."
+    },
+    {
+      "id": "pc-c-05",
+      "lesson": "pc-2",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "Male white-crowned sparrows in different valleys sing slightly different versions of the same song. Chicks learn the local version from adults around them, and birds raised in isolation produce an abnormal song. Neighboring populations can understand one another, but a song from several valleys away may draw no response at all.\n\nWhat is the main idea of the passage?",
+      "options": [
+        "Sparrow song varies by region because it is learned locally.",
+        "All sparrows sing identically.",
+        "Sparrows learn songs rather than inheriting them fixed.",
+        "Isolated birds sing better than social birds."
+      ],
+      "answer": 0,
+      "explanation": "The passage connects regional variation to local learning, supported by the isolated-bird result. It does not claim songs are inherited fixed."
+    },
+    {
+      "id": "pc-c-06",
+      "lesson": "pc-2",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "The bridge crew worked at night so the paint would cure before the morning traffic. Two lanes stayed open. By the time the sun rose, the new coating was dry to the touch, and the crew was already loading the barriers onto a truck.\n\nAccording to the passage, why did the crew work at night?",
+      "options": [
+        "Night work paid more.",
+        "So the paint could cure before traffic arrived.",
+        "Because the bridge was closed entirely.",
+        "To avoid the heat of the day."
+      ],
+      "answer": 1,
+      "explanation": "The passage states the reason directly: the paint needed to cure before morning traffic. It also says two lanes stayed open."
+    },
+    {
+      "id": "pc-c-07",
+      "lesson": "pc-2",
+      "difficulty": 3,
+      "check": true,
+      "prompt": "Fossil footprints in a layer of mudstone are spaced far apart and point in one direction. The same layer contains ripple marks that form only in shallow moving water, and the prints are deepest at the heel. No bones were found nearby.\n\nWhat can reasonably be inferred?",
+      "options": [
+        "The animal was standing still.",
+        "The site was once deep ocean.",
+        "The animal was moving quickly through shallow water.",
+        "The prints were made by a plant."
+      ],
+      "answer": 2,
+      "explanation": "Wide spacing suggests speed, ripple marks indicate shallow moving water, and heel depth fits running. Bones and plant origins are not supported."
+    },
+    {
+      "id": "pc-c-08",
+      "lesson": "pc-2",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "The manual advises that the seal be seated flush with the housing, then cautions that overtightening will distort the seal and cause a leak that appears only under pressure.\n\nAs used in the manual, flush most nearly means",
+      "options": [
+        "cleaned out",
+        "tightened fully",
+        "painted over",
+        "level with the surface"
+      ],
+      "answer": 3,
+      "explanation": "Seating a seal flush means level with the surrounding surface, not protruding. Cleaning and painting are unrelated senses of the word."
+    },
+    {
+      "id": "pc-c-09",
+      "lesson": "pc-3",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "Hearing tests are usually run in a sound-treated booth because the test measures very quiet tones. A refrigerator hum or a conversation in the hallway can mask the tone a patient is supposed to detect, which would make hearing appear worse than it is. Booths are expensive, so some clinics use headphones and a quiet room instead, accepting a small loss of accuracy.\n\nWhat is the main idea?",
+      "options": [
+        "Quiet conditions matter because the test uses very soft sounds.",
+        "Hearing tests are always inaccurate.",
+        "Booths are unnecessary.",
+        "Headphones are better than booths."
+      ],
+      "answer": 0,
+      "explanation": "The passage explains why quiet matters for very soft tones and how clinics compromise. It does not claim booths are useless or tests always wrong."
+    },
+    {
+      "id": "pc-c-10",
+      "lesson": "pc-3",
+      "difficulty": 3,
+      "check": true,
+      "prompt": "The base recycling program began with bins in every barracks. Within a month, cardboard was piling up beside the bins, and the collection truck was arriving only twice a week. The program coordinator added a third pickup day and moved one bin closer to the loading dock.\n\nWhat can be inferred about the first month of the program?",
+      "options": [
+        "Nobody used the bins.",
+        "Participation was higher than the collection schedule could handle.",
+        "The truck never arrived.",
+        "Cardboard was banned from recycling."
+      ],
+      "answer": 1,
+      "explanation": "Piling cardboard and an infrequent truck point to more material than pickups could handle, which the added day addresses. Bins were clearly used."
+    },
+    {
+      "id": "pc-c-11",
+      "lesson": "pc-3",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "Entry from a machinist's diary, 1943: The lathe ran true all morning and the foreman said nothing, which is his way of approving. We finished the order early. Ruth brought in a cake for her brother, who ships out next week. I have never seen a room of grown men go so quiet so fast.\n\nThe tone of the entry is best described as",
+      "options": [
+        "bitter and complaining",
+        "cheerful and light throughout",
+        "matter-of-fact with an undercurrent of feeling",
+        "formal and official"
+      ],
+      "answer": 2,
+      "explanation": "The diarist reports work plainly, then registers emotion through the silence after the cake. The entry is not bitter or official."
+    },
+    {
+      "id": "pc-c-12",
+      "lesson": "pc-3",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "Scientists drill ice cores from glaciers and read them like a calendar. Each winter adds a layer of snow that traps dust, ash and tiny air bubbles. The bubbles preserve a sample of the atmosphere from the year the snow fell, and the dust layers mark volcanic eruptions that can be dated independently.\n\nAccording to the passage, what do the air bubbles in ice cores contain?",
+      "options": [
+        "Dust from volcanic eruptions",
+        "Melted glacial water",
+        "Layers of winter snow",
+        "Samples of ancient atmosphere"
+      ],
+      "answer": 3,
+      "explanation": "The passage says the bubbles preserve a sample of the atmosphere from that year. Dust and ash are separate materials trapped in the layers."
+    }
+  ]
+}

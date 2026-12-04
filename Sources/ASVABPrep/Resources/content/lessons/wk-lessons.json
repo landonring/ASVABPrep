@@ -1,0 +1,198 @@
+{
+  "subtest": "wk",
+  "lessons": [
+    {
+      "id": "wk-1",
+      "title": "Context Is the Clue",
+      "summary": "Use the sentence itself to work out an unfamiliar word instead of guessing from memory.",
+      "minutes": 12,
+      "plainEnglish": "You do not have to know a word to answer the question. The sentence around it tells you whether the word is good or bad, big or small, and what job it does in the line.",
+      "analogy": "It is like working out a stranger's job from the tools in their truck instead of asking them.",
+      "visual": {
+        "kind": "fraction",
+        "title": "One contrast word usually removes half the choices",
+        "values": [2, 4],
+        "labels": ["2 choices eliminated", "4 choices at the start"]
+      },
+      "commonMistakes": [
+        "Choosing a word you recognize from somewhere else instead of the one that fits this sentence.",
+        "Missing a contrast word such as although or but, which flips the meaning.",
+        "Picking an option with the right meaning but the wrong part of speech."
+      ],
+      "sections": [
+        {
+          "heading": "The sentence is doing the work",
+          "body": "Word Knowledge items almost always give you a sentence, and that sentence holds the clues. Read the whole line first and ask what job the word is doing.\n\nIn The supply line was impeded by washed-out roads, the roads are the cause and the supply line is what suffers. Whatever impeded means, it is something bad happening to movement. That alone removes two choices."
+        },
+        {
+          "heading": "Substitute, then listen",
+          "body": "Put each option into the sentence in place of the target word and read it silently. The right answer keeps the meaning intact.\n\nA word can be a real synonym in general and still fail here. If a choice makes the sentence absurd, or changes who did what, it is wrong no matter how familiar it looks."
+        },
+        {
+          "heading": "Contrast words flip the meaning",
+          "body": "But, although, however, unlike, despite and rather than announce that two ideas pull against each other. When the target word sits on one side, its meaning runs opposite to the other half.\n\nAlthough the briefing was terse, it covered every point. Terse is contrasted with covered every point, so it describes shortness, not completeness."
+        },
+        {
+          "heading": "Cause, result and example signals",
+          "body": "Because, since, therefore, thus and as a result tell you whether the mystery word is a cause or an effect. For example, such as and including tell you the word names one member of a group.\n\nIf a sentence says the medicine alleviated the pain, the result is that the pain lessened, so alleviate means to relieve."
+        },
+        {
+          "heading": "Match the part of speech",
+          "body": "If the word is a noun, the answer must be a noun. If it describes a noun, the answer must be an adjective. This costs no time and eliminates options instantly.\n\nMany items include one choice that means roughly the right thing but cannot fit the sentence grammatically. Take that as a free point."
+        },
+        {
+          "heading": "Nine minutes, fifteen questions",
+          "body": "Word Knowledge has the tightest clock in the battery. You cannot stall on a word you do not know.\n\nAnswer every item, choose the option that fits the sentence best even when you are unsure, and move on. There is no going back inside the timed test, so never leave a blank."
+        }
+      ],
+      "keyFacts": [
+        "The sentence around the word usually defines it.",
+        "Try each option inside the sentence before you decide.",
+        "But, although, however and unlike usually signal an opposite meaning.",
+        "Because, therefore and such as show a cause, result or example.",
+        "An option with the wrong part of speech can never be correct."
+      ],
+      "example": {
+        "prompt": "The witness gave a terse account of the accident, leaving out every detail that did not matter.",
+        "steps": [
+          "Read the sentence for its overall job: the account left out details that did not matter.",
+          "The word describes the account, so the answer must be an adjective about brevity.",
+          "Eliminate choices about politeness, anger and confusion, none of which the sentence supports.",
+          "Terse means brief and to the point."
+        ],
+        "answer": "Terse means brief, often to the point of bluntness."
+      },
+      "checkIds": ["wk-c-01", "wk-c-02", "wk-c-03", "wk-c-04"]
+    },
+    {
+      "id": "wk-2",
+      "title": "Word Parts That Earn Points",
+      "summary": "Decode unfamiliar words from prefixes, roots and suffixes instead of memorizing thousands of entries.",
+      "minutes": 14,
+      "plainEnglish": "Long words are built from short pieces you can learn once. A prefix changes the direction or the meaning, the root carries the core idea, and the suffix tells you what kind of word it is.",
+      "analogy": "It is like reading a street address: the number, the street and the apartment each tell you something different.",
+      "visual": {
+        "kind": "areaGrid",
+        "title": "A word is three parts you can read separately",
+        "values": [1, 3],
+        "labels": ["prefix", "root", "suffix"]
+      },
+      "commonMistakes": [
+        "Assuming a prefix means the same thing in every word, as with uninterested and disinterested.",
+        "Choosing by root alone when two options share that root.",
+        "Ignoring the suffix and picking an adjective for a noun slot."
+      ],
+      "sections": [
+        {
+          "heading": "Why word parts pay off",
+          "body": "English vocabulary is built from a small set of Latin and Greek pieces. Learn a few dozen and you can reason your way to hundreds of words.\n\nYou do not need the exact dictionary definition. You need enough to pick among four options, and a prefix plus a root usually gets you there."
+        },
+        {
+          "heading": "Prefixes that flip meaning",
+          "body": "un-, in-, im-, il-, ir-, dis-, non-, mis- and anti- all reverse a meaning. Bene- means good and mal- means bad.\n\nSo illegible means not readable, malfunction is a failure to work, and benevolent is wishing someone well. If a word starts with one of these, ask whether the sentence wants a positive or a negative meaning."
+        },
+        {
+          "heading": "Prefixes of direction, size and time",
+          "body": "pre- before, post- after, sub- under, super- above, trans- across, inter- between, intra- within, extra- outside. Micro- small, macro- large, mono- one, bi- two, tri- three, poly- many.\n\nAuto- means self and tele- means far off. A word like preflight is readable before you look at the options."
+        },
+        {
+          "heading": "Roots worth memorizing",
+          "body": "dict say, duc and duct lead, spect look, port carry, scrib and script write, cred believe, fac and fect make, ped and pod foot, ject throw, vert and vers turn, chron time, path feeling, therm heat, hydr water, aud hear, vis and vid see, capt take, corp body, magn great, min small, nov new, pac peace, sol alone, ver truth.\n\nOne root plus one prefix and the word usually explains itself."
+        },
+        {
+          "heading": "Suffixes tell you the job",
+          "body": "The ending tells you the part of speech, which you then match to the sentence. -tion, -ment, -ness and -ity form nouns. -ous, -ful, -ive and -able form adjectives. -ify and -ize form verbs. -ist is a person and -ism is a belief or practice.\n\nA choice ending in -ous cannot fill a slot that needs a noun, whatever it means."
+        },
+        {
+          "heading": "When the parts only get you close",
+          "body": "Sometimes two options share a root and both feel possible. Stop decoding and return to the sentence: which one fits the situation it describes?\n\nWatch for misleading splits. Uninterested means not interested, while disinterested means impartial. The prefixes look alike and the meanings are not."
+        }
+      ],
+      "keyFacts": [
+        "un-, in-, im-, il-, dis- and non- reverse a word's meaning.",
+        "Pre- is before, post- is after, sub- is under, trans- is across.",
+        "The suffix usually reveals whether the answer is a noun, verb or adjective.",
+        "When two options share a root, choose with the sentence, not the root.",
+        "Bene- is good and mal- is bad."
+      ],
+      "example": {
+        "prompt": "The committee's decision was irrevocable.",
+        "steps": [
+          "ir- is a negating prefix meaning not.",
+          "re- means back, and voc is the root for call or voice.",
+          "Together the word means cannot be called back.",
+          "So irrevocable means cannot be changed or reversed."
+        ],
+        "answer": "Irrevocable means impossible to change or call back."
+      },
+      "checkIds": ["wk-c-05", "wk-c-06", "wk-c-07", "wk-c-08"]
+    },
+    {
+      "id": "wk-3",
+      "title": "Synonyms, Antonyms and Precision",
+      "summary": "Choose the option that matches the sentence exactly, not the one that is merely related to it.",
+      "minutes": 13,
+      "plainEnglish": "Two words can mean almost the same thing and still not be interchangeable. The sentence tells you how strong the word is and whether it is positive or negative, and the question tells you whether it wants the same meaning or the opposite.",
+      "analogy": "It is the difference between warm, hot and scorching: same idea, three different settings.",
+      "visual": {
+        "kind": "numberLine",
+        "title": "Same feeling, three strengths",
+        "values": [0, 3, 1],
+        "labels": ["annoyed", "irritated", "furious"]
+      },
+      "commonMistakes": [
+        "Picking a synonym when the question asks for the opposite.",
+        "Choosing a milder word than the sentence describes.",
+        "Importing the wrong sense of a word that has several meanings."
+      ],
+      "sections": [
+        {
+          "heading": "Read the exact question",
+          "body": "Closest in meaning, most nearly opposite, best defines and as used in the sentence are four different tasks.\n\nSaying the task to yourself prevents the most common careless error on this subtest: choosing a synonym when the item asked for an antonym."
+        },
+        {
+          "heading": "Eliminate by pairs",
+          "body": "If two options mean the same thing as each other, neither can be the single best answer, so cut both. That leaves two candidates and a much easier decision.\n\nThe reverse also helps: a pair of opposites among the options often brackets the answer, because test writers place the correct choice beside its opposite."
+        },
+        {
+          "heading": "Degree and intensity",
+          "body": "Annoyed, irritated and furious are related but not interchangeable. Warm and hot differ only in degree. The sentence tells you which level it wants.\n\nIf a sentence says the crew was exhausted, an option meaning tired is weaker than the sentence, while one meaning drained completely matches the intensity."
+        },
+        {
+          "heading": "Connotation carries a charge",
+          "body": "Cheap and inexpensive describe the same price with different attitudes. Stubborn and determined describe the same behavior from different sides. Thin is neutral, gaunt is unflattering.\n\nAsk whether the sentence is praising, blaming or just reporting. Then pick the option with the matching charge."
+        },
+        {
+          "heading": "One word, several lives",
+          "body": "Many English words have more than one sense: charge, bank, issue, mine, reserve, spring. The sentence selects one sense and you must not import another.\n\nA charge on a battery is not a charge in court. Read the surrounding words, then pick the definition that fits that use."
+        },
+        {
+          "heading": "Precision beats vague association",
+          "body": "The correct answer is a near-exact fit, not a word from the same neighborhood. Ocean is not the answer for river simply because both involve water.\n\nIf you find yourself explaining why a choice is sort of related, it is probably wrong."
+        },
+        {
+          "heading": "A two-pass method under the clock",
+          "body": "On the first pass, answer every item you recognize in about twenty seconds. Leave the rest and keep moving.\n\nOn the second pass, return with the clock in mind, apply the substitution test, and commit to an answer. Marking nothing and guessing nothing scores nothing."
+        }
+      ],
+      "keyFacts": [
+        "Check whether the item asks for the closest meaning or the opposite.",
+        "Two options that mean the same as each other can both be eliminated.",
+        "Match the intensity of the word to the intensity of the sentence.",
+        "Connotation decides between near-synonyms such as cheap and inexpensive.",
+        "Use the sense of the word that the sentence selects, not its most common sense."
+      ],
+      "example": {
+        "prompt": "The sergeant's reproach stung more than the punishment that followed.",
+        "steps": [
+          "The word is a noun and it stings, so it names something spoken that criticizes.",
+          "Punishment is mentioned separately, so reproach is not punishment.",
+          "Eliminate choices that mean reward, silence or injury.",
+          "Reproach means an expression of disapproval or blame."
+        ],
+        "answer": "Reproach means criticism or blame for a fault."
+      },
+      "checkIds": ["wk-c-09", "wk-c-10", "wk-c-11", "wk-c-12"]
+    }
+  ]
+}

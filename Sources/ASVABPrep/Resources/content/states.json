@@ -1,0 +1,455 @@
+{
+  "fiscalYear": "FY27",
+  "sourceURL": "https://guard.utah.gov/wp-content/uploads/FY27-ARNG-Education-Benefits-Handbook_20260925.pdf",
+  "asOf": "Updated 25 September 2026",
+  "states": [
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "program": "State tuition assistance",
+      "benefit": "Up to $6,585 per semester or $4,390 per quarter for tuition and fees.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "AK",
+      "name": "Alaska",
+      "program": "State tuition assistance",
+      "benefit": "Scholarship covering 100% of tuition and fees, up to 36 credits per state fiscal year at the University of Alaska, and up to $4,000 per fiscal year ($2,500 for certificates).",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "AZ",
+      "name": "Arizona",
+      "program": "State tuition assistance",
+      "benefit": "Up to $250 per semester hour, capped at $5,250 per state fiscal year (1 July to 30 June).",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "program": "State tuition assistance",
+      "benefit": "100% of tuition and fees after other state and federal funding is applied. Bachelor's degree only.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "CA",
+      "name": "California",
+      "program": "State tuition assistance",
+      "benefit": "Maximum nine-month undergraduate award of $14,934, depending on the type of school.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "program": "State tuition assistance",
+      "benefit": "100% tuition, capped at 145 credit hours when attending both a two-year and four-year school.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "CT",
+      "name": "Connecticut",
+      "program": "State tuition assistance",
+      "benefit": "100% tuition.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "DE",
+      "name": "Delaware",
+      "program": "State tuition assistance",
+      "benefit": "Up to 100% of the in-state tuition rate.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "DC",
+      "name": "District of Columbia",
+      "program": "State tuition assistance",
+      "benefit": "Up to $20,000 a year for tuition (less $4,000 if eligible for federal TA), $500 a year for fees, and up to $2,000 for certifications after other aid.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "program": "State tuition assistance",
+      "benefit": "Up to $218.71 per credit hour for undergraduate study and $532.52 for graduate study, subject to available funds.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "program": "State tuition assistance",
+      "benefit": "100% tuition for undergraduates, with the same amount applied to master's degrees. The Georgia Hero Scholarship adds up to $2,000 a year for four years.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "program": "State tuition assistance",
+      "benefit": "100% tuition for undergraduate study and 50% for graduate study at University of Hawaii schools.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "ID",
+      "name": "Idaho",
+      "program": "State tuition assistance",
+      "benefit": "Up to $8,000 per fiscal year for E-9 and below, O-1 to O-3 and W-1 to W-3; up to $4,000 for O-4 and above and W-4 and above. Up to $20,000 per technical program not covered by federal TA.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "IL",
+      "name": "Illinois",
+      "program": "State tuition assistance",
+      "benefit": "100% tuition.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "program": "State tuition assistance",
+      "benefit": "Up to 100% tuition (15 semester hours) and certain fees after federal TA is used. Private universities are capped at $5,000 a year.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "IA",
+      "name": "Iowa",
+      "program": "State tuition assistance",
+      "benefit": "Based on the current budget, never more than 100% or less than 50% of the State Regent's average tuition rate.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "program": "State tuition assistance",
+      "benefit": "100% tuition and required fees for 15 credit hours per semester, capped at the highest public in-state rate.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "program": "State tuition assistance",
+      "benefit": "100% in-state tuition at any Kentucky public college, or up to the average cost of a four-year public college at participating private schools (currently $5,724 per semester).",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "program": "State tuition assistance",
+      "benefit": "100% tuition, plus all mandatory fees for undergraduates.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "ME",
+      "name": "Maine",
+      "program": "State tuition assistance",
+      "benefit": "100% tuition only.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "program": "State tuition assistance",
+      "benefit": "Up to 50% of tuition and fees, and up to $8,500 per member per year, or 50% of the remaining balance after other benefits.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "MA",
+      "name": "Massachusetts",
+      "program": "State tuition assistance",
+      "benefit": "100% tuition and academic fees, capped at 130 credits.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "program": "State tuition assistance",
+      "benefit": "$600 per semester hour, up to $14,400 a year for undergraduates. Graduate study and certifications up to $6,000 a year.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "program": "State tuition assistance",
+      "benefit": "Up to 100% of undergraduate tuition ($620.50 per credit) and up to 75% for graduate and doctoral study ($1,330.12). The Minnesota GI Bill adds $5,000 a year full time, with a $15,000 lifetime cap.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "MS",
+      "name": "Mississippi",
+      "program": "State tuition assistance",
+      "benefit": "$2,500 per semester, up to $10,000 a year at four-year schools and $5,000 a year at two-year schools. Federal TA must be used first.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "MO",
+      "name": "Missouri",
+      "program": "State tuition assistance",
+      "benefit": "Tuition at the University of Missouri rate of $415 per credit hour.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "MT",
+      "name": "Montana",
+      "program": "State tuition assistance",
+      "benefit": "100% tuition.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "program": "State tuition assistance",
+      "benefit": "100% tuition up to the UNL in-state rate for associate and bachelor's degrees, and 50% for graduate and doctoral study.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "program": "State tuition assistance",
+      "benefit": "100% tuition only, through doctorate level for service members and bachelor's degree for spouses or children.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "program": "State tuition assistance",
+      "benefit": "100% tuition. Federal TA must be used first.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "program": "State tuition assistance",
+      "benefit": "100% tuition up to 16 credits per semester for undergraduate and graduate study.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "NM",
+      "name": "New Mexico",
+      "program": "State tuition assistance",
+      "benefit": "100% tuition for up to 90 semester hours at the associate level and 160 at the bachelor's level, with reimbursement for tuition, books and fees.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "program": "State tuition assistance",
+      "benefit": "100% of the SUNY tuition rate.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "program": "State tuition assistance",
+      "benefit": "Up to 100% tuition and fees at NC Community Colleges and UNC Promise schools: up to $3,240 per semester for undergraduate and trade or certificate study, and $3,360 for graduate or doctoral study, based on funding availability.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "ND",
+      "name": "North Dakota",
+      "program": "State tuition assistance",
+      "benefit": "Up to 100% tuition, capped at the highest North Dakota state school rate. Private schools must waive 35% of tuition.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "program": "State tuition assistance",
+      "benefit": "100% tuition at Ohio public schools, or the average public-school cost at private schools.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "program": "State tuition assistance",
+      "benefit": "100% tuition and fees at public in-state schools, up to 18 credits per semester.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "program": "State tuition assistance",
+      "benefit": "100% tuition and universal fees at public schools, $251 per credit at private schools, and a $1,000 annual book stipend. Federal TA must be used first.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "program": "State tuition assistance",
+      "benefit": "Up to $4,428 per semester for full-time students, or $369 per undergraduate credit and $587 per graduate credit for part-time students, including technology fees.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "RI",
+      "name": "Rhode Island",
+      "program": "State tuition assistance",
+      "benefit": "100% tuition for five classes per semester at three state colleges.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "program": "State tuition assistance",
+      "benefit": "Up to $4,000 per semester, capped at $12,000 per academic year and $25,000 overall.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "SD",
+      "name": "South Dakota",
+      "program": "State tuition assistance",
+      "benefit": "100% of tuition at six Board of Regents public schools and four South Dakota technical institutes, after federal TA.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "TN",
+      "name": "Tennessee",
+      "program": "State tuition assistance",
+      "benefit": "100% tuition up to 130 credit hours for undergraduate study and 40 credit hours toward a master's degree.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "program": "State tuition assistance",
+      "benefit": "Up to 12 semester hours per semester for tuition and fees, usable for up to 10 semesters or five years.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "UT",
+      "name": "Utah",
+      "program": "State tuition assistance",
+      "benefit": "100% tuition waiver at public schools, with STA covering up to $7,000 a year for tuition. Subject to available funds.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "VT",
+      "name": "Vermont",
+      "program": "State tuition assistance",
+      "benefit": "100% tuition at any state public college, or the UVM in-state rate as a forgivable loan at state private colleges.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "program": "State tuition assistance",
+      "benefit": "Up to $5,000 per semester, capped at $10,000 per fiscal year. Subject to available funds.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "program": "State tuition assistance",
+      "benefit": "Up to 100% tuition and fees at the University of Washington rate, plus a $500 annual book stipend.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "WV",
+      "name": "West Virginia",
+      "program": "State tuition assistance",
+      "benefit": "Up to $10,000 a year.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "WI",
+      "name": "Wisconsin",
+      "program": "State tuition assistance",
+      "benefit": "Up to the UW-Madison rate, roughly $5,000 for the 2025-26 academic year.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "WY",
+      "name": "Wyoming",
+      "program": "State tuition assistance",
+      "benefit": "100% tuition and mandatory fees at public schools, and $1,500 per semester at private schools.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "PR",
+      "name": "Puerto Rico",
+      "program": "State tuition assistance",
+      "benefit": "Up to 18 credits a year at $50 per credit for certificate and bachelor's study, and $75 per credit for master's or doctoral study, plus up to $1,000 a year for medical specialty study and up to a 25% tuition discount at select institutions.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "GU",
+      "name": "Guam",
+      "program": "State tuition assistance",
+      "benefit": "Lifetime total of 90 undergraduate credits and 30 graduate credits at the University of Guam and Guam Community College.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "VI",
+      "name": "U.S. Virgin Islands",
+      "program": "State tuition assistance",
+      "benefit": "100% tuition waiver, not to exceed 32 semester hours.",
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "FY27 handbook figure. Confirm current terms with your State Education Services Office."
+    },
+    {
+      "code": "AS",
+      "name": "American Samoa",
+      "program": null,
+      "benefit": null,
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "No state tuition assistance program is listed for this territory in the FY27 handbook. Ask your State Education Services Office."
+    },
+    {
+      "code": "MP",
+      "name": "Northern Mariana Islands",
+      "program": null,
+      "benefit": null,
+      "educationURL": "https://www.nationalguard.com/select-your-state",
+      "notes": "No state tuition assistance program is listed for this territory in the FY27 handbook. Ask your State Education Services Office."
+    }
+  ]
+}

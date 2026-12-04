@@ -1,0 +1,197 @@
+{
+  "subtest": "mc",
+  "lessons": [
+    {
+      "id": "mc-1",
+      "title": "Levers, Pulleys and Mechanical Advantage",
+      "summary": "Use one rule to find how much a lever, pulley, ramp or wheel multiplies your force, and what that gain costs you in distance.",
+      "minutes": 14,
+      "plainEnglish": "A simple machine lets you lift more than your hands could manage, as long as you are willing to move farther. The trade is always force for distance. Mechanical advantage is the number that tells you exactly how much force you gain.",
+      "analogy": "A loading ramp is longer than a ladder, but you push a lighter load the whole way up.",
+      "visual": {
+        "kind": "lever",
+        "title": "Effort arm 8 ft, load arm 2 ft: MA = 8 ÷ 2 = 4",
+        "values": [2, 8],
+        "labels": ["load 200 lb", "effort ?"]
+      },
+      "commonMistakes": [
+        "Multiplying the arms instead of dividing: mechanical advantage is effort arm divided by load arm.",
+        "Counting the pulleys instead of the rope segments that support the moving block.",
+        "Assuming a class 3 lever multiplies force; it always gives less force than you put in."
+      ],
+      "sections": [
+        {
+          "heading": "Every machine makes the same trade",
+          "body": "A machine cannot create energy. It lets you push with a small force over a long distance to lift a heavy load a short distance. Mechanical advantage is load divided by effort.\n\nIf the advantage is 4, you lift 4 times the weight, but your hand moves 4 times as far. Pull 4 ft of rope and the load rises 1 ft."
+        },
+        {
+          "heading": "A lever has three parts",
+          "body": "Every lever has a fulcrum where it pivots, a load you are moving, and an effort where you push. The effort arm runs from the fulcrum to your hand. The load arm runs from the fulcrum to the load.\n\nMeasure both arms in the same units before you divide. A 6 ft effort arm with a 2 ft load arm gives an advantage of 3."
+        },
+        {
+          "heading": "Three classes, one rule",
+          "body": "The class depends on which part sits in the middle. Class 1 has the fulcrum in the middle, like a crowbar. Class 2 has the load in the middle, like a wheelbarrow. Class 3 has the effort in the middle, like tweezers.\n\nClasses 1 and 2 usually multiply force. Class 3 always gives an advantage below 1, trading force for speed and reach."
+        },
+        {
+          "heading": "Pulleys: count the ropes",
+          "body": "A fixed pulley only changes the direction you pull, so its advantage is 1. A movable pulley hangs on the rope and is held by two rope segments, so the advantage is 2.\n\nFor a block and tackle, count the segments that support the moving block. Four segments means an advantage of 4: you pull 4 ft of rope for every 1 ft the load rises."
+        },
+        {
+          "heading": "Ramps, wedges and screws",
+          "body": "A ramp, a wedge and a screw are one idea in three shapes. On a frictionless ramp, effort equals load times height divided by ramp length. Lifting 200 lb up a 2 ft rise on a 10 ft ramp takes 40 lb of push.\n\nA wedge splits material with force across its faces. A screw turns rotation into straight travel, and finer threads give more force but slower movement."
+        },
+        {
+          "heading": "The wheel and axle",
+          "body": "A wheel and axle is a lever that keeps turning. Its advantage is the wheel radius divided by the axle radius. A 12 in wheel on a 2 in axle gives an advantage of 6, so 10 lb on the rim lifts 60 lb at the axle.\n\nMoving a lever's fulcrum toward the load does the same thing: it lengthens the effort arm and raises the advantage."
+        }
+      ],
+      "keyFacts": [
+        "Mechanical advantage = load ÷ effort.",
+        "For a lever, advantage = effort arm ÷ load arm.",
+        "Class 1: fulcrum in the middle. Class 2: load. Class 3: effort.",
+        "Fixed pulley 1, movable pulley 2, block and tackle = supporting rope segments.",
+        "Frictionless ramp: effort = load × height ÷ length.",
+        "Wheel and axle: advantage = wheel radius ÷ axle radius."
+      ],
+      "formula": "Mechanical advantage = effort arm / load arm = load / effort",
+      "example": {
+        "prompt": "A lever has its fulcrum 2 ft from a 200 lb load and 8 ft from the effort. What effort balances the load?",
+        "steps": [
+          "Effort arm is 8 ft and load arm is 2 ft, so the advantage is 8 ÷ 2 = 4.",
+          "Effort = load ÷ advantage = 200 ÷ 4.",
+          "Effort = 50 lb."
+        ],
+        "answer": "50 lb of effort balances the 200 lb load, and your hand moves 4 times as far as the load."
+      },
+      "checkIds": ["mc-c-01", "mc-c-02", "mc-c-03", "mc-c-04"]
+    },
+    {
+      "id": "mc-2",
+      "title": "Gears, Structures, Friction and Motion",
+      "summary": "Work out gear speed, torque and direction, then read tension, compression and stability in a structure.",
+      "minutes": 14,
+      "plainEnglish": "Gears trade speed for turning force the same way levers trade distance for force. A bigger driven gear turns slower and pushes harder. Structures follow simple rules too: pulling is tension, pushing is compression, and triangles keep their shape.",
+      "analogy": "Low gear on a bicycle: you pedal quickly and climb easily instead of pushing hard and slowly.",
+      "visual": {
+        "kind": "gear",
+        "title": "12 teeth driving 36 teeth gives a ratio of 3",
+        "values": [12, 36],
+        "labels": ["driver 12 teeth", "driven 36 teeth"]
+      },
+      "commonMistakes": [
+        "Dividing driving teeth by driven teeth instead of the other way around.",
+        "Forgetting that two meshing gears turn in opposite directions.",
+        "Believing an idler gear changes the ratio; it only changes the direction."
+      ],
+      "sections": [
+        {
+          "heading": "Gear ratio in one division",
+          "body": "Gear ratio is driven teeth divided by driving teeth. A 12-tooth gear driving a 36-tooth gear gives a ratio of 3. The driven gear turns one third as fast and delivers about three times the torque.\n\nIf the driver spins at 300 rpm, the driven gear turns at 100 rpm. Speed and torque always trade, so a gearbox never gives both."
+        },
+        {
+          "heading": "Direction flips at every mesh",
+          "body": "Two gears touching always turn in opposite directions. Add a third gear between them and the first and last gears turn the same way again. That middle gear is an idler.\n\nAn idler reverses the output but leaves the ratio alone, because its teeth appear on both sides of the fraction. Gears on one shaft turn together at one speed."
+        },
+        {
+          "heading": "Belts and chains",
+          "body": "A flat belt can slip, so the output slows when the load rises. A chain or a toothed belt locks into the sprocket teeth and keeps the ratio exact. That is why motorcycles and engine timing use chains.\n\nA slipping belt wastes motion as heat and noise. A chain delivers the same speed on every turn, as long as it is adjusted."
+        },
+        {
+          "heading": "Friction, mass and inertia",
+          "body": "Friction opposes sliding between two surfaces. It is useful in brakes and tires, and wasteful in bearings, where oil separates the metal. Mass resists any change in motion, and that resistance is inertia.\n\nDoubling the mass doubles the force needed to speed it up or slow it down, even when friction is zero."
+        },
+        {
+          "heading": "Tension and compression",
+          "body": "A member being pulled is in tension. A member being pushed is in compression. A rope handles tension only, while a column handles compression.\n\nA beam supported at both ends sags in the middle: the top shortens under compression and the bottom stretches under tension. Cracks usually appear where tension is highest, on the underside."
+        },
+        {
+          "heading": "Why triangles hold",
+          "body": "A triangle's side lengths fix every angle, so it cannot change shape unless a side changes length. A rectangle can lean into a parallelogram, which is called racking. That is why trusses and bridges are built from triangles and gates need a diagonal brace.\n\nA low, wide object tips less because its center of gravity stays above its base."
+        }
+      ],
+      "keyFacts": [
+        "Gear ratio = driven teeth ÷ driving teeth.",
+        "Meshing gears turn opposite ways; an idler restores direction without changing the ratio.",
+        "A larger driven gear means more torque and less speed.",
+        "Chains and toothed belts do not slip, so the ratio stays exact.",
+        "Bending puts compression on top and tension on the bottom.",
+        "A triangle cannot rack, which is why trusses use them."
+      ],
+      "formula": "Gear ratio = driven teeth / driving teeth",
+      "example": {
+        "prompt": "A 12-tooth gear turns at 300 rpm and drives a 36-tooth gear. What is the driven gear's speed and torque change?",
+        "steps": [
+          "Gear ratio = 36 ÷ 12 = 3.",
+          "Speed divides by the ratio: 300 ÷ 3 = 100 rpm.",
+          "Torque multiplies by the same ratio, so torque is about three times higher."
+        ],
+        "answer": "100 rpm, with roughly three times the torque and the opposite direction of rotation."
+      },
+      "checkIds": ["mc-c-05", "mc-c-06", "mc-c-07", "mc-c-08"]
+    },
+    {
+      "id": "mc-3",
+      "title": "Fluids, Pressure, Heat and Basic Machines",
+      "summary": "Use pressure, buoyancy, heat and spring rules to predict what a fluid or a machine will do, with the numbers to match.",
+      "minutes": 14,
+      "plainEnglish": "Pressure is force spread over an area. The same push on a small area gives high pressure; spread it over a large area and the pressure drops. Trapped fluids carry that pressure in every direction, which is how a hydraulic jack multiplies force.",
+      "analogy": "A thumb tack works because your small push is concentrated on a tiny point.",
+      "visual": {
+        "kind": "hydraulic",
+        "title": "5 psi on 20 in² gives 100 lb out",
+        "values": [2, 20],
+        "labels": ["input 2 in²", "output 20 in²"]
+      },
+      "commonMistakes": [
+        "Dividing area by force instead of force by area.",
+        "Expecting the large piston to move as far as the small one.",
+        "Thinking steel ships float because steel is light; the hull's average density is what matters."
+      ],
+      "sections": [
+        {
+          "heading": "Pressure is force over area",
+          "body": "Pressure equals force divided by area, measured in psi or pascals. A 100 lb force on 4 square inches is 25 psi. The same force on 1 square inch is 100 psi.\n\nSnowshoes spread your weight so you stay on top of powder. A knife concentrates the same push on a thin edge so it cuts instead of bruising."
+        },
+        {
+          "heading": "Pascal's principle",
+          "body": "Pressure applied to a trapped fluid travels equally in every direction. In a hydraulic press, a small piston creates pressure that pushes on a much larger piston.\n\nA 10 lb push on 2 square inches makes 5 psi. That same 5 psi acting on 20 square inches produces 100 lb of output force, so the press multiplies force ten times."
+        },
+        {
+          "heading": "The distance trade",
+          "body": "The press does not create energy. The volume of fluid moved stays the same, so the small piston must travel ten times as far as the large one. Push the small piston down 10 inches and the large piston rises 1 inch.\n\nYou gain force and lose distance, exactly like a lever with a long effort arm."
+        },
+        {
+          "heading": "Air pressure and depth",
+          "body": "At sea level the atmosphere presses at about 14.7 psi. That pressure pushes water up a straw once you remove air from the top. Under water, pressure grows with depth because more water sits above you, about 0.43 psi per foot of fresh water.\n\nThat rising pressure is why a sealed can crushes as it sinks."
+        },
+        {
+          "heading": "Why things float",
+          "body": "A fluid pushes up on an object with a force equal to the weight of the fluid it displaces. If that buoyant force beats the object's weight, it floats. Density is mass divided by volume.\n\nA 200 g block with a volume of 100 cm3 has a density of 2 g/cm3, denser than water at 1 g/cm3, so it sinks. A steel ship floats because its hollow hull has a low average density."
+        },
+        {
+          "heading": "Heat, expansion and springs",
+          "body": "Heat moves by conduction through solids, by convection through moving fluids, and by radiation with no medium at all. Most materials expand when heated, and a bimetallic strip bends because its two metals expand by different amounts.\n\nA spring stretches in proportion to the force: if 10 lb stretches it 2 inches, then 20 lb stretches it 4 inches, up to its elastic limit."
+        }
+      ],
+      "keyFacts": [
+        "Pressure = force ÷ area, in psi or pascals.",
+        "Pascal's principle: pressure in a trapped fluid acts equally in all directions.",
+        "Hydraulic output force = pressure × large piston area.",
+        "The small piston travels farther by the same ratio.",
+        "Sea-level air pressure is about 14.7 psi.",
+        "A spring's stretch is proportional to the force, within its limit."
+      ],
+      "formula": "Pressure = force / area",
+      "example": {
+        "prompt": "A hydraulic press has a 2 square inch input piston and a 20 square inch output piston. A 10 lb force is applied to the input. What force appears at the output?",
+        "steps": [
+          "Pressure = 10 lb ÷ 2 in² = 5 psi.",
+          "The same 5 psi acts on the 20 in² output piston.",
+          "Force out = 5 psi × 20 in² = 100 lb."
+        ],
+        "answer": "100 lb, with the input piston moving ten times as far as the output piston."
+      },
+      "checkIds": ["mc-c-09", "mc-c-10", "mc-c-11", "mc-c-12"]
+    }
+  ]
+}

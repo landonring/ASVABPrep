@@ -1,0 +1,635 @@
+{
+  "subtest": "si",
+  "questions": [
+    {
+      "id": "si-001",
+      "lesson": "si-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "A claw hammer is designed mainly for...",
+      "options": [
+        "Driving and pulling nails",
+        "Cutting metal",
+        "Measuring angles",
+        "Tightening bolts"
+      ],
+      "answer": 0,
+      "explanation": "The face drives nails and the split claw grips and pulls them. It is not a pry bar or a wrench."
+    },
+    {
+      "id": "si-002",
+      "lesson": "si-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "A Phillips screwdriver is preferred over a flat blade when...",
+      "options": [
+        "The screw is slotted",
+        "The screw head is cross-shaped, so the driver self-centers",
+        "The fastener is a bolt",
+        "You need to pry something loose"
+      ],
+      "answer": 1,
+      "explanation": "The tapered cross tip centers itself in the recess and cams out under excess torque, which helps avoid overtightening."
+    },
+    {
+      "id": "si-003",
+      "lesson": "si-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Which wrench grips all sides of a hex nut?",
+      "options": [
+        "Open-end",
+        "Pipe",
+        "Box-end",
+        "Adjustable"
+      ],
+      "answer": 2,
+      "explanation": "A box-end wrench fully surrounds the nut and contacts all six flats, so it resists slipping better than an open-end."
+    },
+    {
+      "id": "si-004",
+      "lesson": "si-1",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "Compared with a 6-point socket, a 12-point socket is more likely to...",
+      "options": [
+        "Fit in tight spaces",
+        "Require an extension",
+        "Loosen left-hand threads",
+        "Round off a badly rusted nut"
+      ],
+      "answer": 3,
+      "explanation": "Twelve points contact the corners of the fastener. On a rusted nut those corners are the first thing to shear, so six points are safer."
+    },
+    {
+      "id": "si-005",
+      "lesson": "si-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Diagonal cutters are used to...",
+      "options": [
+        "Cut wire",
+        "Loosen bolts",
+        "Measure gaps",
+        "Drive nails"
+      ],
+      "answer": 0,
+      "explanation": "The angled jaws shear wire cleanly. Using them on hardened steel or as pliers damages the cutting edges."
+    },
+    {
+      "id": "si-006",
+      "lesson": "si-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A hacksaw blade with more teeth per inch is best for...",
+      "options": [
+        "Rough cutting soft wood",
+        "Thin wall tubing and hard metal",
+        "Cutting concrete",
+        "Prying joints apart"
+      ],
+      "answer": 1,
+      "explanation": "Fine teeth keep several teeth in contact with thin or hard material, so the blade cuts instead of snagging and snapping."
+    },
+    {
+      "id": "si-007",
+      "lesson": "si-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A file cuts...",
+      "options": [
+        "Only when oiled",
+        "Only in wood",
+        "On the push stroke",
+        "On the pull stroke"
+      ],
+      "answer": 2,
+      "explanation": "File teeth are angled to bite as you push. Dragging the file back under pressure dulls them, so lift it on the return."
+    },
+    {
+      "id": "si-008",
+      "lesson": "si-1",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A feeler gauge is used to measure...",
+      "options": [
+        "Torque",
+        "Length over one meter",
+        "Angle",
+        "Small gaps such as valve or spark plug clearance"
+      ],
+      "answer": 3,
+      "explanation": "A set of thin metal leaves of known thickness is slipped into a gap until one just fits, giving a precise clearance."
+    },
+    {
+      "id": "si-009",
+      "lesson": "si-1",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "A torque wrench should be...",
+      "options": [
+        "Used only for tightening to a specified value",
+        "Used to loosen tight bolts",
+        "Stored under load to stay accurate",
+        "Used as a breaker bar"
+      ],
+      "answer": 0,
+      "explanation": "It is a measuring tool for tightening. Using it to break fasteners loose or as a breaker bar can damage the mechanism."
+    },
+    {
+      "id": "si-010",
+      "lesson": "si-1",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "A try square is used to...",
+      "options": [
+        "Measure torque",
+        "Check a 90-degree angle and mark square lines",
+        "Cut threads",
+        "Measure pressure"
+      ],
+      "answer": 1,
+      "explanation": "The fixed blade and stock form a right angle, so it tests a corner or marks a line square to an edge."
+    },
+    {
+      "id": "si-011",
+      "lesson": "si-2",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Before driving a screw into hardwood, you should...",
+      "options": [
+        "Soak the wood",
+        "Use a longer screw",
+        "Drill a pilot hole",
+        "Remove the head"
+      ],
+      "answer": 2,
+      "explanation": "A pilot hole slightly smaller than the screw's core removes material so the wood does not split, especially near an edge."
+    },
+    {
+      "id": "si-012",
+      "lesson": "si-2",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "A masonry bit is used to drill...",
+      "options": [
+        "Steel plate",
+        "Aluminum only",
+        "Plastic pipe",
+        "Concrete and brick"
+      ],
+      "answer": 3,
+      "explanation": "The carbide tip survives abrasive masonry. Using it on steel dulls the tip quickly because the geometry is wrong."
+    },
+    {
+      "id": "si-013",
+      "lesson": "si-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A circular saw blade with more teeth generally...",
+      "options": [
+        "Cuts slower with a smoother finish",
+        "Cuts faster with a rougher finish",
+        "Is for metal only",
+        "Needs no guard"
+      ],
+      "answer": 0,
+      "explanation": "More teeth take smaller bites, leaving a cleaner edge but removing material more slowly. Fewer teeth rip fast and rough."
+    },
+    {
+      "id": "si-014",
+      "lesson": "si-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A reciprocating saw is best suited to...",
+      "options": [
+        "Precision joinery",
+        "Cutting in tight spaces and demolition",
+        "Threading pipe",
+        "Measuring"
+      ],
+      "answer": 1,
+      "explanation": "The short stroking blade reaches into walls and awkward spots, and the tool is built for rough, fast removal."
+    },
+    {
+      "id": "si-015",
+      "lesson": "si-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A grinding wheel should always be used with...",
+      "options": [
+        "The guard removed for visibility",
+        "No eye protection",
+        "The tool's guard in place",
+        "Loose gloves"
+      ],
+      "answer": 2,
+      "explanation": "The guard contains fragments if the wheel fails. Loose gloves and missing eye protection near a spinning abrasive are dangerous."
+    },
+    {
+      "id": "si-016",
+      "lesson": "si-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A finishing nail differs from a common nail because it has...",
+      "options": [
+        "No head",
+        "A screw thread",
+        "A galvanized coating only",
+        "A small head that can be set below the surface"
+      ],
+      "answer": 3,
+      "explanation": "The small head leaves a tiny hole that is easy to fill, which is why trim carpenters use finishing nails on visible work."
+    },
+    {
+      "id": "si-017",
+      "lesson": "si-2",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "A sheet metal screw is recognized by its...",
+      "options": [
+        "Coarse, sharp threads and a pointed tip",
+        "Flat blunt end",
+        "Fine machine threads",
+        "Square drive only"
+      ],
+      "answer": 0,
+      "explanation": "Sharp, widely spaced threads cut and grip thin metal without a nut, unlike machine screws that need a tapped hole."
+    },
+    {
+      "id": "si-018",
+      "lesson": "si-2",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Washers are used mainly to...",
+      "options": [
+        "Increase thread pitch",
+        "Spread load and protect the surface under a fastener",
+        "Lock two nuts together",
+        "Replace a bolt"
+      ],
+      "answer": 1,
+      "explanation": "A washer enlarges the bearing area under a head or nut, protecting soft material and reducing the chance of pull-through."
+    },
+    {
+      "id": "si-019",
+      "lesson": "si-2",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "A lock washer works by...",
+      "options": [
+        "Adding thread length",
+        "Increasing torque",
+        "Biting into the surface to resist loosening",
+        "Sealing water"
+      ],
+      "answer": 2,
+      "explanation": "Its split ends dig into the bolt head and the work surface, adding friction that resists vibration backing the fastener out."
+    },
+    {
+      "id": "si-020",
+      "lesson": "si-2",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "A toggle bolt is used to fasten to...",
+      "options": [
+        "Solid concrete",
+        "Steel beams",
+        "Glass",
+        "Hollow walls"
+      ],
+      "answer": 3,
+      "explanation": "The toggle opens inside the cavity and clamps the panel from behind, spreading a load that drywall alone cannot carry."
+    },
+    {
+      "id": "si-021",
+      "lesson": "si-3",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "A 2x4 sold as nominal lumber actually measures about...",
+      "options": [
+        "1.5 by 3.5 inches",
+        "2 by 4 inches",
+        "1.75 by 3.75 inches",
+        "2.5 by 4.5 inches"
+      ],
+      "answer": 0,
+      "explanation": "Nominal size is the rough size before planing and drying. Framing lumber is finished to about 1.5 by 3.5 inches."
+    },
+    {
+      "id": "si-022",
+      "lesson": "si-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Hardwood comes from...",
+      "options": [
+        "Cone-bearing trees such as pine",
+        "Broad-leafed trees such as oak and maple",
+        "Any tree grown in winter",
+        "Treated lumber only"
+      ],
+      "answer": 1,
+      "explanation": "Hardwood and softwood describe the tree, not the wood's hardness. Oak and maple are hardwoods; pine and fir are softwoods."
+    },
+    {
+      "id": "si-023",
+      "lesson": "si-3",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "MDF is made from...",
+      "options": [
+        "Solid oak planks",
+        "Layered veneers",
+        "Fine wood fibers pressed with resin",
+        "Galvanized steel"
+      ],
+      "answer": 2,
+      "explanation": "Medium-density fiberboard is ground fiber bonded with resin, giving a smooth uniform panel that swells when it gets wet."
+    },
+    {
+      "id": "si-024",
+      "lesson": "si-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Plywood is strong because...",
+      "options": [
+        "It is a single solid slab",
+        "It contains no glue",
+        "It is always thicker",
+        "Alternating grain directions spread load across layers"
+      ],
+      "answer": 3,
+      "explanation": "Each veneer runs at right angles to its neighbor, so a crack cannot travel straight through and the panel resists splitting."
+    },
+    {
+      "id": "si-025",
+      "lesson": "si-3",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "Welding galvanized steel requires...",
+      "options": [
+        "Good ventilation because the coating gives off toxic fumes",
+        "No ventilation",
+        "Water on the joint",
+        "Removing the ground clamp"
+      ],
+      "answer": 0,
+      "explanation": "The zinc coating vaporizes into fumes that cause metal fume fever, so the area must be ventilated and a respirator used."
+    },
+    {
+      "id": "si-026",
+      "lesson": "si-3",
+      "difficulty": 1,
+      "check": false,
+      "prompt": "Safety glasses in a shop protect against...",
+      "options": [
+        "Loud noise",
+        "Flying chips, dust and sparks",
+        "Chemical spills on the hands",
+        "Heavy lifting"
+      ],
+      "answer": 1,
+      "explanation": "Most eye injuries come from small fast particles. Noise, hand protection and lifting each need different equipment."
+    },
+    {
+      "id": "si-027",
+      "lesson": "si-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Lockout/tagout is used to...",
+      "options": [
+        "Lock the toolbox",
+        "Secure lumber",
+        "Prevent equipment from being energized during service",
+        "Mark scrap"
+      ],
+      "answer": 2,
+      "explanation": "The power source is disconnected and physically locked so no one can start the machine while hands are inside it."
+    },
+    {
+      "id": "si-028",
+      "lesson": "si-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "The safest way to move a heavy crate is to...",
+      "options": [
+        "Bend at the waist and twist",
+        "Lift with straight legs and arms extended",
+        "Drag it by one corner",
+        "Bend at the knees, keep the load close and lift with the legs"
+      ],
+      "answer": 3,
+      "explanation": "Leg muscles take the load while the back stays upright and the crate stays near the body, which limits strain on the spine."
+    },
+    {
+      "id": "si-029",
+      "lesson": "si-3",
+      "difficulty": 3,
+      "check": false,
+      "prompt": "Wood dust in a shop is hazardous mainly because...",
+      "options": [
+        "Fine dust can ignite and damages lungs",
+        "It rusts tools",
+        "It conducts electricity",
+        "It melts glue"
+      ],
+      "answer": 0,
+      "explanation": "Suspended fine dust is an explosion and fire hazard, and inhaled dust damages the respiratory system, so collect it and wear a respirator."
+    },
+    {
+      "id": "si-030",
+      "lesson": "si-3",
+      "difficulty": 2,
+      "check": false,
+      "prompt": "Keeping aisles and workbenches clear mainly prevents...",
+      "options": [
+        "Rust",
+        "Trips and blocked emergency access",
+        "Static buildup",
+        "Blade dulling"
+      ],
+      "answer": 1,
+      "explanation": "Clutter causes falls and blocks the path out in a fire. Housekeeping is the cheapest safety measure in any shop."
+    },
+    {
+      "id": "si-c-01",
+      "lesson": "si-1",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "The safest choice for breaking loose a rusted hex bolt is a...",
+      "options": [
+        "Six-point socket with a breaker bar",
+        "Open-end wrench",
+        "Box-end wrench",
+        "Adjustable wrench"
+      ],
+      "answer": 0,
+      "explanation": "A six-point socket grips the flats fully and a breaker bar applies steady leverage without damaging the head or the ratchet."
+    },
+    {
+      "id": "si-c-02",
+      "lesson": "si-1",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "A wood chisel should be sharpened...",
+      "options": [
+        "On the flat back",
+        "On the bevel side only, keeping the flat back flat",
+        "With a grinder at any angle",
+        "Only when it is hot"
+      ],
+      "answer": 1,
+      "explanation": "The bevel is honed to the edge while the back stays dead flat, so the chisel can pare against a reference surface."
+    },
+    {
+      "id": "si-c-03",
+      "lesson": "si-1",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "A micrometer is used to measure...",
+      "options": [
+        "Torque",
+        "Angles",
+        "Small outside diameters precisely",
+        "Pressure"
+      ],
+      "answer": 2,
+      "explanation": "The spindle and anvil close on the work and a graduated thimble reads the thickness to a fraction of a millimeter."
+    },
+    {
+      "id": "si-c-04",
+      "lesson": "si-1",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "When tightening a row of bolts, you should...",
+      "options": [
+        "Tighten one bolt fully, then the rest",
+        "Use the longest wrench available",
+        "Leave them finger tight",
+        "Tighten them in a sequence that spreads the load evenly"
+      ],
+      "answer": 3,
+      "explanation": "A crossed or spiral sequence seats a gasket or flange gradually, avoiding a distorted joint and uneven clamp load."
+    },
+    {
+      "id": "si-c-05",
+      "lesson": "si-2",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "A drill's chuck key is used to...",
+      "options": [
+        "Tighten the bit in the chuck",
+        "Change the drill's speed",
+        "Reverse rotation",
+        "Lock the trigger"
+      ],
+      "answer": 0,
+      "explanation": "The key engages the chuck's gear teeth so the jaws can be tightened evenly around the bit. Keyless chucks tighten by hand."
+    },
+    {
+      "id": "si-c-06",
+      "lesson": "si-2",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "A miter saw is designed mainly for...",
+      "options": [
+        "Cutting curves",
+        "Cutting accurate angles and crosscuts",
+        "Sanding edges",
+        "Drilling holes"
+      ],
+      "answer": 1,
+      "explanation": "The blade pivots to a set angle and drops through the work, which makes repeatable angled cuts in trim and framing."
+    },
+    {
+      "id": "si-c-07",
+      "lesson": "si-2",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "A pop rivet is used to...",
+      "options": [
+        "Anchor into concrete",
+        "Cut threads",
+        "Join sheet materials from one side",
+        "Seal pipe threads"
+      ],
+      "answer": 2,
+      "explanation": "The tool pulls a mandrel that expands the rivet body behind the panels, so no access to the far side is needed."
+    },
+    {
+      "id": "si-c-08",
+      "lesson": "si-2",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "Machine screws differ from wood screws because they...",
+      "options": [
+        "Are always galvanized",
+        "Have no threads",
+        "Are only for drywall",
+        "Have uniform threads and usually need a nut or tapped hole"
+      ],
+      "answer": 3,
+      "explanation": "Machine threads are uniform along the shank, so they clamp with a nut or threaded hole rather than biting into wood."
+    },
+    {
+      "id": "si-c-09",
+      "lesson": "si-3",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "Particleboard is...",
+      "options": [
+        "Wood particles bonded with resin",
+        "Solid hardwood",
+        "Layered veneer",
+        "Kiln-dried oak"
+      ],
+      "answer": 0,
+      "explanation": "Wood chips and sawdust are pressed with adhesive into a panel. It is inexpensive but weak at edges and swells when wet."
+    },
+    {
+      "id": "si-c-10",
+      "lesson": "si-3",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "A respirator in a dusty shop protects against...",
+      "options": [
+        "Loud noise",
+        "Inhaled dust and fumes",
+        "Flying chips",
+        "Electrical shock"
+      ],
+      "answer": 1,
+      "explanation": "A properly fitted respirator filters particles or vapors from the air you breathe. It does not replace eye or ear protection."
+    },
+    {
+      "id": "si-c-11",
+      "lesson": "si-3",
+      "difficulty": 2,
+      "check": true,
+      "prompt": "Before servicing a powered machine, you should...",
+      "options": [
+        "Remove the guard",
+        "Loosen the blade",
+        "Disconnect and lock out the power",
+        "Run it at low speed"
+      ],
+      "answer": 2,
+      "explanation": "Lockout removes stored energy and keeps anyone from restarting it. Never reach into a machine held only by a switch."
+    },
+    {
+      "id": "si-c-12",
+      "lesson": "si-3",
+      "difficulty": 1,
+      "check": true,
+      "prompt": "Galvanized steel is steel coated with...",
+      "options": [
+        "Copper",
+        "Paint only",
+        "Aluminum foil",
+        "Zinc"
+      ],
+      "answer": 3,
+      "explanation": "A zinc coating sacrifices itself to corrosion, which is why galvanized sheet resists rust outdoors and in damp shops."
+    }
+  ]
+}

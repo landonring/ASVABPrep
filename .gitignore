@@ -1,0 +1,6 @@
+.DS_Store
+.build/
+dist/
+.cloud-attachments/
+*.xcodeproj
+Sources/ASVABPrep/Resources/AppIcon.icns
