@@ -214,6 +214,22 @@ enum SelfCheck {
         let blankCount = blankMatches.filter { $0.status == .qualified }.count
         expect(perfectCount > blankCount, "perfect and blank scores qualify the same number of jobs")
 
+        // Each branch repaints the app, so the palette has to stay distinct and
+        // legible against the dark surface.
+        func luminance(_ c: (r: Double, g: Double, b: Double)) -> Double {
+            func channel(_ v: Double) -> Double { v <= 0.03928 ? v / 12.92 : pow((v + 0.055) / 1.055, 2.4) }
+            return 0.2126 * channel(c.r) + 0.7152 * channel(c.g) + 0.0722 * channel(c.b)
+        }
+        let surface = (r: 0.043, g: 0.055, b: 0.086)
+        let branchColours = Branch.allCases.map { ($0, $0.accentRGB) }
+        expect(Set(branchColours.map { "\($0.1.r)/\($0.1.g)/\($0.1.b)" }).count == Branch.allCases.count,
+               "two branches share an accent colour")
+        for (branch, colour) in branchColours {
+            let contrast = (luminance(colour) + 0.05) / (luminance(surface) + 0.05)
+            expect(contrast >= 3,
+                   "\(branch.shortName) accent contrast is \(String(format: "%.2f", contrast)):1, below 3:1")
+        }
+
         let totalItems = store.bank.values.reduce(0) { $0 + $1.count }
         let totalLessons = store.lessons.count
         print("ASVABPrep self-check")

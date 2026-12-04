@@ -7,14 +7,40 @@ enum Theme {
     static let stroke = Color.white.opacity(0.07)
     static let text = Color(red: 0.906, green: 0.929, blue: 0.969)
     static let secondary = Color(red: 0.588, green: 0.647, blue: 0.737)
-    static let accent = Color(red: 0.345, green: 0.651, blue: 1.0)
-    static let accentSoft = Color(red: 0.345, green: 0.651, blue: 1.0).opacity(0.16)
+    /// The app wears the colour of the branch in the profile. It is set once at
+    /// launch and again whenever the branch changes, before the views rebuild.
+    nonisolated(unsafe) static var accent = Branch.navy.accent
+    static var accentSoft: Color { accent.opacity(0.16) }
     static let success = Color(red: 0.247, green: 0.725, blue: 0.314)
     static let warning = Color(red: 0.824, green: 0.6, blue: 0.133)
     static let danger = Color(red: 0.973, green: 0.318, blue: 0.286)
     static let gold = Color(red: 0.949, green: 0.702, blue: 0.286)
 
     static let fast = Animation.easeOut(duration: 0.18)
+}
+
+/// Service colours, bright enough to read on the dark surface and far enough
+/// apart that a glance tells you which branch the app is set to.
+extension Branch {
+    /// Kept as components so `--self-check` can prove the palette is distinct
+    /// and readable without a running window.
+    var accentRGB: (r: Double, g: Double, b: Double) {
+        switch self {
+        case .army: return (0.62, 0.78, 0.38)
+        case .armyGuard: return (0.50, 0.70, 0.42)
+        case .navy: return (0.345, 0.651, 1.0)
+        case .airForce: return (0.42, 0.80, 0.98)
+        case .airGuard: return (0.30, 0.78, 0.78)
+        case .marines: return (0.95, 0.45, 0.30)
+        case .coastGuard: return (0.99, 0.70, 0.22)
+        case .spaceForce: return (0.62, 0.58, 0.99)
+        }
+    }
+
+    var accent: Color {
+        let c = accentRGB
+        return Color(red: c.r, green: c.g, blue: c.b)
+    }
 }
 
 extension View {

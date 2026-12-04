@@ -50,6 +50,7 @@ struct OnboardingView: View {
                                   spacing: 12) {
                             ForEach(Branch.allCases) { option in
                                 BranchTile(branch: option, selected: branch == option) {
+                                    Theme.accent = option.accent
                                     branch = option
                                 }
                             }
@@ -181,6 +182,10 @@ private struct BranchTile: View {
                 if selected {
                     Image(systemName: "checkmark.circle.fill")
                         .foregroundStyle(Theme.accent)
+                } else {
+                    Circle()
+                        .fill(branch.accent.opacity(0.5))
+                        .frame(width: 6, height: 6)
                 }
             }
             .padding(13)

@@ -45,13 +45,19 @@ struct ProfileView: View {
             LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 10), count: 4), spacing: 10) {
                 ForEach(Branch.allCases) { option in
                     Button {
+                        Theme.accent = option.accent
                         store.profile.branch = option
                         store.saveProfile()
                     } label: {
                         VStack(alignment: .leading, spacing: 3) {
-                            Text(option.shortName)
-                                .font(.system(size: 12, weight: .semibold))
-                                .foregroundStyle(Theme.text)
+                            HStack(spacing: 5) {
+                                Circle()
+                                    .fill(option.accent)
+                                    .frame(width: 6, height: 6)
+                                Text(option.shortName)
+                                    .font(.system(size: 12, weight: .semibold))
+                                    .foregroundStyle(Theme.text)
+                            }
                             Text("AFQT \(option.minimumAFQT)+")
                                 .font(.system(size: 10, design: .rounded))
                                 .foregroundStyle(Theme.secondary)

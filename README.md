@@ -49,6 +49,10 @@ and your work stays in a folder you can open yourself.
 - Eight branches, each with its published AFQT floor, its GED/alternate floor and a short note on current policy (Navy's 31/50 tier split, the Air Force's 31 versus DAFMAN 36, the Army's prep course at 21).
 - Fifty-six states and territories with the state tuition assistance figure from the FY27 Army National Guard Education Benefits Handbook, plus links to your state education office, the MEPS locator and the official ASVAB site.
 - States with no state-funded program say so instead of showing a made-up number.
+- The app wears your branch's colour: olive for the Army, blue for the Navy and Air Force,
+  scarlet for the Marines, orange for the Coast Guard, violet for the Space Force. Buttons,
+  tags, progress bars, selection states and diagrams all follow it, and the profile shows each
+  branch's swatch so you can see what switching will do.
 
 **Study material for all ten subtests**
 

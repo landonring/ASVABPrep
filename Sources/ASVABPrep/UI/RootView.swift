@@ -37,8 +37,10 @@ struct RootView: View {
     private let content = ContentStore.shared
 
     init(initialScreen: NavItem? = nil) {
-        _store = StateObject(wrappedValue: Store())
+        let store = Store()
+        _store = StateObject(wrappedValue: store)
         _selection = State(initialValue: initialScreen ?? RootView.initialScreen)
+        Theme.accent = store.profile.branch.accent
     }
 
     /// `ASVABPREP_SCREEN` lets a build open on a given screen for documentation captures.
@@ -68,6 +70,10 @@ struct RootView: View {
             }
         }
         .preferredColorScheme(.dark)
+        .tint(Theme.accent)
+        .onChange(of: store.profile.branch) { _, branch in
+            Theme.accent = branch.accent
+        }
         .animation(.easeOut(duration: 0.18), value: activeLesson)
         .sheet(item: $session) { active in
             TestRunner(session: active) { report in
@@ -93,6 +99,9 @@ struct RootView: View {
                     .frame(maxWidth: .infinity, maxHeight: .infinity)
             }
         }
+        // A branch change repaints every accent use at once, including views
+        // whose own inputs did not change.
+        .id(store.profile.branch)
     }
 
     private var topBar: some View {
