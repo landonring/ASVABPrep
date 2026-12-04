@@ -165,6 +165,8 @@ enum SelfCheck {
         expect(topSession.level == Difficulty.top, "perfect run left the level at \(topSession.level)")
         expect(topSession.question?.difficulty == 3,
                "after the top band the section served band \(topSession.question?.difficulty ?? -1)")
+        expect(topServed.dropFirst(10).allSatisfy { $0.difficulty == 3 },
+               "a fallback draw left the hardest remaining band")
         expect(topSession.isBelowTarget, "the header did not flag that the top band is used up")
 
         // Harder served items must raise the estimate, not lower it.

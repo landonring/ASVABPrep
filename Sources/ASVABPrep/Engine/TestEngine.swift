@@ -301,14 +301,15 @@ final class TestSession: ObservableObject, Identifiable {
         guard !candidates.isEmpty else { return nil }
         let band = min(max(level, Difficulty.first), Difficulty.top)
         if let exact = candidates.first(where: { $0.difficulty == band }) { return exact }
-        // This section has used up that band. Take the hardest items left, so
-        // the top level never quietly drops into the middle of the bank; the
-        // question's own tag and the header note say when that happens.
-        let ordered = candidates.shuffled().sorted { $0.difficulty < $1.difficulty }
-        let count = ordered.count
-        let lower = Int(Double(count) * Double(band - 1) / Double(Difficulty.top))
-        let upper = max(lower + 1, Int(Double(count) * Double(band) / Double(Difficulty.top)))
-        return Array(ordered[lower..<min(upper, count)]).randomElement()
+        // This section has used up that band. Serve the nearest band that is
+        // still there, harder on a tie, so the top level always gets the
+        // hardest items left instead of sliding into the middle of the bank.
+        let nearest = candidates.map(\.difficulty).min { a, b in
+            let da = abs(a - band), db = abs(b - band)
+            if da != db { return da < db }
+            return a > b
+        } ?? band
+        return candidates.filter { $0.difficulty == nearest }.randomElement()
     }
 
     func finish() -> ScoreReport {
