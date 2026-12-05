@@ -9,9 +9,11 @@ enum DifficultyScale {
     /// Levels the adaptive full test can reach.
     static let testLevels = 200
     /// The full test opens at the bottom so the whole scale is reachable.
-    static let testStart = 1
-    /// Two points per answer, so a perfect 135-question run can reach 200.
-    static let testStep = 2
+    static let testStart = 1.0
+    /// A step and a half per answer. A perfect 135-question run reaches the
+    /// top, and the badge moves through most of the 200 positions instead of
+    /// only the odd ones.
+    static let testStep = 1.5
 
     static let drillFloor = 1
     static let drillTop = drillLevels

@@ -198,7 +198,7 @@ struct PracticeView: View {
                 .font(.system(size: 11.5))
                 .foregroundStyle(Theme.secondary)
                 .fixedSize(horizontal: false, vertical: true)
-            Text("Adaptive, like the real computer test: it opens at level 1 of 200 and climbs. Each correct answer moves you up two levels; a miss moves you down two and the level holds there until your next correct answer. The level carries across all ten sections, and each question shows its own level. When a section runs out of its hardest items, you get the hardest ones left and the header says so.")
+            Text("Adaptive, like the real computer test: it opens at level 1 of 200 and climbs. Each correct answer moves you up a level and a half; a miss moves you down the same and the level holds there until your next correct answer. The level carries across all ten sections, and each question shows its own level. When a section runs out of its hardest items, you get the hardest ones left and the header says so.")
                 .font(.system(size: 11.5))
                 .foregroundStyle(Theme.secondary)
                 .fixedSize(horizontal: false, vertical: true)

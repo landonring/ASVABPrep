@@ -208,7 +208,7 @@ struct TestRunner: View {
                     .font(.system(size: 11))
                     .foregroundStyle(Theme.secondary)
                 if session.form.isAdaptive {
-                    Tag(text: "LEVEL \(session.level) / \(DifficultyScale.testLevels)", color: Theme.gold)
+                    Tag(text: "LEVEL \(Int(session.level.rounded())) / \(DifficultyScale.testLevels)", color: Theme.gold)
                     if session.isBelowTarget && !session.hasHarderLeft {
                         Text("hardest left in this section")
                             .font(.system(size: 9, weight: .medium))

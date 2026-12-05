@@ -46,6 +46,7 @@ enum SelfCheck {
             // and the sets get harder as the level rises.
             var levelMeans: [Double] = []
             var levelSets = Set<String>()
+            var previousSet: Set<String>?
             for level in 1...DifficultyScale.drillLevels {
                 let drill = TestEngine.drill(store: store, subtest: sub, level: level,
                                              progress: StudyProgress())
@@ -59,6 +60,11 @@ enum SelfCheck {
                 expect(served.allSatisfy {
                     (1...DifficultyScale.drillLevels).contains(DifficultyScale.drillLevel(for: $0))
                 }, "\(sub.abbr) level \(level) drill has an item outside the 1...100 scale")
+                let ids = Set(served.map(\.id))
+                if let previousSet {
+                    expect(ids != previousSet, "\(sub.abbr) level \(level) repeats level \(level - 1)")
+                }
+                previousSet = ids
                 let mean = Double(served.map(\.difficulty).reduce(0, +)) / Double(max(served.count, 1))
                 levelMeans.append(mean)
                 levelSets.insert(served.map(\.id).sorted().joined(separator: ","))
@@ -181,24 +187,28 @@ enum SelfCheck {
             adaptive.answer(question.answer)
             adaptive.next()
         }
-        expect(adaptive.level == DifficultyScale.testStart + 10,
+        let climbed = DifficultyScale.testStart + 5 * DifficultyScale.testStep
+        expect(abs(adaptive.level - climbed) < 0.001,
                "five correct answers reached level \(adaptive.level)")
         if let question = adaptive.question { adaptive.answer((question.answer + 1) % 4) }
-        expect(adaptive.level == DifficultyScale.testStart + 8,
+        let dropped = climbed - DifficultyScale.testStep
+        expect(abs(adaptive.level - dropped) < 0.001,
                "a miss dropped to level \(adaptive.level)")
         adaptive.next()
         if let question = adaptive.question { adaptive.answer((question.answer + 1) % 4) }
-        expect(adaptive.level == DifficultyScale.testStart + 8,
+        expect(abs(adaptive.level - dropped) < 0.001,
                "a second miss kept dropping to level \(adaptive.level)")
         adaptive.next()
         if let question = adaptive.question { adaptive.answer(question.answer) }
-        expect(adaptive.level == DifficultyScale.testStart + 10,
+        expect(abs(adaptive.level - climbed) < 0.001,
                "a correct answer left the level at \(adaptive.level)")
 
         // A perfect run has to reach the top of the 200-level scale, not stop
-        // after a handful of items.
-        expect(perfectSession.level == DifficultyScale.testTop,
+        // after a handful of items, and it has to serve the top band.
+        expect(abs(perfectSession.level - Double(DifficultyScale.testTop)) < 0.001,
                "perfect run ended at level \(perfectSession.level)")
+        expect(perfectSession.served.flatMap { $0 }.contains { $0.difficulty == 4 },
+               "perfect run never served a band-4 item")
         expect(perfectSession.served.flatMap { $0 }.allSatisfy {
             (1...DifficultyScale.testLevels).contains(DifficultyScale.testLevel(for: $0))
         }, "a served test item sits outside the 1...200 scale")
@@ -214,7 +224,7 @@ enum SelfCheck {
             weakAnswered += 1
             weakSession.next()
         }
-        expect(weakSession.level == DifficultyScale.testFloor,
+        expect(abs(weakSession.level - Double(DifficultyScale.testFloor)) < 0.001,
                "all-wrong run ended at level \(weakSession.level)")
         expect(weakSession.served.flatMap { $0 }.contains { $0.difficulty == 1 },
                "all-wrong run never served a band-1 item")
@@ -222,7 +232,7 @@ enum SelfCheck {
         // Once a section has used its top items, the header has to know it and
         // say the hardest ones are left rather than pretending the target held.
         let noteSession = TestSession(form: TestEngine.fullForm(store: store, progress: StudyProgress()))
-        for _ in 0..<100 {
+        for _ in 0..<135 {
             guard let question = noteSession.question else { break }
             noteSession.answer(question.answer)
             noteSession.next()

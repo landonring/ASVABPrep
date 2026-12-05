@@ -9,6 +9,10 @@ struct DashboardView: View {
     let openResults: () -> Void
     let openJobs: () -> Void
 
+    /// The class drill is a middle-of-the-bank review. It does not follow the
+    /// Practice slider, so the row says which level it will use.
+    private let drillLevel = 50
+
     private var branch: Branch { store.profile.branch }
     private var target: Int { branch.minimumAFQT }
     private var latest: Attempt? { store.progress.attempts.first }
@@ -149,6 +153,11 @@ struct DashboardView: View {
                                     .font(.system(size: 12.5, weight: .medium))
                                     .foregroundStyle(Theme.text)
                                     .lineLimit(1)
+                                if task.kind == .drill {
+                                    Text("LV \(drillLevel)")
+                                        .font(.system(size: 8.5, weight: .bold, design: .rounded))
+                                        .foregroundStyle(Theme.gold)
+                                }
                             }
                             Text(task.reason)
                                 .font(.system(size: 10.5))
@@ -196,7 +205,8 @@ struct DashboardView: View {
         case .lesson:
             if let id = task.lessonID, let lesson = content.lessons[id] { openLesson(lesson) }
         case .drill:
-            startTest(TestEngine.drill(store: content, subtest: task.subtest, progress: store.progress))
+            startTest(TestEngine.drill(store: content, subtest: task.subtest,
+                                       level: drillLevel, progress: store.progress))
         case .review:
             openResults()
         }
