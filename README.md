@@ -317,7 +317,8 @@ Use `--prefix ~/Applications` to install somewhere else, or `--no-launch` to ski
 
 ### Publishing a release
 
-Version-bump `VERSION` in `build.sh`, `install.sh` and `Support/Info.plist`, run `./build.sh`, then
+Version-bump `VERSION` in `build.sh`, `install.sh` and `Support/Info.plist`, plus the fallback in
+`Sources/ASVABPrep/UI/ProfileScreen.swift`, run `./build.sh`, then
 create a tag `v1.0.7` and attach exactly three assets:
 
 - `install.sh`
