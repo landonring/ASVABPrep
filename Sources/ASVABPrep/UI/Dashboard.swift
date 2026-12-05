@@ -9,9 +9,11 @@ struct DashboardView: View {
     let openResults: () -> Void
     let openJobs: () -> Void
 
-    /// The class drill is a middle-of-the-bank review. It does not follow the
-    /// Practice slider, so the row says which level it will use.
-    private let drillLevel = 50
+    /// The class drill uses the same level as the Practice slider, stored in
+    /// UserDefaults so either screen can change it.
+    @AppStorage("drillLevel") private var drillLevelValue = 50.0
+
+    private var drillLevel: Int { Int(drillLevelValue.rounded()) }
 
     private var branch: Branch { store.profile.branch }
     private var target: Int { branch.minimumAFQT }
@@ -157,6 +159,8 @@ struct DashboardView: View {
                                     Text("LV \(drillLevel)")
                                         .font(.system(size: 8.5, weight: .bold, design: .rounded))
                                         .foregroundStyle(Theme.gold)
+                                        .fixedSize()
+                                        .layoutPriority(1)
                                 }
                             }
                             Text(task.reason)

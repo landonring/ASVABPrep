@@ -54,8 +54,8 @@ enum TestEngine {
     }
 
     /// A drill at one point on the 1...100 scale. Eight items come from the
-    /// closest ranks and four rotate through the next ten, so every level has
-    /// its own set while staying close to the target. Level 1 is the easiest
+    /// closest ranks and four rotate through the next ten, so each level draws
+    /// its own mix while staying close to the target. Level 1 is the easiest
     /// end of the shifted ladder and level 100 the hardest.
     static func drill(store: ContentStore, subtest: Subtest, level: Int = 50,
                       count: Int = 12, progress: StudyProgress) -> TestForm {
@@ -303,7 +303,8 @@ final class TestSession: ObservableObject, Identifiable {
     // MARK: - Adaptive selection
 
     /// Draws questions until `target` is materialized, never past the section's
-    /// planned size. The band is chosen by the level at the moment of the draw.
+    /// planned size. The difficulty is chosen by the level at the moment of the
+    /// draw.
     private func materialize(section index: Int, through target: Int) {
         guard form.sections.indices.contains(index), form.sections[index].isAdaptive else { return }
         let section = form.sections[index]

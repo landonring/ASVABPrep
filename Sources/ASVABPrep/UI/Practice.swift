@@ -7,8 +7,9 @@ struct PracticeView: View {
 
     @State private var afqtTimed = false
     /// The chosen point on the 1...100 drill scale. One control drives every
-    /// subtest card below it.
-    @State private var drillLevelValue = 50.0
+    /// subtest card below it, and the Dashboard's class drill reads the same
+    /// stored value.
+    @AppStorage("drillLevel") private var drillLevelValue = 50.0
 
     private var drillLevel: Int { Int(drillLevelValue.rounded()) }
 
@@ -37,7 +38,7 @@ struct PracticeView: View {
                 }
 
                 VStack(alignment: .leading, spacing: 12) {
-                    SectionHeading(title: "Subtest drills", subtitle: "100 levels, easiest to hardest · 12 items around the level · instant feedback, no clock")
+                    SectionHeading(title: "Subtest drills", subtitle: "100 levels over the four-band bank · 12 items around the level · instant feedback, no clock")
                     drillLevelPanel
                     LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 12), count: 2), spacing: 12) {
                         ForEach(content.subtests) { info in
@@ -80,7 +81,7 @@ struct PracticeView: View {
                                     .contentShape(Rectangle())
                                 }
                                 .buttonStyle(.plain)
-                                .help("Twelve items around level \(drillLevel) of 100, easiest first")
+                                .help("Twelve items around level \(drillLevel) of 100, closest first")
                             }
                             .padding(11)
                             .background(
