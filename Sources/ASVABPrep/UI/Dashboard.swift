@@ -9,12 +9,6 @@ struct DashboardView: View {
     let openResults: () -> Void
     let openJobs: () -> Void
 
-    /// The class drill uses the same level as the Practice slider, stored in
-    /// UserDefaults so either screen can change it.
-    @AppStorage("drillLevel") private var drillLevelValue = 50.0
-
-    private var drillLevel: Int { Int(drillLevelValue.rounded()) }
-
     private var branch: Branch { store.profile.branch }
     private var target: Int { branch.minimumAFQT }
     private var latest: Attempt? { store.progress.attempts.first }
@@ -155,13 +149,6 @@ struct DashboardView: View {
                                     .font(.system(size: 12.5, weight: .medium))
                                     .foregroundStyle(Theme.text)
                                     .lineLimit(1)
-                                if task.kind == .drill {
-                                    Text("LV \(drillLevel)")
-                                        .font(.system(size: 8.5, weight: .bold, design: .rounded))
-                                        .foregroundStyle(Theme.gold)
-                                        .fixedSize()
-                                        .layoutPriority(1)
-                                }
                             }
                             Text(task.reason)
                                 .font(.system(size: 10.5))
@@ -210,7 +197,7 @@ struct DashboardView: View {
             if let id = task.lessonID, let lesson = content.lessons[id] { openLesson(lesson) }
         case .drill:
             startTest(TestEngine.drill(store: content, subtest: task.subtest,
-                                       level: drillLevel, progress: store.progress))
+                                       progress: store.progress))
         case .review:
             openResults()
         }

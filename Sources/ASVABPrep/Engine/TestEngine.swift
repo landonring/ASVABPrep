@@ -2,8 +2,8 @@ import Foundation
 
 struct TestSection: Identifiable {
     let subtest: Subtest
-    /// The exact items for a drill or AFQT section; the candidate pool for an
-    /// adaptive section, which draws from it as the level moves.
+    /// The candidate pool for an adaptive section, which draws from it as the
+    /// hidden level moves.
     let questions: [Question]
     /// Seconds allowed. Zero means untimed.
     let seconds: Int
@@ -46,101 +46,31 @@ enum TestEngine {
         let sections = store.subtests.filter(\.afqt).compactMap { info -> TestSection? in
             guard let sub = Subtest(rawValue: info.id),
                   let pool = store.bank[sub], !pool.isEmpty else { return nil }
-            let selected = pick(from: pool, count: info.count, progress: progress)
-            return TestSection(subtest: sub, questions: selected,
-                               seconds: timed ? info.minutes * 60 : 0, adaptiveCount: nil)
+            return TestSection(subtest: sub, questions: pool.shuffled(),
+                               seconds: timed ? info.minutes * 60 : 0,
+                               adaptiveCount: min(info.count, pool.count))
         }
         return TestForm(kind: .afqt, title: "AFQT Focus Test", sections: sections)
     }
 
-    /// A drill at one point on the 1...100 scale. Eight items come from the
-    /// closest ranks and four rotate through the next ten, so each level draws
-    /// its own mix while staying close to the target. Level 1 is the easiest
-    /// end of the shifted ladder and level 100 the hardest.
-    static func drill(store: ContentStore, subtest: Subtest, level: Int = 50,
-                      count: Int = 12, progress: StudyProgress) -> TestForm {
-        // Drills keep the shifted ladder: band 1 stays in the full test only.
-        let pool = (store.bank[subtest] ?? []).filter { $0.difficulty >= 2 }
-        let target = min(max(level, DifficultyScale.drillFloor), DifficultyScale.drillTop)
-        var selected = drillSelection(pool: pool, target: target, count: count,
-                                      seed: subtest.rawValue, salt: 0)
-        // A shuffled tail can land on the same four items two levels running.
-        // Rotate the salt until this level differs from its neighbour, so the
-        // slider always changes what is on screen.
-        if target > DifficultyScale.drillFloor {
-            let previous = drillSelection(pool: pool, target: target - 1, count: count,
-                                          seed: subtest.rawValue, salt: 0)
-            var salt = 0
-            while salt < 8 && Set(selected.map(\.id)) == Set(previous.map(\.id)) {
-                salt += 1
-                selected = drillSelection(pool: pool, target: target, count: count,
-                                          seed: subtest.rawValue, salt: salt)
-            }
-        }
-        // A level is a target, not a single band: the set spans the items
-        // around it. Open on the items closest to the chosen level, then let
-        // the set fan out. A missed item goes ahead at the same distance.
-        let ordered = selected.sorted { a, b in
-            let la = DifficultyScale.drillLevel(for: a)
-            let lb = DifficultyScale.drillLevel(for: b)
-            let da = abs(la - target)
-            let db = abs(lb - target)
-            if da != db { return da < db }
-            if la != lb { return la < lb }
-            let ma = progress.missedCounts[a.id] != nil
-            let mb = progress.missedCounts[b.id] != nil
-            if ma != mb { return ma }
-            return a.id < b.id
-        }
-        return TestForm(kind: .drill, title: "\(store.name(subtest)) · Level \(target)",
-                        sections: [TestSection(subtest: subtest, questions: ordered,
-                                               seconds: 0, adaptiveCount: nil)])
-    }
-
-    /// The raw set for one level, before display ordering. Kept pure so the
-    /// collision check above can ask for a neighbouring level without a form.
-    private static func drillSelection(pool: [Question], target: Int, count: Int,
-                                       seed: String, salt: Int) -> [Question] {
-        let third = max(DifficultyScale.drillLevels / 3, 1)
-        let targetBand = target <= third ? 2 : (target <= third * 2 ? 3 : 4)
-        let ranked = pool.sorted { a, b in
-            let da = abs(DifficultyScale.drillLevel(for: a) - target)
-            let db = abs(DifficultyScale.drillLevel(for: b) - target)
-            if da != db { return da < db }
-            return a.id < b.id
-        }
-        let wanted = min(count, ranked.count)
-        let core = Array(ranked.prefix(min(8, wanted)))
-        // The tail keeps the level's band honest: no band-4 item at level 1
-        // and no band-2 item at level 100.
-        let tailPool = ranked.dropFirst(core.count).prefix(10).filter {
-            $0.difficulty >= targetBand - 1 && $0.difficulty <= targetBand + 1
-        }
-        var tail = Array(tailPool)
-        if tail.count < wanted - core.count {
-            for question in ranked.dropFirst(core.count) where !tail.contains(question) {
-                tail.append(question)
-                if tail.count == wanted - core.count { break }
-            }
-        }
-        var rng = DifficultyScale.SeededGenerator(
-            seed: DifficultyScale.hash("\(seed)-drill-\(target)-\(salt)")
+    /// A 12-item adaptive drill for one subtest. Every drill starts at step 1
+    /// and moves one step per answer; the level is managed by TestSession and
+    /// never shown.
+    static func drill(store: ContentStore, subtest: Subtest, count: Int = 12,
+                      progress: StudyProgress) -> TestForm {
+        let pool = (store.bank[subtest] ?? []).shuffled()
+        let planned = min(count, pool.count)
+        return TestForm(
+            kind: .drill,
+            title: store.name(subtest),
+            sections: [TestSection(subtest: subtest, questions: pool, seconds: 0,
+                                   adaptiveCount: planned)]
         )
-        let rotating = Array(tail.shuffled(using: &rng).prefix(max(wanted - core.count, 0)))
-        return core + rotating
-    }
-
-    /// Prefers items you have missed, then fills randomly so repeats stay low.
-    private static func pick(from pool: [Question], count: Int, progress: StudyProgress) -> [Question] {
-        guard count < pool.count else { return pool.shuffled() }
-        let missed = pool.filter { progress.missedCounts[$0.id] != nil }.shuffled()
-        let rest = pool.filter { progress.missedCounts[$0.id] == nil }.shuffled()
-        return Array((missed + rest).prefix(count))
     }
 }
 
-/// A live attempt. Owns answers, flags, the per-section clock and — on the full
-/// test — the adaptive level that decides which difficulty the next item has.
+/// A live attempt. Owns answers, flags, the per-section clock and the hidden
+/// adaptive level that decides which difficulty the next item has.
 final class TestSession: ObservableObject, Identifiable {
     let id = UUID()
     let form: TestForm
@@ -155,9 +85,16 @@ final class TestSession: ObservableObject, Identifiable {
     @Published private(set) var isPaused = false
     /// Set when the clock runs out on a timed section so the runner can move on.
     @Published var sectionExpired = false
-    /// Current adaptive level on the 1...200 scale. Starts at 1 and moves a
-    /// step and a half per answer, capped at both ends.
-    @Published private(set) var level: Double = DifficultyScale.testStart
+    /// Each section starts at 1 and keeps its own hidden level. A subtest is a
+    /// fresh start even in the middle of a full test.
+    private var sectionLevels: [Double]
+    /// The order questions were first answered in each section. The grid can
+    /// answer out of served order; replaying this order keeps the one-step rule
+    /// faithful to what the user actually did.
+    private var answerOrder: [[String]]
+    var level: Double {
+        sectionLevels.indices.contains(sectionIndex) ? sectionLevels[sectionIndex] : DifficultyScale.start
+    }
 
     /// Questions materialized so far, one list per section. Fixed sections are
     /// filled at init; adaptive sections grow as the test is worked.
@@ -169,6 +106,8 @@ final class TestSession: ObservableObject, Identifiable {
     init(form: TestForm) {
         self.form = form
         self.served = form.sections.map { $0.isAdaptive ? [] : $0.questions }
+        self.sectionLevels = Array(repeating: DifficultyScale.start, count: form.sections.count)
+        self.answerOrder = Array(repeating: [], count: form.sections.count)
         remaining = form.sections.first?.seconds ?? 0
         materialize(section: 0, through: 0)
     }
@@ -184,22 +123,6 @@ final class TestSession: ObservableObject, Identifiable {
         return list.indices.contains(index) ? list[index] : nil
     }
 
-    /// True when the question in front of you sits below the target level. The
-    /// badge says the target; this says the served item is below it.
-    var isBelowTarget: Bool {
-        guard form.isAdaptive, let question else { return false }
-        return Double(DifficultyScale.testLevel(for: question)) < level
-    }
-    /// True when no unused item in this section sits above the current one, so
-    /// "hardest left" is an honest thing to say.
-    var hasHarderLeft: Bool {
-        guard form.isAdaptive, let question else { return false }
-        let current = DifficultyScale.testLevel(for: question)
-        let used = Set(served[sectionIndex].map(\.id))
-        return section.questions.contains {
-            !used.contains($0.id) && DifficultyScale.testLevel(for: $0) > current
-        }
-    }
     var isLastSection: Bool { sectionIndex >= form.sections.count - 1 }
     var sectionTimeUp: Bool { section.isTimed && remaining <= 0 }
 
@@ -211,30 +134,31 @@ final class TestSession: ObservableObject, Identifiable {
 
     func answer(_ index: Int) {
         guard let question else { return }
+        if answers[question.id] == nil {
+            answerOrder[sectionIndex].append(question.id)
+        }
         answers[question.id] = index
         guard section.isAdaptive else { return }
-        // Answers can be changed before submit, so replay the whole run rather
-        // than only counting the first tap. Correcting a miss lifts the level
-        // back; changing a right answer to a wrong one lowers it.
+        // Answers can be changed before submit, so replay the section in the
+        // order it was answered. Correcting a miss lifts the level back;
+        // changing a right answer to a wrong one lowers it.
         recomputeLevel()
     }
 
     private func recomputeLevel() {
-        var newLevel = DifficultyScale.testStart
-        var held = false
-        for questions in served {
-            for question in questions {
-                guard let index = answers[question.id] else { continue }
-                if question.isCorrect(index) {
-                    newLevel = min(newLevel + DifficultyScale.testStep, Double(DifficultyScale.testTop))
-                    held = false
-                } else if !held {
-                    newLevel = max(newLevel - DifficultyScale.testStep, Double(DifficultyScale.testFloor))
-                    held = true
-                }
+        guard served.indices.contains(sectionIndex) else { return }
+        var byID: [String: Question] = [:]
+        for question in served[sectionIndex] { byID[question.id] = question }
+        var newLevel = DifficultyScale.start
+        for id in answerOrder[sectionIndex] {
+            guard let question = byID[id], let index = answers[id] else { continue }
+            if question.isCorrect(index) {
+                newLevel = min(newLevel + DifficultyScale.step, DifficultyScale.top)
+            } else {
+                newLevel = max(newLevel - DifficultyScale.step, DifficultyScale.floor)
             }
         }
-        level = newLevel
+        sectionLevels[sectionIndex] = newLevel
     }
 
     func toggleFlag() {
@@ -265,6 +189,8 @@ final class TestSession: ObservableObject, Identifiable {
         recordSectionTime()
         guard !isLastSection else { return }
         sectionIndex += 1
+        sectionLevels[sectionIndex] = DifficultyScale.start
+        answerOrder[sectionIndex] = []
         questionIndex = 0
         remaining = section.seconds
         sectionExpired = false
@@ -321,14 +247,15 @@ final class TestSession: ObservableObject, Identifiable {
         let used = Set(served[index].map(\.id))
         let candidates = section.questions.filter { !used.contains($0.id) }
         guard !candidates.isEmpty else { return nil }
-        // Find the item closest to the current target. Ties go to the harder
+        // Find the item closest to this section's hidden step. Ties go to the harder
         // item, and the shuffle keeps two equally close items from always
         // appearing in the same order.
+        let target = sectionLevels[index]
         return candidates.shuffled().min { a, b in
-            let da = abs(Double(DifficultyScale.testLevel(for: a)) - level)
-            let db = abs(Double(DifficultyScale.testLevel(for: b)) - level)
+            let da = abs(Double(DifficultyScale.level(for: a)) - target)
+            let db = abs(Double(DifficultyScale.level(for: b)) - target)
             if da != db { return da < db }
-            return DifficultyScale.testLevel(for: a) > DifficultyScale.testLevel(for: b)
+            return DifficultyScale.level(for: a) > DifficultyScale.level(for: b)
         }
     }
 

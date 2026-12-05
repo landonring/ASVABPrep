@@ -13,7 +13,7 @@
 
 <p align="center">
   <b>Pick your branch, pick your state, then study for the ASVAB the way it is actually given.</b><br>
-  Thirty visual lessons, 432 multiple-choice items, a 100-level drill ladder, a 135-item adaptive practice test with 200 difficulty levels, and the jobs your scores actually unlock.
+  Thirty visual lessons, 432 multiple-choice items, a 135-item adaptive practice test, subtest drills that adjust in the background, and the jobs your scores actually unlock.
 </p>
 
 <p align="center">
@@ -34,7 +34,7 @@ only four of them.
 ASVAB Prep answers both. You choose your branch and your state once, and the app turns that into a
 target score, the line scores that branch actually reads, and the Guard education benefits for where
 you live. Study is organised by subtest with three lessons each, every lesson ends with four checks,
-and Practice serves a full 135-item adaptive test with the real clocks, a 100-level drill ladder, or a
+and Practice serves a full 135-item adaptive test with the real clocks, adaptive subtest drills, or a
 shorter AFQT-only test with the clock off. Results break the attempt down by subtest, estimate your AFQT percentile and category,
 compute your branch's line scores, and name the three subtests to work on next.
 
@@ -88,9 +88,9 @@ synonyms, so a decent score there should make the real section feel easier.
 
 **A practice test that behaves like the real one**
 - Full Practice ASVAB: exactly 135 items in official order, with each subtest's real clock, a countdown, flag-for-review, a jump grid and a submit guard that tells you how many are unanswered.
-- Adaptive difficulty, like the computer test: it opens at level 1 of 200 and climbs. Each correct answer moves you up a level and a half; a miss moves you down the same and the level holds there until your next correct answer. The level carries across all ten sections, a badge shows it, and every question carries its own level tag. When a section uses up its hardest items, you get the hardest ones left and the header says so.
-- AFQT Focus Test: only AR, WK, PC and MK, untimed by default with a switch for the real per-subtest clocks.
-- Subtest drills: 100 levels over the four-band bank with instant feedback and the explanation. One slider picks the level for every subtest, and the Dashboard drill uses the same stored level. A drill serves twelve items around that point, opening on the closest and fanning out. The ladder is shifted up so level 1 is the old medium band. The bank is finite, so nearby levels share items; each level draws its own mix.
+- Adaptive difficulty, like the computer test: every test and subtest starts at level 1. A correct answer moves up one level; a miss moves down one. Each subtest starts fresh at 1, even inside the full test. The level stays in the background, with no slider, badge or per-question tag.
+- AFQT Focus Test: only AR, WK, PC and MK, adaptive like the full test, untimed by default with a switch for the real per-subtest clocks.
+- Subtest drills: twelve adaptive questions with instant feedback and the explanation. Every drill starts at level 1 and moves one level per answer, exactly like the test. The level is not shown; the questions simply get harder or easier with your answers.
 - Assembling Objects items are drawn from compact shape specs, with the correct join and three near-misses (mirrored, rotated, gapped). The real subtest uses photographs; the app says so in the lesson.
 
 **Scoring you can reason about**
@@ -292,7 +292,7 @@ You can check the app's content and scoring without opening a window:
 ```
 
 That validates every lesson, question, check, state record, job entry, generated class and scoring
-path (9,486 assertions) and exits non-zero if anything fails. It also checks that no answer position
+path (4,332 assertions) and exits non-zero if anything fails. It also checks that no answer position
 dominates a bank, that Assembling Objects items cannot have two identical choices, and that every
 lesson carries a plain-English explanation and a diagram kind the renderer knows.
 

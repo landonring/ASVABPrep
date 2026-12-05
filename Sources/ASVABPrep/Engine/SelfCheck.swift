@@ -41,48 +41,35 @@ enum SelfCheck {
                 }
             }
 
-            // Drills expose the full 1...100 scale. Every level produces a
-            // full set, every item stays on the shifted ladder (bands 2...4),
-            // and the sets get harder as the level rises.
-            var levelMeans: [Double] = []
-            var levelSets = Set<String>()
-            var previousSet: Set<String>?
-            for level in 1...DifficultyScale.drillLevels {
-                let drill = TestEngine.drill(store: store, subtest: sub, level: level,
-                                             progress: StudyProgress())
-                let served = drill.sections.first?.questions ?? []
-                expect(served.count == min(12, pool.count),
-                       "\(sub.abbr) level \(level) drill served \(served.count) items, expected \(min(12, pool.count))")
-                expect(Set(served.map(\.id)).count == served.count,
-                       "\(sub.abbr) level \(level) drill repeats an item")
-                expect(served.allSatisfy { $0.difficulty >= 2 },
-                       "\(sub.abbr) level \(level) drill reached below the shifted ladder")
-                expect(served.allSatisfy {
-                    (1...DifficultyScale.drillLevels).contains(DifficultyScale.drillLevel(for: $0))
-                }, "\(sub.abbr) level \(level) drill has an item outside the 1...100 scale")
-                let ids = Set(served.map(\.id))
-                if let previousSet {
-                    expect(ids != previousSet, "\(sub.abbr) level \(level) repeats level \(level - 1)")
-                }
-                previousSet = ids
-                let mean = Double(served.map(\.difficulty).reduce(0, +)) / Double(max(served.count, 1))
-                levelMeans.append(mean)
-                levelSets.insert(served.map(\.id).sorted().joined(separator: ","))
+            // Every drill is adaptive: twelve items, starting at step 1 and
+            // moving one step per answer. The form itself carries no level.
+            let drill = TestEngine.drill(store: store, subtest: sub, progress: StudyProgress())
+            expect(drill.isAdaptive, "\(sub.abbr) drill is not adaptive")
+            expect(drill.sections.count == 1, "\(sub.abbr) drill has \(drill.sections.count) sections")
+            let planned = min(12, pool.count)
+            expect(drill.sections.first?.plannedCount == planned,
+                   "\(sub.abbr) drill plans \(drill.sections.first?.plannedCount ?? -1) items, expected \(planned)")
+            let drillSession = TestSession(form: drill)
+            expect(drillSession.level == DifficultyScale.start,
+                   "\(sub.abbr) drill starts at level \(drillSession.level)")
+            let easiestBand = pool.map(\.difficulty).min() ?? 1
+            expect(drillSession.question?.difficulty == easiestBand,
+                   "\(sub.abbr) drill opens with band \(drillSession.question?.difficulty ?? -1), expected \(easiestBand)")
+            var drillIDs = Set<String>()
+            var drillServed = 0
+            while let question = drillSession.question, drillServed < planned {
+                expect(drillIDs.insert(question.id).inserted,
+                       "\(sub.abbr) drill repeats \(question.id)")
+                expect((1...DifficultyScale.levels).contains(DifficultyScale.level(for: question)),
+                       "\(sub.abbr) drill item is outside the hidden scale")
+                drillSession.answer(question.answer)
+                drillSession.next()
+                drillServed += 1
             }
-            // The three band thirds must not go backwards, and the whole scale
-            // has to climb.
-            expect(levelMeans[33] >= levelMeans[0], "\(sub.abbr) level 34 is easier than level 1")
-            expect(levelMeans[66] >= levelMeans[33], "\(sub.abbr) level 67 is easier than level 34")
-            expect(levelMeans[99] >= levelMeans[66], "\(sub.abbr) level 100 is easier than level 67")
-            expect(levelMeans[99] > levelMeans[0], "\(sub.abbr) has no difficulty ramp from level 1 to 100")
-            expect(levelSets.count >= 50,
-                   "\(sub.abbr) has only \(levelSets.count) different sets across 100 levels")
-            let easiest = TestEngine.drill(store: store, subtest: sub, level: 1,
-                                           progress: StudyProgress()).sections.first?.questions ?? []
-            let hardest = TestEngine.drill(store: store, subtest: sub, level: 100,
-                                           progress: StudyProgress()).sections.first?.questions ?? []
-            expect(easiest.contains { $0.difficulty == 2 }, "\(sub.abbr) level 1 has no band-2 item")
-            expect(hardest.contains { $0.difficulty == 4 }, "\(sub.abbr) level 100 has no band-4 item")
+            expect(drillServed == planned, "\(sub.abbr) drill served \(drillServed) items")
+            expect(drillIDs.count == planned, "\(sub.abbr) drill has \(drillIDs.count) unique ids")
+            expect(drillSession.level == min(Double(1 + planned), DifficultyScale.top),
+                   "\(sub.abbr) perfect drill ended at level \(drillSession.level)")
 
             for question in pool {
                 expect(question.options?.count == 4 || question.isVisual,
@@ -102,6 +89,19 @@ enum SelfCheck {
                     }
                 }
             }
+        }
+
+        // A drill follows the same one-step rule as a test: a right answer
+        // lifts the level and a wrong one lowers it.
+        let drillDown = TestSession(form: TestEngine.drill(store: store, subtest: .ar,
+                                                           progress: StudyProgress()))
+        if let question = drillDown.question {
+            drillDown.answer(question.answer)
+            expect(drillDown.level == DifficultyScale.start + DifficultyScale.step,
+                   "drill right answer left level at \(drillDown.level)")
+            drillDown.answer((question.answer + 1) % 4)
+            expect(drillDown.level == DifficultyScale.start,
+                   "drill wrong answer left level at \(drillDown.level)")
         }
 
         // Every check id in every lesson must exist.
@@ -159,62 +159,115 @@ enum SelfCheck {
         expect(report.totalQuestions == 135, "perfect full run scored \(report.totalQuestions) questions")
         expect(report.totalCorrect == 135, "perfect full run scored \(report.totalCorrect) correct")
 
-        // Every item needs a stable position on both scales, and the bands
-        // must stay ordered on the 200-level test scale.
+        // Every item has one stable position on the hidden ladder, and the
+        // bands stay ordered.
         for (sub, pool) in store.bank {
             for question in pool {
-                let drill = DifficultyScale.drillLevel(for: question)
-                let test = DifficultyScale.testLevel(for: question)
-                expect((1...DifficultyScale.drillLevels).contains(drill),
-                       "\(question.id) drill level \(drill) is outside 1...100")
-                expect((1...DifficultyScale.testLevels).contains(test),
-                       "\(question.id) test level \(test) is outside 1...200")
+                let level = DifficultyScale.level(for: question)
+                expect((1...DifficultyScale.levels).contains(level),
+                       "\(question.id) level \(level) is outside 1...\(DifficultyScale.levels)")
             }
-            let bandOne = pool.filter { $0.difficulty == 1 }.map { DifficultyScale.testLevel(for: $0) }
-            let bandFour = pool.filter { $0.difficulty == 4 }.map { DifficultyScale.testLevel(for: $0) }
+            let bandOne = pool.filter { $0.difficulty == 1 }.map { DifficultyScale.level(for: $0) }
+            let bandFour = pool.filter { $0.difficulty == 4 }.map { DifficultyScale.level(for: $0) }
             if let easy = bandOne.max(), let hard = bandFour.min() {
-                expect(hard > easy, "\(sub.abbr) test levels do not separate band 1 from band 4")
+                expect(hard > easy, "\(sub.abbr) levels do not separate band 1 from band 4")
             }
         }
 
-        // Adaptive staircase: correct answers climb two levels, a miss drops
-        // two and holds there until the next correct answer.
+        // Adaptive staircase: start at 1, add one for a correct answer,
+        // subtract one for a miss, with no hold and a floor of 1.
         let adaptive = TestSession(form: TestEngine.fullForm(store: store, progress: StudyProgress()))
-        expect(adaptive.level == DifficultyScale.testStart,
+        expect(adaptive.level == DifficultyScale.start,
                "adaptive test starts at level \(adaptive.level)")
         for _ in 0..<5 {
             guard let question = adaptive.question else { break }
             adaptive.answer(question.answer)
             adaptive.next()
         }
-        let climbed = DifficultyScale.testStart + 5 * DifficultyScale.testStep
+        let climbed = DifficultyScale.start + 5 * DifficultyScale.step
         expect(abs(adaptive.level - climbed) < 0.001,
                "five correct answers reached level \(adaptive.level)")
-        if let question = adaptive.question { adaptive.answer((question.answer + 1) % 4) }
-        let dropped = climbed - DifficultyScale.testStep
-        expect(abs(adaptive.level - dropped) < 0.001,
-               "a miss dropped to level \(adaptive.level)")
-        adaptive.next()
-        if let question = adaptive.question { adaptive.answer((question.answer + 1) % 4) }
-        expect(abs(adaptive.level - dropped) < 0.001,
-               "a second miss kept dropping to level \(adaptive.level)")
-        adaptive.next()
-        if let question = adaptive.question { adaptive.answer(question.answer) }
-        expect(abs(adaptive.level - climbed) < 0.001,
-               "a correct answer left the level at \(adaptive.level)")
+        if let question = adaptive.question {
+            adaptive.answer((question.answer + 1) % 4)
+            expect(abs(adaptive.level - (climbed - DifficultyScale.step)) < 0.001,
+                   "a miss dropped to level \(adaptive.level)")
+            adaptive.next()
+        }
+        if let question = adaptive.question {
+            adaptive.answer((question.answer + 1) % 4)
+            expect(abs(adaptive.level - (climbed - 2 * DifficultyScale.step)) < 0.001,
+                   "a second miss kept dropping to level \(adaptive.level)")
+            adaptive.next()
+        }
+        if let question = adaptive.question {
+            adaptive.answer(question.answer)
+            expect(abs(adaptive.level - (climbed - DifficultyScale.step)) < 0.001,
+                   "a correct answer left the level at \(adaptive.level)")
+        }
 
-        // A perfect run has to reach the top of the 200-level scale, not stop
-        // after a handful of items, and it has to serve the top band.
-        expect(abs(perfectSession.level - Double(DifficultyScale.testTop)) < 0.001,
+        // Each subtest is a fresh start: after answering part of the first
+        // section, advancing resets the hidden level to 1.
+        let resetSession = TestSession(form: TestEngine.fullForm(store: store, progress: StudyProgress()))
+        for _ in 0..<5 {
+            guard let question = resetSession.question else { break }
+            resetSession.answer(question.answer)
+            resetSession.next()
+        }
+        expect(resetSession.level == DifficultyScale.start + 5 * DifficultyScale.step,
+               "first section reached level \(resetSession.level)")
+        resetSession.advanceSection()
+        expect(resetSession.level == DifficultyScale.start,
+               "second subtest did not start at level 1")
+        expect(resetSession.question?.difficulty == 1,
+               "second subtest opened with band \(resetSession.question?.difficulty ?? -1)")
+
+        // Every subtest in the full form resets, not only the second.
+        let everySection = TestSession(form: form)
+        for index in form.sections.indices {
+            if index > 0 { everySection.advanceSection() }
+            expect(everySection.level == DifficultyScale.start,
+                   "subtest \(index + 1) started at level \(everySection.level)")
+        }
+
+        // Answering out of grid order must apply the steps in the order the
+        // questions were answered, not the order they were served.
+        let jumpSession = TestSession(form: form)
+        jumpSession.go(to: 1)
+        if let question = jumpSession.question {
+            jumpSession.answer((question.answer + 1) % 4)
+        }
+        jumpSession.go(to: 0)
+        if let question = jumpSession.question {
+            jumpSession.answer(question.answer)
+        }
+        expect(jumpSession.level == DifficultyScale.start + DifficultyScale.step,
+               "out-of-order answers left level \(jumpSession.level)")
+
+        // The AFQT test is adaptive too, and its first subtest starts at 1.
+        let afqtForm = TestEngine.afqtForm(store: store, progress: StudyProgress())
+        expect(afqtForm.isAdaptive, "AFQT form is not adaptive")
+        expect(afqtForm.sections.count == 4, "AFQT form has \(afqtForm.sections.count) sections")
+        let afqtSession = TestSession(form: afqtForm)
+        expect(afqtSession.level == DifficultyScale.start,
+               "AFQT starts at level \(afqtSession.level)")
+        if let question = afqtSession.question {
+            afqtSession.answer(question.answer)
+            expect(afqtSession.level == DifficultyScale.start + DifficultyScale.step,
+                   "AFQT correct answer left level at \(afqtSession.level)")
+        }
+
+        // A perfect run has to keep moving up and reach the top of the ladder.
+        let lastPlanned = form.sections.last?.plannedCount ?? 0
+        expect(perfectSession.level == min(Double(1 + lastPlanned), DifficultyScale.top),
                "perfect run ended at level \(perfectSession.level)")
-        expect(perfectSession.served.flatMap { $0 }.contains { $0.difficulty == 4 },
-               "perfect run never served a band-4 item")
         expect(perfectSession.served.flatMap { $0 }.allSatisfy {
-            (1...DifficultyScale.testLevels).contains(DifficultyScale.testLevel(for: $0))
-        }, "a served test item sits outside the 1...200 scale")
+            (1...DifficultyScale.levels).contains(DifficultyScale.level(for: $0))
+        }, "a served test item sits outside the hidden scale")
+        let perfectLevels = perfectSession.served.flatMap { $0 }.map { DifficultyScale.level(for: $0) }
+        expect((perfectLevels.max() ?? 0) > (perfectLevels.min() ?? 0),
+               "perfect run never moved up the ladder")
 
-        // A weak run has to reach the floor, and the floor has to serve band-1
-        // items. Starting at 100 with a hold could never leave 99.
+        // A weak run has to stay at the floor.
         let weakSession = TestSession(form: TestEngine.fullForm(store: store, progress: StudyProgress()))
         expect(weakSession.question?.difficulty == 1,
                "level 1 served band \(weakSession.question?.difficulty ?? -1)")
@@ -224,30 +277,8 @@ enum SelfCheck {
             weakAnswered += 1
             weakSession.next()
         }
-        expect(abs(weakSession.level - Double(DifficultyScale.testFloor)) < 0.001,
+        expect(abs(weakSession.level - DifficultyScale.floor) < 0.001,
                "all-wrong run ended at level \(weakSession.level)")
-        expect(weakSession.served.flatMap { $0 }.contains { $0.difficulty == 1 },
-               "all-wrong run never served a band-1 item")
-
-        // Once a section has used its top items, the header has to know it and
-        // say the hardest ones are left rather than pretending the target held.
-        let noteSession = TestSession(form: TestEngine.fullForm(store: store, progress: StudyProgress()))
-        for _ in 0..<135 {
-            guard let question = noteSession.question else { break }
-            noteSession.answer(question.answer)
-            noteSession.next()
-        }
-        var sawHardestLeft = false
-        for _ in 0..<12 {
-            if noteSession.isBelowTarget && !noteSession.hasHarderLeft {
-                sawHardestLeft = true
-                break
-            }
-            guard let question = noteSession.question else { break }
-            noteSession.answer(question.answer)
-            noteSession.next()
-        }
-        expect(sawHardestLeft, "the hardest-left note never became reachable")
 
         // Harder served items must raise the estimate, not lower it.
         let easier = SubtestScore(subtest: .ar, correct: 10, total: 15, seconds: 60, averageDifficulty: 2)
@@ -264,7 +295,7 @@ enum SelfCheck {
         if let question = adaptive.question {
             let settled = adaptive.level
             adaptive.answer((question.answer + 1) % 4)
-            expect(adaptive.level == settled - DifficultyScale.testStep,
+            expect(adaptive.level == settled - 2 * DifficultyScale.step,
                    "changing a right answer to a miss left level \(adaptive.level)")
             adaptive.answer(question.answer)
             expect(adaptive.level == settled, "correcting a miss left level \(adaptive.level), expected \(settled)")

@@ -16,10 +16,13 @@ struct TestRunner: View {
     private var isDrill: Bool { session.form.kind == .drill }
 
     private var headerDetail: String {
-        if isDrill { return "Untimed · answers reviewed at the end" }
-        if session.form.isAdaptive { return "Adaptive · a correct answer raises the level, a miss lowers it" }
-        if session.form.kind == .afqt { return "Untimed · answers reviewed at the end" }
-        return "Official time limit for this subtest"
+        if isDrill { return "Untimed · instant feedback" }
+        if session.form.kind == .afqt {
+            return session.section.isTimed
+                ? "Adaptive · official time limit for this subtest"
+                : "Untimed · difficulty adjusts after every answer"
+        }
+        return "Adaptive · official time limit for this subtest"
     }
 
     var body: some View {
@@ -207,15 +210,6 @@ struct TestRunner: View {
                 Text(ContentStore.shared.name(session.section.subtest))
                     .font(.system(size: 11))
                     .foregroundStyle(Theme.secondary)
-                if session.form.isAdaptive {
-                    Tag(text: "LEVEL \(Int(session.level.rounded())) / \(DifficultyScale.testLevels)", color: Theme.gold)
-                    if session.isBelowTarget && !session.hasHarderLeft
-                        && session.questionIndex + 1 < session.sectionCount {
-                        Text("hardest left in this section")
-                            .font(.system(size: 9, weight: .medium))
-                            .foregroundStyle(Theme.warning)
-                    }
-                }
                 Spacer()
                 Text("\(session.answeredCount) of \(session.sectionCount) answered")
                     .font(.system(size: 10, design: .rounded))
@@ -270,7 +264,6 @@ struct TestRunner: View {
                         .font(.system(size: 10, weight: .semibold))
                         .tracking(0.5)
                         .foregroundStyle(Theme.secondary)
-                    Tag(text: "LV \(displayedLevel(for: question))", color: bandColour(question.difficulty))
                     Spacer()
                     if session.flagged.contains(question.id) {
                         Text("Flagged for review")
@@ -434,20 +427,4 @@ struct TestRunner: View {
         onFinish(session.finish())
     }
 
-    /// Drills show the item's 1...100 level; the adaptive test shows its
-    /// 1...200 level. The badge above the question is the target, this is the
-    /// item actually in front of you.
-    private func displayedLevel(for question: Question) -> Int {
-        isDrill ? DifficultyScale.drillLevel(for: question)
-                : DifficultyScale.testLevel(for: question)
-    }
-
-    private func bandColour(_ band: Int) -> Color {
-        switch band {
-        case 1: return Theme.success
-        case 2: return Theme.accent
-        case 3: return Theme.gold
-        default: return Theme.danger
-        }
-    }
 }
