@@ -5,8 +5,9 @@ import Foundation
 struct Question: Codable, Identifiable, Hashable {
     let id: String
     let lesson: String
-    /// 1 is the easiest band and 4 the hardest. Drills serve bands 2, 3 and 4;
-    /// the adaptive full test uses all four.
+    /// Curated difficulty band, 1 (easiest) through 4 (hardest). The fine
+    /// 1...100 drill and 1...200 test scales are derived from it by
+    /// `DifficultyScale`; the band itself still drives scoring.
     let difficulty: Int
     let check: Bool?
     let prompt: String

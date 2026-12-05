@@ -208,9 +208,9 @@ struct TestRunner: View {
                     .font(.system(size: 11))
                     .foregroundStyle(Theme.secondary)
                 if session.form.isAdaptive {
-                    Tag(text: "LEVEL \(session.level) · \(session.levelName.uppercased())", color: Theme.gold)
-                    if session.isBelowTarget {
-                        Text("no harder items left")
+                    Tag(text: "LEVEL \(session.level) / \(DifficultyScale.testLevels)", color: Theme.gold)
+                    if session.isBelowTarget && !session.hasHarderLeft {
+                        Text("hardest left in this section")
                             .font(.system(size: 9, weight: .medium))
                             .foregroundStyle(Theme.warning)
                     }
@@ -269,11 +269,7 @@ struct TestRunner: View {
                         .font(.system(size: 10, weight: .semibold))
                         .tracking(0.5)
                         .foregroundStyle(Theme.secondary)
-                    if question.difficulty >= 4 {
-                        Tag(text: "HARDEST", color: Theme.danger)
-                    } else if question.difficulty == 3 {
-                        Tag(text: "HARD", color: Theme.danger)
-                    }
+                    Tag(text: "LV \(displayedLevel(for: question))", color: bandColour(question.difficulty))
                     Spacer()
                     if session.flagged.contains(question.id) {
                         Text("Flagged for review")
@@ -435,5 +431,22 @@ struct TestRunner: View {
 
     private func finish() {
         onFinish(session.finish())
+    }
+
+    /// Drills show the item's 1...100 level; the adaptive test shows its
+    /// 1...200 level. The badge above the question is the target, this is the
+    /// item actually in front of you.
+    private func displayedLevel(for question: Question) -> Int {
+        isDrill ? DifficultyScale.drillLevel(for: question)
+                : DifficultyScale.testLevel(for: question)
+    }
+
+    private func bandColour(_ band: Int) -> Color {
+        switch band {
+        case 1: return Theme.success
+        case 2: return Theme.accent
+        case 3: return Theme.gold
+        default: return Theme.danger
+        }
     }
 }

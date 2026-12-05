@@ -1,55 +1,6 @@
 import Foundation
 
-/// The three drill levels. The ladder sits one band higher than the old
-/// easy/medium/hard tags: Easy serves what used to be the medium bank, Medium
-/// serves what used to be the hard bank, and Hard serves the new top band.
-enum DrillTier: String, CaseIterable, Identifiable {
-    case easy, medium, hard
 
-    var id: String { rawValue }
-
-    var title: String {
-        switch self {
-        case .easy: return "Easy"
-        case .medium: return "Medium"
-        case .hard: return "Hard"
-        }
-    }
-
-    var band: Int {
-        switch self {
-        case .easy: return 2
-        case .medium: return 3
-        case .hard: return 4
-        }
-    }
-
-    var detail: String {
-        switch self {
-        case .easy: return "The easier end of the bank"
-        case .medium: return "The middle band"
-        case .hard: return "The top band"
-        }
-    }
-}
-
-enum Difficulty {
-    /// Lowest band served. The adaptive test floors here.
-    static let first = 1
-    /// Where the full test opens: medium, not the easiest band.
-    static let start = 2
-    /// Highest band in the bank.
-    static let top = 4
-
-    static func name(_ band: Int) -> String {
-        switch band {
-        case 1: return "Easy"
-        case 2: return "Medium"
-        case 3: return "Hard"
-        default: return "Hardest"
-        }
-    }
-}
 
 struct TestSection: Identifiable {
     let subtest: Subtest
@@ -104,16 +55,58 @@ enum TestEngine {
         return TestForm(kind: .afqt, title: "AFQT Focus Test", sections: sections)
     }
 
-    /// A drill from one difficulty band. The band is exclusive: an Easy set is
-    /// all band 2, a Medium set all band 3, a Hard set all band 4.
-    static func drill(store: ContentStore, subtest: Subtest, tier: DrillTier = .medium,
+    /// A drill at one point on the 1...100 scale. Eight items come from the
+    /// closest ranks and four rotate through the next ten, so every level has
+    /// its own set while staying close to the target. Level 1 is the easiest
+    /// end of the shifted ladder and level 100 the hardest.
+    static func drill(store: ContentStore, subtest: Subtest, level: Int = 50,
                       count: Int = 12, progress: StudyProgress) -> TestForm {
-        let pool = store.bank[subtest] ?? []
-        let band = pool.filter { $0.difficulty == tier.band }
-        let selected = pick(from: band.isEmpty ? pool : band,
-                            count: min(count, max(band.count, 1)), progress: progress)
-        return TestForm(kind: .drill, title: "\(store.name(subtest)) · \(tier.title)",
-                        sections: [TestSection(subtest: subtest, questions: selected,
+        // Drills keep the shifted ladder: band 1 stays in the full test only.
+        let pool = (store.bank[subtest] ?? []).filter { $0.difficulty >= 2 }
+        let target = min(max(level, DifficultyScale.drillFloor), DifficultyScale.drillTop)
+        let targetBand = target <= 33 ? 2 : (target <= 66 ? 3 : 4)
+        let ranked = pool.sorted { a, b in
+            let da = abs(DifficultyScale.drillLevel(for: a) - target)
+            let db = abs(DifficultyScale.drillLevel(for: b) - target)
+            if da != db { return da < db }
+            return a.id < b.id
+        }
+        let wanted = min(count, ranked.count)
+        let core = Array(ranked.prefix(min(8, wanted)))
+        // The tail keeps the level's band honest: no band-4 item at level 1
+        // and no band-2 item at level 100.
+        let tailPool = ranked.dropFirst(core.count).prefix(10).filter {
+            $0.difficulty >= targetBand - 1 && $0.difficulty <= targetBand + 1
+        }
+        var tail = Array(tailPool)
+        if tail.count < wanted - core.count {
+            for question in ranked.dropFirst(core.count) where !tail.contains(question) {
+                tail.append(question)
+                if tail.count == wanted - core.count { break }
+            }
+        }
+        var rng = DifficultyScale.SeededGenerator(
+            seed: DifficultyScale.hash("\(subtest.rawValue)-drill-\(target)")
+        )
+        let rotating = Array(tail.shuffled(using: &rng).prefix(max(wanted - core.count, 0)))
+        let selected = core + rotating
+        // A level is a target, not a single band: the set spans the items
+        // around it. Open on the items closest to the chosen level, then let
+        // the set fan out. A missed item goes ahead at the same distance.
+        let ordered = selected.sorted { a, b in
+            let la = DifficultyScale.drillLevel(for: a)
+            let lb = DifficultyScale.drillLevel(for: b)
+            let da = abs(la - target)
+            let db = abs(lb - target)
+            if da != db { return da < db }
+            if la != lb { return la < lb }
+            let ma = progress.missedCounts[a.id] != nil
+            let mb = progress.missedCounts[b.id] != nil
+            if ma != mb { return ma }
+            return a.id < b.id
+        }
+        return TestForm(kind: .drill, title: "\(store.name(subtest)) · Level \(target)",
+                        sections: [TestSection(subtest: subtest, questions: ordered,
                                                seconds: 0, adaptiveCount: nil)])
     }
 
@@ -142,8 +135,9 @@ final class TestSession: ObservableObject, Identifiable {
     @Published private(set) var isPaused = false
     /// Set when the clock runs out on a timed section so the runner can move on.
     @Published var sectionExpired = false
-    /// Current adaptive level. Starts at medium and moves one band per answer.
-    @Published private(set) var level = Difficulty.start
+    /// Current adaptive level on the 1...200 scale. Starts at 100 and moves one
+    /// level per answer, capped at both ends.
+    @Published private(set) var level = DifficultyScale.testStart
     /// True after a miss until the next correct answer, so a run of misses does
     /// not keep dropping the level.
     @Published private(set) var levelHeld = false
@@ -173,11 +167,21 @@ final class TestSession: ObservableObject, Identifiable {
         return list.indices.contains(index) ? list[index] : nil
     }
 
-    var levelName: String { Difficulty.name(level) }
-    /// True when the section has used up the current band and is serving the
-    /// hardest items that are left. The badge says the target; this says the
-    /// question in front of you is below it.
-    var isBelowTarget: Bool { form.isAdaptive && (question?.difficulty ?? level) < level }
+    /// True when the question in front of you sits below the target level. The
+    /// badge says the target; this says the served item is below it.
+    var isBelowTarget: Bool {
+        form.isAdaptive && (question.map { DifficultyScale.testLevel(for: $0) } ?? level) < level
+    }
+    /// True when no unused item in this section sits above the current one, so
+    /// "hardest left" is an honest thing to say.
+    var hasHarderLeft: Bool {
+        guard form.isAdaptive, let question else { return false }
+        let current = DifficultyScale.testLevel(for: question)
+        let used = Set(served[sectionIndex].map(\.id))
+        return section.questions.contains {
+            !used.contains($0.id) && DifficultyScale.testLevel(for: $0) > current
+        }
+    }
     var isLastSection: Bool { sectionIndex >= form.sections.count - 1 }
     var sectionTimeUp: Bool { section.isTimed && remaining <= 0 }
 
@@ -198,16 +202,16 @@ final class TestSession: ObservableObject, Identifiable {
     }
 
     private func recomputeLevel() {
-        var newLevel = Difficulty.start
+        var newLevel = DifficultyScale.testStart
         var held = false
         for questions in served {
             for question in questions {
                 guard let index = answers[question.id] else { continue }
                 if question.isCorrect(index) {
-                    newLevel = min(newLevel + 1, Difficulty.top)
+                    newLevel = min(newLevel + 1, DifficultyScale.testTop)
                     held = false
                 } else if !held {
-                    newLevel = max(newLevel - 1, Difficulty.first)
+                    newLevel = max(newLevel - 1, DifficultyScale.testFloor)
                     held = true
                 }
             }
@@ -299,17 +303,15 @@ final class TestSession: ObservableObject, Identifiable {
         let used = Set(served[index].map(\.id))
         let candidates = section.questions.filter { !used.contains($0.id) }
         guard !candidates.isEmpty else { return nil }
-        let band = min(max(level, Difficulty.first), Difficulty.top)
-        if let exact = candidates.first(where: { $0.difficulty == band }) { return exact }
-        // This section has used up that band. Serve the nearest band that is
-        // still there, harder on a tie, so the top level always gets the
-        // hardest items left instead of sliding into the middle of the bank.
-        let nearest = candidates.map(\.difficulty).min { a, b in
-            let da = abs(a - band), db = abs(b - band)
+        // Find the item closest to the current target. Ties go to the harder
+        // item, and the shuffle keeps two equally close items from always
+        // appearing in the same order.
+        return candidates.shuffled().min { a, b in
+            let da = abs(DifficultyScale.testLevel(for: a) - level)
+            let db = abs(DifficultyScale.testLevel(for: b) - level)
             if da != db { return da < db }
-            return a > b
-        } ?? band
-        return candidates.filter { $0.difficulty == nearest }.randomElement()
+            return DifficultyScale.testLevel(for: a) > DifficultyScale.testLevel(for: b)
+        }
     }
 
     func finish() -> ScoreReport {

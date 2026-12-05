@@ -13,7 +13,7 @@
 
 <p align="center">
   <b>Pick your branch, pick your state, then study for the ASVAB the way it is actually given.</b><br>
-  Thirty visual lessons, 432 multiple-choice items, a 135-item adaptive practice test that matches the real computer test, and the jobs your scores actually unlock.
+  Thirty visual lessons, 432 multiple-choice items, a 100-level drill ladder, a 135-item adaptive practice test with 200 difficulty levels, and the jobs your scores actually unlock.
 </p>
 
 <p align="center">
@@ -34,8 +34,8 @@ only four of them.
 ASVAB Prep answers both. You choose your branch and your state once, and the app turns that into a
 target score, the line scores that branch actually reads, and the Guard education benefits for where
 you live. Study is organised by subtest with three lessons each, every lesson ends with four checks,
-and Practice serves a full 135-item adaptive test with the real clocks or a shorter AFQT-only test
-with the clock off. Results break the attempt down by subtest, estimate your AFQT percentile and category,
+and Practice serves a full 135-item adaptive test with the real clocks, a 100-level drill ladder, or a
+shorter AFQT-only test with the clock off. Results break the attempt down by subtest, estimate your AFQT percentile and category,
 compute your branch's line scores, and name the three subtests to work on next.
 
 No account, no subscription, no analytics, no network calls. A 9 MB app, one command to install,
@@ -88,9 +88,9 @@ synonyms, so a decent score there should make the real section feel easier.
 
 **A practice test that behaves like the real one**
 - Full Practice ASVAB: exactly 135 items in official order, with each subtest's real clock, a countdown, flag-for-review, a jump grid and a submit guard that tells you how many are unanswered.
-- Adaptive difficulty, like the computer test: it opens at medium. Each correct answer moves you up a band, a miss moves you down one and the band holds there until your next correct answer. A badge shows the current level and the next question is drawn to match it. When a section uses up its hardest items, the level holds, the header says so, and the hardest remaining items are served.
+- Adaptive difficulty, like the computer test: it opens at level 100 of 200. Each correct answer moves you up one level, a miss moves you down one and the level holds there until your next correct answer. The level carries across all ten sections, a badge shows it, and every question carries its own level tag. When a section uses up its hardest items, you get the hardest ones left and the header says so.
 - AFQT Focus Test: only AR, WK, PC and MK, untimed by default with a switch for the real per-subtest clocks.
-- Subtest drills: easy, medium and hard sets with instant feedback and the explanation. The ladder is shifted up a notch, so easy draws from the old medium band and hard from a new top band, with medium between them. A drill never leaves its own band, and every subtest has at least eight items in each.
+- Subtest drills: 100 levels with instant feedback and the explanation. One slider picks the level for every subtest; a drill serves twelve items around that point, opening on the closest and fanning out. The ladder is shifted up so level 1 is the old medium band. The bank is finite, so nearby levels share items; each level draws its own mix.
 - Assembling Objects items are drawn from compact shape specs, with the correct join and three near-misses (mirrored, rotated, gapped). The real subtest uses photographs; the app says so in the lesson.
 
 **Scoring you can reason about**

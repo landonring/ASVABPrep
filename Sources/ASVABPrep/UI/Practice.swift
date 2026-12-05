@@ -6,6 +6,11 @@ struct PracticeView: View {
     let start: (TestForm) -> Void
 
     @State private var afqtTimed = false
+    /// The chosen point on the 1...100 drill scale. One control drives every
+    /// subtest card below it.
+    @State private var drillLevelValue = 50.0
+
+    private var drillLevel: Int { Int(drillLevelValue.rounded()) }
 
     private var totalItems: Int {
         content.bank.values.reduce(0) { $0 + $1.count }
@@ -32,7 +37,8 @@ struct PracticeView: View {
                 }
 
                 VStack(alignment: .leading, spacing: 12) {
-                    SectionHeading(title: "Subtest drills", subtitle: "Three levels, easiest to hardest · 8–12 items · instant feedback, no clock")
+                    SectionHeading(title: "Subtest drills", subtitle: "100 levels, easiest to hardest · 12 items around the level · instant feedback, no clock")
+                    drillLevelPanel
                     LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 12), count: 2), spacing: 12) {
                         ForEach(content.subtests) { info in
                             let sub = Subtest(rawValue: info.id) ?? .ar
@@ -50,35 +56,31 @@ struct PracticeView: View {
                                     }
                                     Spacer(minLength: 0)
                                 }
-                                HStack(spacing: 5) {
-                                    ForEach(DrillTier.allCases) { tier in
-                                        Button {
-                                            start(TestEngine.drill(store: content, subtest: sub,
-                                                                   tier: tier, progress: store.progress))
-                                        } label: {
-                                            HStack(spacing: 3) {
-                                                Text(tier.title)
-                                                Image(systemName: "play.fill")
-                                                    .font(.system(size: 6.5))
-                                            }
-                                            .font(.system(size: 10, weight: .medium))
-                                            .foregroundStyle(tierColour(tier))
-                                            .frame(maxWidth: .infinity)
-                                            .padding(.vertical, 5)
-                                            .background(
-                                                RoundedRectangle(cornerRadius: 6, style: .continuous)
-                                                    .fill(tierColour(tier).opacity(0.12))
-                                            )
-                                            .overlay(
-                                                RoundedRectangle(cornerRadius: 6, style: .continuous)
-                                                    .stroke(tierColour(tier).opacity(0.25), lineWidth: 1)
-                                            )
-                                            .contentShape(Rectangle())
-                                        }
-                                        .buttonStyle(.plain)
-                                        .help(tier.detail)
+                                Button {
+                                    start(TestEngine.drill(store: content, subtest: sub,
+                                                           level: drillLevel, progress: store.progress))
+                                } label: {
+                                    HStack(spacing: 4) {
+                                        Text("Start level \(drillLevel)")
+                                        Image(systemName: "play.fill")
+                                            .font(.system(size: 6.5))
                                     }
+                                    .font(.system(size: 10, weight: .medium))
+                                    .foregroundStyle(Theme.text)
+                                    .frame(maxWidth: .infinity)
+                                    .padding(.vertical, 5)
+                                    .background(
+                                        RoundedRectangle(cornerRadius: 6, style: .continuous)
+                                            .fill(Theme.accentSoft)
+                                    )
+                                    .overlay(
+                                        RoundedRectangle(cornerRadius: 6, style: .continuous)
+                                            .stroke(Theme.accent.opacity(0.25), lineWidth: 1)
+                                    )
+                                    .contentShape(Rectangle())
                                 }
+                                .buttonStyle(.plain)
+                                .help("Twelve items around level \(drillLevel) of 100, easiest first")
                             }
                             .padding(11)
                             .background(
@@ -103,12 +105,78 @@ struct PracticeView: View {
         .background(Theme.background)
     }
 
-    private func tierColour(_ tier: DrillTier) -> Color {
-        switch tier {
-        case .easy: return Theme.success
-        case .medium: return Theme.gold
-        case .hard: return Theme.danger
+    private var drillLevelPanel: some View {
+        VStack(alignment: .leading, spacing: 9) {
+            HStack(spacing: 8) {
+                Text("Drill level")
+                    .font(.system(size: 11, weight: .semibold))
+                    .foregroundStyle(Theme.text)
+                Tag(text: "\(drillLevel) / 100", color: Theme.accent)
+                Text(DifficultyScale.drillLabel(drillLevel))
+                    .font(.system(size: 10))
+                    .foregroundStyle(Theme.secondary)
+                Spacer()
+                Text("One level for every subtest below.")
+                    .font(.system(size: 10))
+                    .foregroundStyle(Theme.secondary.opacity(0.8))
+            }
+
+            HStack(spacing: 10) {
+                stepButton(systemName: "minus", enabled: drillLevel > 1) {
+                    drillLevelValue = max(1, drillLevelValue - 1)
+                }
+                Slider(value: $drillLevelValue, in: 1...100) {
+                    Text("Drill level")
+                } minimumValueLabel: {
+                    Text("1")
+                        .font(.system(size: 9, design: .rounded))
+                        .foregroundStyle(Theme.secondary)
+                } maximumValueLabel: {
+                    Text("100")
+                        .font(.system(size: 9, design: .rounded))
+                        .foregroundStyle(Theme.secondary)
+                }
+                .tint(Theme.accent)
+                .accessibilityLabel("Drill level")
+                .accessibilityValue("\(drillLevel) of 100")
+                stepButton(systemName: "plus", enabled: drillLevel < 100) {
+                    drillLevelValue = min(100, drillLevelValue + 1)
+                }
+            }
+
+            // One tick per level makes the hundred-step scale visible instead
+            // of leaving it as a plain slider.
+            HStack(spacing: 1) {
+                ForEach(1...100, id: \.self) { step in
+                    RoundedRectangle(cornerRadius: 0.5, style: .continuous)
+                        .fill(step <= drillLevel ? Theme.accent.opacity(step == drillLevel ? 1 : 0.55)
+                                                 : Theme.stroke)
+                        .frame(height: 4)
+                }
+            }
+            .accessibilityHidden(true)
         }
+        .padding(12)
+        .background(
+            RoundedRectangle(cornerRadius: 10, style: .continuous)
+                .fill(Theme.panel.opacity(0.75))
+        )
+        .overlay(
+            RoundedRectangle(cornerRadius: 10, style: .continuous)
+                .stroke(Theme.stroke, lineWidth: 1)
+        )
+    }
+
+    private func stepButton(systemName: String, enabled: Bool, action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            Image(systemName: systemName)
+                .font(.system(size: 9, weight: .bold))
+                .foregroundStyle(enabled ? Theme.secondary : Theme.secondary.opacity(0.35))
+                .frame(width: 22, height: 22)
+                .background(Circle().fill(Theme.panelRaised))
+        }
+        .buttonStyle(.plain)
+        .disabled(!enabled)
     }
 
     private var fullTestCard: some View {
@@ -116,14 +184,14 @@ struct PracticeView: View {
             HStack {
                 SectionHeading(title: "Full Practice ASVAB", subtitle: "All ten subtests in official order")
                 Spacer()
-                Tag(text: "ADAPTIVE", color: Theme.gold)
+                Tag(text: "200 LEVELS", color: Theme.gold)
                 Tag(text: "135 ITEMS", color: Theme.accent)
             }
             Text("The same item counts as the computer test: 15 General Science, 15 Arithmetic Reasoning, 15 Word Knowledge, 10 Paragraph Comprehension, 15 Mathematics Knowledge, 15 Electronics, 10 Auto, 10 Shop, 15 Mechanical and 15 Assembling Objects.")
                 .font(.system(size: 11.5))
                 .foregroundStyle(Theme.secondary)
                 .fixedSize(horizontal: false, vertical: true)
-            Text("Adaptive, like the real computer test: it opens at medium. Each correct answer moves you up a level; a miss moves you down one and the level holds there until your next correct answer. The questions follow you. When a section runs out of its hardest items, the level holds and you get the hardest ones left.")
+            Text("Adaptive, like the real computer test: it opens at level 100 of 200. Each correct answer moves you up one level; a miss moves you down one and the level holds there until your next correct answer. The level carries across all ten sections, and each question shows its own level. When a section runs out of its hardest items, you get the hardest ones left and the header says so.")
                 .font(.system(size: 11.5))
                 .foregroundStyle(Theme.secondary)
                 .fixedSize(horizontal: false, vertical: true)
