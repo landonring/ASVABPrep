@@ -118,7 +118,7 @@ That's the entire installation process. It puts **ASVABPrep.app** in `/Applicati
 
 What the script does, so there are no surprises:
 
-1. Downloads `ASVABPrep-1.0.1.zip` from the latest release.
+1. Downloads `ASVABPrep-1.0.6.zip` from the latest release.
 2. Fetches `SHA256SUMS` and refuses to continue if the hash does not match.
 3. Unpacks with `ditto` and clears the quarantine flag.
 4. Verifies the code signature with `codesign --verify --deep --strict`.
@@ -137,11 +137,11 @@ curl -fsSL https://github.com/landonring/ASVABPrep/releases/latest/download/inst
 ```
 
 The installer quits the app, replaces the bundle and tells you what it actually did — for example
-`Updated 1.0.0 -> 1.0.1`. If you already have the newest published build it says so instead of
+`Updated 1.0.1 -> 1.0.6`. If you already have the newest published build it says so instead of
 pretending something changed:
 
 ```
-  Already on 1.0.1 — ASVABPrep.app was reinstalled, nothing newer is published.
+  Already on 1.0.6 — ASVABPrep.app was reinstalled, nothing newer is published.
 ```
 
 That message is the one to expect when a build has not been published yet: the installer can only
@@ -281,7 +281,7 @@ cd ASVABPrep
 ./build.sh
 ```
 
-`build.sh` produces `dist/`: the assembled app, `ASVABPrep-1.0.1.zip`, and `SHA256SUMS`. It builds
+`build.sh` produces `dist/`: the assembled app, `ASVABPrep-1.0.6.zip`, and `SHA256SUMS`. It builds
 arm64 and x86_64 separately and merges them with `lipo`, so the result runs natively on Intel and
 Apple Silicon. Icon conversion uses `sips` and `iconutil`; nothing else is required.
 
@@ -292,7 +292,7 @@ You can check the app's content and scoring without opening a window:
 ```
 
 That validates every lesson, question, check, state record, job entry, generated class and scoring
-path (3,188 assertions) and exits non-zero if anything fails. It also checks that no answer position
+path (9,486 assertions) and exits non-zero if anything fails. It also checks that no answer position
 dominates a bank, that Assembling Objects items cannot have two identical choices, and that every
 lesson carries a plain-English explanation and a diagram kind the renderer knows.
 
@@ -310,7 +310,7 @@ Gatekeeper rejects unnotarized builds when opened from Finder, which is why the 
 ### Installing a build you made
 
 ```bash
-./install.sh "dist/ASVABPrep-1.0.1.zip"
+./install.sh "dist/ASVABPrep-1.0.6.zip"
 ```
 
 Use `--prefix ~/Applications` to install somewhere else, or `--no-launch` to skip opening it.
@@ -318,10 +318,10 @@ Use `--prefix ~/Applications` to install somewhere else, or `--no-launch` to ski
 ### Publishing a release
 
 Version-bump `VERSION` in `build.sh`, `install.sh` and `Support/Info.plist`, run `./build.sh`, then
-create a tag `v1.0.1` in the GitHub web UI and attach exactly three assets:
+create a tag `v1.0.6` and attach exactly three assets:
 
 - `install.sh`
-- `ASVABPrep-1.0.1.zip`
+- `ASVABPrep-1.0.6.zip`
 - `SHA256SUMS`
 
 The download badges and the install command point at `/releases/latest/download/`, so they follow

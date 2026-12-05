@@ -4,7 +4,7 @@
 # it on other Macs. The zip is installed by install.sh, which never gets that flag.
 #
 #   ./build.sh                      # normal build
-#   VERSION=1.0.1 ./build.sh        # version bump
+#   VERSION=1.0.6 ./build.sh        # version bump
 #   NOTARY_PROFILE=xyz ./build.sh   # also notarize (needs a paid Developer ID)
 set -euo pipefail
 cd "$(dirname "$0")"
@@ -12,7 +12,7 @@ cd "$(dirname "$0")"
 APP_NAME="ASVABPrep"
 EXECUTABLE="ASVABPrep"
 BUNDLE_ID="com.landonring.asvabprep"
-VERSION="${VERSION:-1.0.1}"
+VERSION="${VERSION:-1.0.6}"
 BUILD_NUMBER="${BUILD_NUMBER:-$(date +%Y%m%d%H%M)}"
 DIST="dist"
 RESOURCES="Sources/ASVABPrep/Resources"

@@ -270,9 +270,13 @@ struct ProfileView: View {
         }
     }
 
+    private var appVersion: String {
+        Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "1.0.6"
+    }
+
     private var aboutPanel: some View {
         VStack(alignment: .leading, spacing: 10) {
-            SectionHeading(title: "About", subtitle: "ASVAB Prep 1.0.0")
+            SectionHeading(title: "About", subtitle: "ASVAB Prep \(appVersion)")
             Text("Content covers all ten CAT-ASVAB subtests. Item counts and time limits come from officialasvab.com; AFQT and line-score formulas come from the ASVAB technical bulletins and the 1997 score scale report. Branch minimums come from each service's own publication, and state benefits from the ARNG Education Benefits Handbook.")
                 .font(.system(size: 11))
                 .foregroundStyle(Theme.secondary)
