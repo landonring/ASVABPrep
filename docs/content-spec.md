@@ -57,7 +57,9 @@ ids `<sub>-1`, `<sub>-2`, `<sub>-3`, and exactly four check ids per lesson.
 
 - `check` is `false` for practice-bank items and `true` for the four lesson checks.
 - Check ids: `<sub>-c-01` … `<sub>-c-04` per lesson, in lesson order.
-- Bank ids: `<sub>-001` upward, `difficulty` 1–3, spread roughly 30/50/20.
+- Bank ids: `<sub>-001` upward, `difficulty` 1–4, spread roughly 31/26/25/19 across the bank.
+  Every subtest needs at least a few difficulty-1 items: a session opens at hidden level 1
+  and draws the nearest item, so a bank that starts at 2 opens on band 2.
 - Exactly four `options`, `answer` is the 0-based index of the correct one.
 - `prompt` under 240 characters; each option under 90; `explanation` under 320.
 - Assembling Objects items omit `options` and carry a `figure` object instead,

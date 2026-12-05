@@ -141,7 +141,7 @@ The installer quits the app, replaces the bundle and tells you what it actually 
 pretending something changed:
 
 ```
-  Already on 1.0.7 — ASVABPrep.app was reinstalled, nothing newer is published.
+  Already on 1.0.7 (build 202612051001) — reinstalled, nothing newer is published.
 ```
 
 That message is the one to expect when a build has not been published yet: the installer can only
