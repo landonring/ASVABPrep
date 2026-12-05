@@ -2,7 +2,7 @@
 # ASVAB Prep installer / updater / uninstaller.
 #
 #   curl -fsSL https://github.com/landonring/ASVABPrep/releases/latest/download/install.sh | bash
-#   bash install.sh ./ASVABPrep-1.0.6.zip
+#   bash install.sh ./ASVABPrep-1.0.7.zip
 #   bash install.sh --update
 #   bash install.sh --uninstall
 #
@@ -10,11 +10,11 @@
 # app. That is the whole trick — and the reason this project ships no .dmg.
 set -euo pipefail
 
-SCRIPT_VERSION="1.0.6"
+SCRIPT_VERSION="1.0.7"
 APP_NAME="ASVABPrep"
 EXECUTABLE="ASVABPrep"
 BUNDLE_ID="com.landonring.asvabprep"
-VERSION="${ASVABPREP_VERSION:-1.0.6}"
+VERSION="${ASVABPREP_VERSION:-1.0.7}"
 DEFAULT_BASE_URL="https://github.com/landonring/ASVABPrep/releases/latest/download"
 BASE_URL="${ASVABPREP_BASE_URL:-$DEFAULT_BASE_URL}"
 
