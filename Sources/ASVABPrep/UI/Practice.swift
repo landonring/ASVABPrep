@@ -146,14 +146,20 @@ struct PracticeView: View {
 
             // One tick per level makes the hundred-step scale visible instead
             // of leaving it as a plain slider.
-            HStack(spacing: 1) {
-                ForEach(1...100, id: \.self) { step in
-                    RoundedRectangle(cornerRadius: 0.5, style: .continuous)
-                        .fill(step <= drillLevel ? Theme.accent.opacity(step == drillLevel ? 1 : 0.55)
-                                                 : Theme.stroke)
-                        .frame(height: 4)
+            Canvas { context, size in
+                let count = CGFloat(DifficultyScale.drillLevels)
+                let gap: CGFloat = 1
+                let bar = max((size.width - gap * (count - 1)) / count, 0.5)
+                for step in 1...DifficultyScale.drillLevels {
+                    let x = CGFloat(step - 1) * (bar + gap)
+                    let rect = CGRect(x: x, y: 0, width: bar, height: size.height)
+                    let colour = step <= drillLevel
+                        ? Theme.accent.opacity(step == drillLevel ? 1 : 0.55)
+                        : Theme.stroke
+                    context.fill(Path(roundedRect: rect, cornerRadius: 0.5), with: .color(colour))
                 }
             }
+            .frame(height: 4)
             .accessibilityHidden(true)
         }
         .padding(12)
@@ -177,6 +183,7 @@ struct PracticeView: View {
         }
         .buttonStyle(.plain)
         .disabled(!enabled)
+        .accessibilityLabel(systemName == "minus" ? "Decrease drill level" : "Increase drill level")
     }
 
     private var fullTestCard: some View {
@@ -191,7 +198,7 @@ struct PracticeView: View {
                 .font(.system(size: 11.5))
                 .foregroundStyle(Theme.secondary)
                 .fixedSize(horizontal: false, vertical: true)
-            Text("Adaptive, like the real computer test: it opens at level 100 of 200. Each correct answer moves you up one level; a miss moves you down one and the level holds there until your next correct answer. The level carries across all ten sections, and each question shows its own level. When a section runs out of its hardest items, you get the hardest ones left and the header says so.")
+            Text("Adaptive, like the real computer test: it opens at level 1 of 200 and climbs. Each correct answer moves you up two levels; a miss moves you down two and the level holds there until your next correct answer. The level carries across all ten sections, and each question shows its own level. When a section runs out of its hardest items, you get the hardest ones left and the header says so.")
                 .font(.system(size: 11.5))
                 .foregroundStyle(Theme.secondary)
                 .fixedSize(horizontal: false, vertical: true)

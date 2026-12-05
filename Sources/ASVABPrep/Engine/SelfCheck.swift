@@ -171,8 +171,8 @@ enum SelfCheck {
             }
         }
 
-        // Adaptive staircase: correct answers climb one level, a miss drops one
-        // and holds there until the next correct answer.
+        // Adaptive staircase: correct answers climb two levels, a miss drops
+        // two and holds there until the next correct answer.
         let adaptive = TestSession(form: TestEngine.fullForm(store: store, progress: StudyProgress()))
         expect(adaptive.level == DifficultyScale.testStart,
                "adaptive test starts at level \(adaptive.level)")
@@ -181,18 +181,18 @@ enum SelfCheck {
             adaptive.answer(question.answer)
             adaptive.next()
         }
-        expect(adaptive.level == DifficultyScale.testStart + 5,
+        expect(adaptive.level == DifficultyScale.testStart + 10,
                "five correct answers reached level \(adaptive.level)")
         if let question = adaptive.question { adaptive.answer((question.answer + 1) % 4) }
-        expect(adaptive.level == DifficultyScale.testStart + 4,
+        expect(adaptive.level == DifficultyScale.testStart + 8,
                "a miss dropped to level \(adaptive.level)")
         adaptive.next()
         if let question = adaptive.question { adaptive.answer((question.answer + 1) % 4) }
-        expect(adaptive.level == DifficultyScale.testStart + 4,
+        expect(adaptive.level == DifficultyScale.testStart + 8,
                "a second miss kept dropping to level \(adaptive.level)")
         adaptive.next()
         if let question = adaptive.question { adaptive.answer(question.answer) }
-        expect(adaptive.level == DifficultyScale.testStart + 5,
+        expect(adaptive.level == DifficultyScale.testStart + 10,
                "a correct answer left the level at \(adaptive.level)")
 
         // A perfect run has to reach the top of the 200-level scale, not stop
@@ -202,6 +202,42 @@ enum SelfCheck {
         expect(perfectSession.served.flatMap { $0 }.allSatisfy {
             (1...DifficultyScale.testLevels).contains(DifficultyScale.testLevel(for: $0))
         }, "a served test item sits outside the 1...200 scale")
+
+        // A weak run has to reach the floor, and the floor has to serve band-1
+        // items. Starting at 100 with a hold could never leave 99.
+        let weakSession = TestSession(form: TestEngine.fullForm(store: store, progress: StudyProgress()))
+        expect(weakSession.question?.difficulty == 1,
+               "level 1 served band \(weakSession.question?.difficulty ?? -1)")
+        var weakAnswered = 0
+        while let question = weakSession.question, weakAnswered < 135 {
+            weakSession.answer((question.answer + 1) % 4)
+            weakAnswered += 1
+            weakSession.next()
+        }
+        expect(weakSession.level == DifficultyScale.testFloor,
+               "all-wrong run ended at level \(weakSession.level)")
+        expect(weakSession.served.flatMap { $0 }.contains { $0.difficulty == 1 },
+               "all-wrong run never served a band-1 item")
+
+        // Once a section has used its top items, the header has to know it and
+        // say the hardest ones are left rather than pretending the target held.
+        let noteSession = TestSession(form: TestEngine.fullForm(store: store, progress: StudyProgress()))
+        for _ in 0..<100 {
+            guard let question = noteSession.question else { break }
+            noteSession.answer(question.answer)
+            noteSession.next()
+        }
+        var sawHardestLeft = false
+        for _ in 0..<12 {
+            if noteSession.isBelowTarget && !noteSession.hasHarderLeft {
+                sawHardestLeft = true
+                break
+            }
+            guard let question = noteSession.question else { break }
+            noteSession.answer(question.answer)
+            noteSession.next()
+        }
+        expect(sawHardestLeft, "the hardest-left note never became reachable")
 
         // Harder served items must raise the estimate, not lower it.
         let easier = SubtestScore(subtest: .ar, correct: 10, total: 15, seconds: 60, averageDifficulty: 2)
@@ -218,7 +254,8 @@ enum SelfCheck {
         if let question = adaptive.question {
             let settled = adaptive.level
             adaptive.answer((question.answer + 1) % 4)
-            expect(adaptive.level == settled - 1, "changing a right answer to a miss left level \(adaptive.level)")
+            expect(adaptive.level == settled - DifficultyScale.testStep,
+                   "changing a right answer to a miss left level \(adaptive.level)")
             adaptive.answer(question.answer)
             expect(adaptive.level == settled, "correcting a miss left level \(adaptive.level), expected \(settled)")
         }

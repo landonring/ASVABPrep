@@ -8,8 +8,10 @@ enum DifficultyScale {
     static let drillLevels = 100
     /// Levels the adaptive full test can reach.
     static let testLevels = 200
-    /// The full test opens in the middle of the scale, at the old medium band.
-    static let testStart = 100
+    /// The full test opens at the bottom so the whole scale is reachable.
+    static let testStart = 1
+    /// Two points per answer, so a perfect 135-question run can reach 200.
+    static let testStep = 2
 
     static let drillFloor = 1
     static let drillTop = drillLevels

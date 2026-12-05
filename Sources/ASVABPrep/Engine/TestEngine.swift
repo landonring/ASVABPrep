@@ -64,7 +64,8 @@ enum TestEngine {
         // Drills keep the shifted ladder: band 1 stays in the full test only.
         let pool = (store.bank[subtest] ?? []).filter { $0.difficulty >= 2 }
         let target = min(max(level, DifficultyScale.drillFloor), DifficultyScale.drillTop)
-        let targetBand = target <= 33 ? 2 : (target <= 66 ? 3 : 4)
+        let third = max(DifficultyScale.drillLevels / 3, 1)
+        let targetBand = target <= third ? 2 : (target <= third * 2 ? 3 : 4)
         let ranked = pool.sorted { a, b in
             let da = abs(DifficultyScale.drillLevel(for: a) - target)
             let db = abs(DifficultyScale.drillLevel(for: b) - target)
@@ -138,9 +139,6 @@ final class TestSession: ObservableObject, Identifiable {
     /// Current adaptive level on the 1...200 scale. Starts at 100 and moves one
     /// level per answer, capped at both ends.
     @Published private(set) var level = DifficultyScale.testStart
-    /// True after a miss until the next correct answer, so a run of misses does
-    /// not keep dropping the level.
-    @Published private(set) var levelHeld = false
 
     /// Questions materialized so far, one list per section. Fixed sections are
     /// filled at init; adaptive sections grow as the test is worked.
@@ -208,16 +206,15 @@ final class TestSession: ObservableObject, Identifiable {
             for question in questions {
                 guard let index = answers[question.id] else { continue }
                 if question.isCorrect(index) {
-                    newLevel = min(newLevel + 1, DifficultyScale.testTop)
+                    newLevel = min(newLevel + DifficultyScale.testStep, DifficultyScale.testTop)
                     held = false
                 } else if !held {
-                    newLevel = max(newLevel - 1, DifficultyScale.testFloor)
+                    newLevel = max(newLevel - DifficultyScale.testStep, DifficultyScale.testFloor)
                     held = true
                 }
             }
         }
         level = newLevel
-        levelHeld = held
     }
 
     func toggleFlag() {
